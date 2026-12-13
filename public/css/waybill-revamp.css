@@ -1,0 +1,700 @@
+/* Morphe editorial waybill redesign.
+   Loaded on the homepage only. Keep the existing design tokens, theme switch,
+   localization hooks, and interaction styles intact. */
+
+:root {
+    --waybill-rule: color-mix(in srgb, var(--text-primary) 19%, transparent);
+    --waybill-muted: color-mix(in srgb, var(--text-primary) 58%, transparent);
+    --waybill-paper: var(--bg-page);
+    --waybill-panel: var(--bg-card);
+    --waybill-accent-wash: color-mix(in srgb, var(--primary-teal) 10%, var(--bg-page));
+}
+
+html {
+    scroll-padding-top: calc(var(--navbar-height) + 1rem);
+}
+
+body {
+    background: var(--bg-page);
+    letter-spacing: -0.012em;
+}
+
+::selection {
+    background: color-mix(in srgb, var(--primary-teal) 30%, transparent);
+    color: var(--text-primary);
+}
+
+/* Header: compact, precise, and closer to a tracking portal than a SaaS template. */
+.navbar {
+    background: color-mix(in srgb, var(--bg-page) 94%, transparent);
+    border-bottom: 1px solid var(--waybill-rule);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+}
+
+.navbar.scrolled {
+    box-shadow: none;
+}
+
+.nav-container {
+    max-width: 1440px;
+    height: 76px;
+    padding-inline: clamp(1rem, 4vw, 3.5rem);
+}
+
+.nav-logo-wordmark {
+    height: 32px;
+    width: auto;
+}
+
+.nav-links {
+    gap: clamp(1rem, 2.4vw, 2.25rem);
+}
+
+.nav-link {
+    position: relative;
+    font-size: 0.82rem;
+    font-weight: 600;
+    letter-spacing: 0.015em;
+}
+
+.nav-link::after {
+    content: "";
+    position: absolute;
+    inset-inline: 0;
+    bottom: -8px;
+    height: 2px;
+    background: var(--primary-teal);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 180ms ease;
+}
+
+.nav-link:hover::after,
+.nav-link:focus-visible::after {
+    transform: scaleX(1);
+}
+
+.nav-actions {
+    gap: 0.5rem;
+}
+
+.lang-trigger-compact,
+.theme-toggle,
+.mobile-menu-toggle {
+    border: 1px solid var(--waybill-rule);
+    border-radius: 3px;
+    background: transparent;
+}
+
+.lang-trigger-compact:hover,
+.theme-toggle:hover,
+.mobile-menu-toggle:hover {
+    background: var(--waybill-accent-wash);
+}
+
+/* Hero: large editorial type paired with a generated dispatch manifest. */
+.hero {
+    position: relative;
+    overflow: hidden;
+    padding: clamp(4.5rem, 9vw, 8rem) clamp(1rem, 4vw, 3.5rem);
+    border-bottom: 1px solid var(--waybill-rule);
+    background:
+        linear-gradient(90deg, transparent calc(100% - 1px), var(--waybill-rule) calc(100% - 1px)),
+        var(--waybill-paper);
+    background-size: min(100%, 1440px) 100%;
+}
+
+.hero-container {
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(280px, 0.75fr);
+    align-items: center;
+    gap: clamp(2rem, 7vw, 7rem);
+    max-width: 1280px;
+    margin-inline: auto;
+}
+
+.hero-content {
+    position: relative;
+    align-items: flex-start;
+    gap: 1.6rem;
+    max-width: 760px;
+    text-align: left;
+}
+
+.hero-content::before {
+    content: "ANDROID PATCHING  /  MORPHE";
+    display: inline-flex;
+    align-items: center;
+    min-height: 28px;
+    padding: 0.35rem 0.65rem;
+    border: 1px solid var(--waybill-rule);
+    color: var(--primary-teal);
+    font: 600 0.68rem/1.2 var(--font-mono);
+    letter-spacing: 0.12em;
+}
+
+.hero-title {
+    max-width: 850px;
+    font-size: clamp(3.3rem, 7.3vw, 7rem);
+    font-weight: 750;
+    line-height: 0.98;
+    letter-spacing: -0.075em;
+    text-wrap: balance;
+}
+
+.hero-title-highlight-line {
+    min-height: 0;
+    margin-top: 0.08em;
+}
+
+.gradient-text {
+    color: var(--primary-blue);
+    background: none;
+    -webkit-text-fill-color: currentColor;
+}
+
+[data-theme="dark"] .gradient-text {
+    color: var(--primary-teal);
+}
+
+.hero-description {
+    max-width: 610px;
+    font-size: clamp(1rem, 1.4vw, 1.2rem);
+    line-height: 1.75;
+    color: var(--text-secondary);
+    text-align: left;
+}
+
+.hero-buttons {
+    justify-content: flex-start;
+    width: 100%;
+    gap: 0.75rem;
+    margin-top: 0.3rem;
+}
+
+.hero-btn,
+.hero-buttons .btn {
+    min-height: 64px;
+    border-radius: 3px;
+    padding: 0.9rem 1.1rem;
+    border: 1px solid var(--waybill-rule);
+    box-shadow: none;
+}
+
+.hero-btn.btn-primary,
+.hero-buttons .btn-primary {
+    border-color: var(--primary-blue);
+    background: var(--primary-blue);
+    color: #fff;
+}
+
+.hero-btn.btn-secondary,
+.hero-buttons .btn-secondary {
+    background: transparent;
+    color: var(--text-primary);
+}
+
+.hero-btn .btn-detail {
+    color: inherit;
+    opacity: 0.75;
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .hero-btn:hover,
+    .hero-buttons .btn:hover {
+        transform: translateY(-2px);
+        box-shadow: none;
+    }
+}
+
+/* The manifest is a CSS illustration, so no asset or JavaScript dependency is added. */
+.hero-container::after {
+    content: "MORPHE  /  DISPATCH RECORD\\A\\A SERVICE     APP PATCHING\\A PLATFORM   ANDROID + DESKTOP\\A STATUS     READY TO INSTALL\\A PACKAGE    MORPHE MANAGER\\A\\A ─────────────────────────\\A\\A SYSTEM NOTE\\A\\A Reclaim control over the apps\\A you already use. Select your app,\\A choose your patches, then build.\\A\\A ─────────────────────────\\A\\A MRPH   001   2025  /  PRESENT";
+    display: block;
+    position: relative;
+    width: 100%;
+    max-width: 430px;
+    justify-self: end;
+    padding: clamp(1.4rem, 3vw, 2.4rem);
+    border: 1px solid var(--waybill-rule);
+    background:
+        repeating-linear-gradient(90deg, color-mix(in srgb, var(--text-primary) 68%, transparent) 0 1px, transparent 1px 4px) right 28px bottom 28px / 112px 30px no-repeat,
+        var(--waybill-panel);
+    color: var(--text-primary);
+    font: 500 clamp(0.68rem, 1vw, 0.78rem)/1.9 var(--font-mono);
+    letter-spacing: 0.035em;
+    white-space: pre;
+    box-shadow: 10px 10px 0 color-mix(in srgb, var(--primary-teal) 12%, transparent);
+}
+
+.hero-container::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 4px;
+    background: linear-gradient(90deg, var(--primary-blue) 0 24%, var(--primary-teal) 24% 42%, transparent 42%);
+}
+
+/* Shared section rhythm: open space, clear rules, and editorial section headings. */
+.features-section,
+.how-it-works,
+.testimonials,
+.faq,
+.community {
+    border-bottom: 1px solid var(--waybill-rule);
+    background: var(--bg-page);
+}
+
+.features-section .container,
+.container {
+    max-width: 1280px;
+}
+
+.features-section .container,
+.how-it-works .container,
+.testimonials .container,
+.faq .container,
+.community .container {
+    padding-top: clamp(3.5rem, 7vw, 6.5rem);
+    padding-bottom: clamp(3.5rem, 7vw, 6.5rem);
+}
+
+.section-header {
+    max-width: 760px;
+    margin: 0 0 clamp(2rem, 4vw, 3.5rem);
+    text-align: left;
+}
+
+.section-title {
+    font-size: clamp(2rem, 4vw, 3.7rem);
+    line-height: 1.04;
+    letter-spacing: -0.06em;
+    font-weight: 750;
+}
+
+.section-subtitle {
+    max-width: 620px;
+    margin-top: 0.85rem;
+    color: var(--text-secondary);
+    font-size: 1rem;
+    line-height: 1.7;
+}
+
+/* App selector and feature panels. Keep existing tabs and application-switching JS. */
+.app-tabs {
+    justify-content: flex-start;
+    width: 100%;
+    margin-bottom: 1.5rem;
+    border-bottom: 1px solid var(--waybill-rule);
+    border-radius: 0;
+    gap: 0.25rem;
+}
+
+.app-tabs .app-tab {
+    position: relative;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    color: var(--text-secondary);
+    padding: 0.85rem 1rem;
+    font-size: 0.85rem;
+    font-weight: 650;
+}
+
+.app-tabs .app-tab.active {
+    color: var(--text-primary);
+    background: transparent;
+}
+
+.app-tabs .app-tab.active::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -1px;
+    height: 3px;
+    background: var(--primary-teal);
+}
+
+.app-features-panel-wrapper {
+    border-radius: 0;
+    padding: 0;
+}
+
+.app-page-desc {
+    max-width: 760px;
+    margin: 0 0 1.5rem;
+    text-align: left;
+    color: var(--text-secondary);
+}
+
+.features-grid-cards,
+.features-grid,
+.community-grid {
+    gap: 0;
+}
+
+.features-grid-cards {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    border-top: 1px solid var(--waybill-rule);
+    border-left: 1px solid var(--waybill-rule);
+}
+
+.feature-slide,
+.feature-card,
+.community-card {
+    position: relative;
+    min-width: 0;
+    border: 0;
+    border-right: 1px solid var(--waybill-rule);
+    border-bottom: 1px solid var(--waybill-rule);
+    border-radius: 0;
+    background: transparent;
+    padding: clamp(1.1rem, 2vw, 1.7rem);
+    box-shadow: none;
+    transition: background-color 180ms ease;
+}
+
+.feature-slide-icon,
+.feature-card .feature-icon,
+.community-card .feature-icon {
+    width: 42px;
+    height: 42px;
+    margin-bottom: 1.5rem;
+    border: 1px solid var(--waybill-rule);
+    border-radius: 2px;
+    background: var(--waybill-accent-wash);
+    box-shadow: none;
+}
+
+.feature-slide-icon .material-symbols-rounded,
+.feature-card .feature-icon .material-symbols-rounded {
+    color: var(--primary-blue);
+}
+
+[data-theme="dark"] .feature-slide-icon .material-symbols-rounded,
+[data-theme="dark"] .feature-card .feature-icon .material-symbols-rounded {
+    color: var(--primary-teal);
+}
+
+.feature-slide h4,
+.feature-title {
+    font-size: 1rem;
+    font-weight: 700;
+    line-height: 1.35;
+    letter-spacing: -0.025em;
+}
+
+.feature-slide p,
+.feature-description {
+    margin-top: 0.5rem;
+    color: var(--text-secondary);
+    font-size: 0.875rem;
+    line-height: 1.65;
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .feature-slide:hover,
+    .feature-card:hover,
+    .community-card:hover {
+        background: var(--waybill-accent-wash);
+        transform: none;
+        box-shadow: none;
+    }
+}
+
+/* Step cards become a numbered operational sequence. */
+.features-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    border-top: 1px solid var(--waybill-rule);
+    border-left: 1px solid var(--waybill-rule);
+}
+
+.feature-card {
+    counter-increment: waybill-step;
+}
+
+.how-it-works .features-grid {
+    counter-reset: waybill-step;
+}
+
+.feature-card::before {
+    content: "STEP 0" counter(waybill-step);
+    display: block;
+    margin-bottom: 1.2rem;
+    color: var(--primary-teal);
+    font: 600 0.7rem/1.4 var(--font-mono);
+    letter-spacing: 0.08em;
+}
+
+.feature-card .feature-icon {
+    display: none;
+}
+
+/* Testimonials retain their data-driven carousel while dropping floating-card styling. */
+.testimonials-carousel {
+    border-top: 1px solid var(--waybill-rule);
+    padding-top: 1.5rem;
+}
+
+.testimonials-grid {
+    gap: 0;
+}
+
+.testimonial-card,
+.testimonial {
+    border: 1px solid var(--waybill-rule);
+    border-radius: 0;
+    background: var(--waybill-panel);
+    box-shadow: none;
+}
+
+.carousel-controls {
+    margin-top: 1.25rem;
+}
+
+.carousel-button {
+    width: 42px;
+    height: 42px;
+    border: 1px solid var(--waybill-rule);
+    border-radius: 2px;
+    background: transparent;
+    box-shadow: none;
+}
+
+/* FAQ CTA and community grid use the same visual grammar. */
+.faq .container > div[style*="justify-content: center"] {
+    justify-content: flex-start !important;
+}
+
+.faq .btn,
+.footer a,
+.footer .inline-link {
+    border-radius: 2px;
+}
+
+.faq .btn {
+    border: 1px solid var(--waybill-rule);
+    background: transparent;
+    box-shadow: none;
+}
+
+.community-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    border-top: 1px solid var(--waybill-rule);
+    border-left: 1px solid var(--waybill-rule);
+}
+
+.community-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.community-card-link {
+    border-radius: 0;
+}
+
+.community-icon-img {
+    width: 24px;
+    height: 24px;
+}
+
+/* Footer: technical index, clear divisions, and no oversized rounded containers. */
+.footer {
+    background: var(--bg-section);
+    border-top: 0;
+}
+
+.footer-inner {
+    max-width: 1280px;
+    padding: clamp(2.5rem, 5vw, 4rem) clamp(1rem, 4vw, 2rem) 1.25rem;
+}
+
+.footer-top {
+    gap: clamp(2rem, 5vw, 5rem);
+}
+
+.footer-brand,
+.footer-nav {
+    border-top: 1px solid var(--waybill-rule);
+    padding-top: 1.5rem;
+}
+
+.footer-nav {
+    gap: 2rem;
+}
+
+.footer-column h4 {
+    margin-bottom: 0.9rem;
+    color: var(--text-tertiary);
+    font: 600 0.72rem/1.4 var(--font-mono);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+}
+
+.footer-column a {
+    display: block;
+    width: fit-content;
+    margin-block: 0.55rem;
+    color: var(--text-secondary);
+    font-size: 0.875rem;
+}
+
+.footer-bottom {
+    margin-top: 2.5rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--waybill-rule);
+}
+
+.footer-copyright {
+    color: var(--text-tertiary);
+    font: 0.72rem/1.6 var(--font-mono);
+}
+
+/* Keep focus indicators visible against the new flat surfaces. */
+:focus-visible {
+    outline: 2px solid var(--primary-teal);
+    outline-offset: 4px;
+}
+
+/* Tablet and mobile layouts: never force the manifest or grids beyond the viewport. */
+@media (max-width: 900px) {
+    .hero-container {
+        grid-template-columns: minmax(0, 1fr) minmax(230px, 0.72fr);
+        gap: 2rem;
+    }
+
+    .hero-title {
+        font-size: clamp(3rem, 7vw, 5rem);
+    }
+
+    .features-grid-cards,
+    .community-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .features-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 680px) {
+    .nav-container {
+        height: 64px;
+        padding-inline: 1rem;
+    }
+
+    .nav-logo-wordmark {
+        height: 28px;
+    }
+
+    .hero {
+        padding: 3.5rem 1rem 3rem;
+    }
+
+    .hero-container {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 2.25rem;
+    }
+
+    .hero-content {
+        gap: 1.25rem;
+    }
+
+    .hero-title {
+        font-size: clamp(3rem, 14vw, 5rem);
+        letter-spacing: -0.07em;
+    }
+
+    .hero-description {
+        font-size: 1rem;
+    }
+
+    .hero-container::after {
+        justify-self: stretch;
+        max-width: none;
+        padding: 1.25rem;
+        font-size: 0.68rem;
+        box-shadow: 5px 5px 0 color-mix(in srgb, var(--primary-teal) 12%, transparent);
+    }
+
+    .hero-buttons {
+        display: flex;
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .hero-btn,
+    .hero-buttons .btn {
+        width: 100%;
+        justify-content: flex-start;
+    }
+
+    .features-section .container,
+    .how-it-works .container,
+    .testimonials .container,
+    .faq .container,
+    .community .container {
+        padding-top: 3.5rem;
+        padding-bottom: 3.5rem;
+    }
+
+    .section-header {
+        margin-bottom: 1.75rem;
+    }
+
+    .section-title {
+        font-size: clamp(2rem, 9vw, 3rem);
+    }
+
+    .features-grid-cards,
+    .features-grid,
+    .community-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .feature-slide,
+    .feature-card,
+    .community-card {
+        padding: 1.1rem;
+    }
+
+    .feature-slide-icon {
+        margin-bottom: 0.8rem;
+    }
+
+    .feature-card::before {
+        margin-bottom: 0.65rem;
+    }
+
+    .app-tabs {
+        overflow-x: auto;
+        scrollbar-width: none;
+    }
+
+    .app-tabs::-webkit-scrollbar {
+        display: none;
+    }
+
+    .app-tabs .app-tab {
+        flex: 0 0 auto;
+        white-space: nowrap;
+    }
+
+    .footer-nav {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .nav-link::after,
+    .feature-slide,
+    .feature-card,
+    .community-card {
+        transition: none;
+    }
+}
