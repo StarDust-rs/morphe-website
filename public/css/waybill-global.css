@@ -4,7 +4,7 @@
 :root {
     --waybill-label: var(--primary-blue);
     --waybill-rule: color-mix(in srgb, var(--text-primary) 19%, transparent);
-    --waybill-muted: color-mix(in srgb, var(--text-primary) 58%, transparent);
+    --waybill-muted: var(--text-secondary);
     --waybill-panel: var(--bg-card);
     --waybill-accent-wash: color-mix(in srgb, var(--primary-teal) 10%, var(--bg-page));
 }
@@ -317,7 +317,7 @@ textarea {
 }
 
 :focus-visible {
-    outline: 2px solid var(--primary-teal);
+    outline: 2px solid var(--waybill-label);
     outline-offset: 4px;
 }
 
