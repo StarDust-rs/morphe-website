@@ -316,13 +316,187 @@ textarea {
     font: 0.72rem/1.6 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
 }
 
+/* Shared editorial hero and section system for secondary product pages.
+   Homepage-specific rules load later and retain their wider two-column composition. */
+.hero {
+    padding: clamp(3.5rem, 7vw, 6.5rem) clamp(1rem, 4vw, 3rem);
+    border-bottom: 1px solid var(--waybill-rule);
+    background: var(--bg-page);
+}
+
+.hero-container {
+    width: 100%;
+    max-width: 1280px;
+    margin-inline: auto;
+    justify-content: flex-start;
+    align-items: flex-start;
+}
+
+.hero-content {
+    align-items: flex-start;
+    max-width: 780px;
+    text-align: left;
+}
+
+.hero-title {
+    max-width: 900px;
+    font-size: clamp(2.8rem, 7vw, 6rem);
+    font-weight: 750;
+    line-height: 1;
+    letter-spacing: -0.07em;
+    text-wrap: balance;
+}
+
+.hero-title-highlight-line { min-height: 0; margin-top: 0.08em; }
+
+.gradient-text {
+    color: var(--waybill-label);
+    background: none;
+    -webkit-text-fill-color: currentColor;
+}
+
+[data-theme="dark"] .gradient-text { color: var(--primary-teal); }
+
+.hero-description {
+    max-width: 680px;
+    color: var(--text-secondary);
+    font-size: 1.05rem;
+    line-height: 1.75;
+    text-align: left;
+}
+
+.hero-buttons { justify-content: flex-start; gap: 0.75rem; }
+
+.hero-btn,
+.hero-buttons .btn {
+    min-height: 52px;
+    border-radius: 2px;
+    box-shadow: none;
+}
+
+.hero-buttons .btn-secondary {
+    border: 1px solid var(--waybill-rule);
+    background: transparent;
+}
+
+.section-header {
+    max-width: 760px;
+    margin: 0 0 clamp(2rem, 4vw, 3.5rem);
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid var(--waybill-rule);
+    text-align: left;
+}
+
+.section-title {
+    font-size: clamp(2rem, 4vw, 3.7rem);
+    line-height: 1.04;
+    letter-spacing: -0.06em;
+    font-weight: 750;
+}
+
+.section-subtitle {
+    max-width: 620px;
+    margin-top: 0.85rem;
+    color: var(--text-secondary);
+    font-size: 1rem;
+    line-height: 1.7;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0;
+    border-top: 1px solid var(--waybill-rule);
+    border-left: 1px solid var(--waybill-rule);
+}
+
+.feature-card {
+    min-width: 0;
+    border: 0;
+    border-right: 1px solid var(--waybill-rule);
+    border-bottom: 1px solid var(--waybill-rule);
+    border-radius: 0;
+    background: transparent;
+    padding: clamp(1.1rem, 2vw, 1.7rem);
+    box-shadow: none;
+}
+
+.feature-card .feature-icon {
+    width: 42px;
+    height: 42px;
+    margin-bottom: 1.2rem;
+    border: 1px solid var(--waybill-rule);
+    border-radius: 2px;
+    background: var(--waybill-accent-wash);
+    box-shadow: none;
+}
+
+.feature-card .feature-icon .material-symbols-rounded { color: var(--waybill-label); }
+
+.feature-title {
+    font-size: 1rem;
+    font-weight: 700;
+    line-height: 1.4;
+    letter-spacing: -0.025em;
+}
+
+.feature-description {
+    margin-top: 0.5rem;
+    color: var(--text-secondary);
+    font-size: 0.875rem;
+    line-height: 1.65;
+}
+
+.not-found {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 1.25rem;
+    width: min(100% - 2rem, 760px);
+    min-height: min(72vh, 680px);
+    margin-inline: auto;
+    padding-block: clamp(3rem, 8vw, 7rem);
+    border-bottom: 1px solid var(--waybill-rule);
+}
+
+.not-found::before {
+    content: "ROUTE STATUS / NOT FOUND";
+    color: var(--waybill-label);
+    font: 600 0.68rem/1.4 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+    letter-spacing: 0.1em;
+}
+
+.not-found h1 {
+    font-size: clamp(5rem, 18vw, 11rem);
+    line-height: 0.85;
+    letter-spacing: -0.09em;
+    font-weight: 800;
+}
+
+.not-found p {
+    max-width: 36rem;
+    color: var(--text-secondary);
+    font-size: clamp(1rem, 2vw, 1.2rem);
+    line-height: 1.7;
+}
+
 :focus-visible {
     outline: 2px solid var(--waybill-label);
     outline-offset: 4px;
 }
 
+@media (max-width: 900px) {
+    .features-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
 @media (max-width: 680px) {
     .nav-container { height: 64px; padding-inline: 1rem; }
+    .hero { padding: 3.5rem 1rem; }
+    .hero-title { font-size: clamp(2.8rem, 13vw, 4.5rem); }
+    .features-grid { grid-template-columns: minmax(0, 1fr); }
+    .hero-buttons { align-items: stretch; flex-direction: column; }
+    .hero-buttons .btn { width: 100%; justify-content: flex-start; }
     .nav-logo-wordmark { height: 28px; }
     .changelog-hero { padding: 3.5rem 1rem 1.5rem; }
     .changelog-hero .hero-title,
