@@ -2,10 +2,15 @@
    This stylesheet is additive: existing page markup, translations, and behavior remain intact. */
 
 :root {
+    --waybill-label: var(--primary-blue);
     --waybill-rule: color-mix(in srgb, var(--text-primary) 19%, transparent);
     --waybill-muted: color-mix(in srgb, var(--text-primary) 58%, transparent);
     --waybill-panel: var(--bg-card);
     --waybill-accent-wash: color-mix(in srgb, var(--primary-teal) 10%, var(--bg-page));
+}
+
+[data-theme="dark"] {
+    --waybill-label: var(--primary-teal);
 }
 
 body {
@@ -121,7 +126,7 @@ body {
 }
 
 .filter-btn.active {
-    border-color: var(--primary-teal);
+    border-color: var(--waybill-label);
     background: var(--waybill-accent-wash);
     color: var(--text-primary);
 }
@@ -168,7 +173,7 @@ textarea {
 .faq-list { max-width: 900px; }
 
 .faq-item { margin-bottom: 0.75rem; }
-.faq-item:hover { box-shadow: none; border-color: var(--primary-teal); }
+.faq-item:hover { box-shadow: none; border-color: var(--waybill-label); }
 .faq-question { font-weight: 650; }
 .faq-answer { color: var(--text-secondary); }
 
@@ -246,7 +251,7 @@ textarea {
     .donate-tier:hover {
         transform: none;
         box-shadow: none;
-        border-color: var(--primary-teal);
+        border-color: var(--waybill-label);
     }
 }
 
