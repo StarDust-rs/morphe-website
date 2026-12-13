@@ -3,11 +3,17 @@
    localization hooks, and interaction styles intact. */
 
 :root {
+    --waybill-label: var(--primary-blue);
     --waybill-rule: color-mix(in srgb, var(--text-primary) 19%, transparent);
     --waybill-muted: color-mix(in srgb, var(--text-primary) 58%, transparent);
     --waybill-paper: var(--bg-page);
     --waybill-panel: var(--bg-card);
     --waybill-accent-wash: color-mix(in srgb, var(--primary-teal) 10%, var(--bg-page));
+}
+
+
+[data-theme="dark"] {
+    --waybill-label: var(--primary-teal);
 }
 
 html {
@@ -129,7 +135,7 @@ body {
     min-height: 28px;
     padding: 0.35rem 0.65rem;
     border: 1px solid var(--waybill-rule);
-    color: var(--primary-teal);
+    color: var(--waybill-label);
     font: 600 0.68rem/1.2 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
     letter-spacing: 0.12em;
 }
@@ -155,7 +161,7 @@ body {
 }
 
 [data-theme="dark"] .gradient-text {
-    color: var(--primary-teal);
+    color: var(--waybill-label);
 }
 
 .hero-description {
@@ -241,7 +247,7 @@ body {
 .waybill-stamp {
     padding: 0.35rem 0.45rem;
     border: 1px solid var(--primary-teal);
-    color: var(--primary-teal);
+    color: var(--waybill-label);
     white-space: nowrap;
 }
 
@@ -284,7 +290,7 @@ body {
     align-items: center;
     justify-content: flex-end;
     gap: 0.4rem;
-    color: var(--primary-teal);
+    color: var(--waybill-label);
 }
 
 .waybill-status i {
@@ -300,7 +306,7 @@ body {
 }
 
 .waybill-manifest-note > span {
-    color: var(--primary-teal);
+    color: var(--waybill-label);
     font-size: 0.61rem;
     letter-spacing: 0.1em;
 }
@@ -343,7 +349,7 @@ body {
 .community .section-header::before {
     display: block;
     margin-bottom: 1rem;
-    color: var(--primary-teal);
+    color: var(--waybill-label);
     font: 600 0.67rem/1.4 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
     letter-spacing: 0.1em;
 }
@@ -365,7 +371,7 @@ body {
 }
 
 .hero-buttons .btn-secondary:hover {
-    border-color: var(--primary-teal);
+    border-color: var(--waybill-label);
     background: var(--waybill-accent-wash);
 }
 
@@ -536,7 +542,7 @@ body {
 
 [data-theme="dark"] .feature-slide-icon .material-symbols-rounded,
 [data-theme="dark"] .feature-card .feature-icon .material-symbols-rounded {
-    color: var(--primary-teal);
+    color: var(--waybill-label);
 }
 
 .feature-slide h4,
@@ -584,7 +590,7 @@ body {
     content: "STEP 0" counter(waybill-step);
     display: block;
     margin-bottom: 1.2rem;
-    color: var(--primary-teal);
+    color: var(--waybill-label);
     font: 600 0.7rem/1.4 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
     letter-spacing: 0.08em;
 }
@@ -635,7 +641,7 @@ body {
     border-radius: 2px;
 }
 
-.faq .btn {
+.faq .btn:not(.btn-primary) {
     border: 1px solid var(--waybill-rule);
     background: transparent;
     box-shadow: none;
