@@ -210,7 +210,7 @@ body {
 
 /* The manifest is a CSS illustration, so no asset or JavaScript dependency is added. */
 .hero-container::after {
-    content: "MORPHE  /  DISPATCH RECORD\\A\\A SERVICE     APP PATCHING\\A PLATFORM   ANDROID + DESKTOP\\A STATUS     READY TO INSTALL\\A PACKAGE    MORPHE MANAGER\\A\\A ─────────────────────────\\A\\A SYSTEM NOTE\\A\\A Reclaim control over the apps\\A you already use. Select your app,\\A choose your patches, then build.\\A\\A ─────────────────────────\\A\\A MRPH   001   2025  /  PRESENT";
+    content: "MORPHE  /  DISPATCH RECORD\A\A SERVICE     APP PATCHING\A PLATFORM   ANDROID + DESKTOP\A STATUS     READY TO INSTALL\A PACKAGE    MORPHE MANAGER\A\A ─────────────────────────\A\A SYSTEM NOTE\A\A Reclaim control over the apps\A you already use. Select your app,\A choose your patches, then build.\A\A ─────────────────────────\A\A MRPH   001   2025  /  PRESENT";
     display: block;
     position: relative;
     width: 100%;
