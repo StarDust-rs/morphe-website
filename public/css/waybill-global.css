@@ -447,6 +447,46 @@ textarea {
     line-height: 1.65;
 }
 
+/* Reuse the same ruled-grid language on translation and guide pages. */
+.how-it-works .container,
+.community .container {
+    padding-top: clamp(3.5rem, 7vw, 6.5rem);
+    padding-bottom: clamp(3.5rem, 7vw, 6.5rem);
+}
+
+.how-it-works .section-header::before,
+.community .section-header::before {
+    display: block;
+    margin-bottom: 1rem;
+    color: var(--waybill-label);
+    font: 600 0.67rem/1.4 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+    letter-spacing: 0.1em;
+}
+
+.how-it-works .section-header::before { content: "PROCESS / GUIDE"; }
+.community .section-header::before { content: "COMMUNITY / CONTRIBUTION"; }
+
+.community-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0;
+    border-top: 1px solid var(--waybill-rule);
+    border-left: 1px solid var(--waybill-rule);
+}
+
+.community-card {
+    min-width: 0;
+    border: 0;
+    border-right: 1px solid var(--waybill-rule);
+    border-bottom: 1px solid var(--waybill-rule);
+    border-radius: 0;
+    background: transparent;
+    padding: clamp(1.1rem, 2vw, 1.7rem);
+    box-shadow: none;
+}
+
+.community-card-link { border-radius: 0; }
+
 .not-found {
     display: flex;
     flex-direction: column;
@@ -487,14 +527,16 @@ textarea {
 }
 
 @media (max-width: 900px) {
-    .features-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .features-grid,
+    .community-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 @media (max-width: 680px) {
     .nav-container { height: 64px; padding-inline: 1rem; }
     .hero { padding: 3.5rem 1rem; }
     .hero-title { font-size: clamp(2.8rem, 13vw, 4.5rem); }
-    .features-grid { grid-template-columns: minmax(0, 1fr); }
+    .features-grid,
+    .community-grid { grid-template-columns: minmax(0, 1fr); }
     .hero-buttons { align-items: stretch; flex-direction: column; }
     .hero-buttons .btn { width: 100%; justify-content: flex-start; }
     .nav-logo-wordmark { height: 28px; }
