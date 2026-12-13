@@ -130,7 +130,7 @@ body {
     padding: 0.35rem 0.65rem;
     border: 1px solid var(--waybill-rule);
     color: var(--primary-teal);
-    font: 600 0.68rem/1.2 var(--font-mono);
+    font: 600 0.68rem/1.2 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
     letter-spacing: 0.12em;
 }
 
@@ -219,7 +219,7 @@ body {
     background: var(--waybill-panel);
     color: var(--text-primary);
     box-shadow: 10px 10px 0 color-mix(in srgb, var(--primary-teal) 12%, transparent);
-    font-family: var(--font-mono);
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
     font-size: 0.72rem;
     letter-spacing: 0.025em;
 }
@@ -247,7 +247,7 @@ body {
 
 .waybill-manifest-title {
     padding: 1.5rem 1.25rem 1.1rem;
-    font: 750 clamp(1.6rem, 3vw, 2.3rem)/0.98 var(--font-mono);
+    font: 750 clamp(1.6rem, 3vw, 2.3rem)/0.98 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
     letter-spacing: -0.09em;
     overflow-wrap: anywhere;
 }
@@ -272,7 +272,7 @@ body {
 }
 
 .waybill-manifest-fields strong {
-    font-family: var(--font-sans, inherit);
+    font-family: 'Onest', sans-serif;
     font-size: 0.76rem;
     font-weight: 650;
     text-align: right;
@@ -307,7 +307,7 @@ body {
 
 .waybill-manifest-note p {
     margin-top: 0.65rem;
-    font: 600 1rem/1.45 var(--font-sans, inherit);
+    font: 600 1rem/1.45 'Onest', sans-serif;
     letter-spacing: -0.035em;
 }
 
@@ -332,6 +332,69 @@ body {
     bottom: 0;
     height: 4px;
     background: linear-gradient(90deg, var(--primary-blue) 0 24%, var(--primary-teal) 24% 42%, transparent 42%);
+}
+
+
+/* Section identifiers echo the indexed sections of a dispatch sheet. */
+.features-section .section-header::before,
+.how-it-works .section-header::before,
+.testimonials .section-header::before,
+.faq .section-header::before,
+.community .section-header::before {
+    display: block;
+    margin-bottom: 1rem;
+    color: var(--primary-teal);
+    font: 600 0.67rem/1.4 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+    letter-spacing: 0.1em;
+}
+
+.features-section .section-header::before { content: "01 / APP INDEX"; }
+.how-it-works .section-header::before { content: "02 / WORKFLOW"; }
+.testimonials .section-header::before { content: "03 / FIELD NOTES"; }
+.faq .section-header::before { content: "04 / REFERENCE"; }
+.community .section-header::before { content: "05 / COMMUNITY"; }
+
+/* The download action remains the strongest color signal on the page. */
+.hero-buttons .btn-primary {
+    font-weight: 700;
+    letter-spacing: -0.01em;
+}
+
+.hero-buttons .btn-secondary {
+    border-color: var(--waybill-rule);
+}
+
+.hero-buttons .btn-secondary:hover {
+    border-color: var(--primary-teal);
+    background: var(--waybill-accent-wash);
+}
+
+/* Thin, continuous rules are the primary component separators. */
+.app-features-panel-wrapper,
+.testimonials-carousel,
+.changelog-grid {
+    box-shadow: none;
+}
+
+.feature-slide,
+.feature-card,
+.community-card,
+.testimonial-card,
+.faq-item {
+    border-radius: 0;
+}
+
+.faq-item {
+    border-width: 0 0 1px;
+    background: transparent;
+}
+
+.faq-item:first-child {
+    border-top: 1px solid var(--waybill-rule);
+}
+
+.faq-item:hover {
+    background: var(--waybill-accent-wash);
 }
 
 /* Shared section rhythm: open space, clear rules, and editorial section headings. */
@@ -522,7 +585,7 @@ body {
     display: block;
     margin-bottom: 1.2rem;
     color: var(--primary-teal);
-    font: 600 0.7rem/1.4 var(--font-mono);
+    font: 600 0.7rem/1.4 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
     letter-spacing: 0.08em;
 }
 
@@ -627,7 +690,7 @@ body {
 .footer-column h4 {
     margin-bottom: 0.9rem;
     color: var(--text-tertiary);
-    font: 600 0.72rem/1.4 var(--font-mono);
+    font: 600 0.72rem/1.4 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
     letter-spacing: 0.1em;
     text-transform: uppercase;
 }
@@ -648,7 +711,7 @@ body {
 
 .footer-copyright {
     color: var(--text-tertiary);
-    font: 0.72rem/1.6 var(--font-mono);
+    font: 0.72rem/1.6 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
 }
 
 /* Keep focus indicators visible against the new flat surfaces. */
