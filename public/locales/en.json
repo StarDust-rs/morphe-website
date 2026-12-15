@@ -58,7 +58,10 @@
     "theme-toggle": "Toggle theme",
     "menu-toggle": "Toggle menu",
     "scroll-to-top": "Scroll to top",
-    "change-language": "Change language"
+    "change-language": "Change language",
+    "skip-to-content": "Skip to content",
+    "main-navigation": "Main",
+    "breadcrumb": "Breadcrumb"
   },
   "hero": {
     "title": "Transform Your",
@@ -71,7 +74,6 @@
     "download-detail": "For Android devices",
     "download-desktop": "Download Desktop",
     "download-desktop-detail": "Requires Java 21+ to run",
-    "learn-more": "Learn More",
     "social-label": "Join the Community",
     "meta-description": "Download the official Morphe APK. Created by former ReVanced contributors to patch YouTube, YouTube Music, and Reddit with ad-blocking and custom features.",
     "meta-title": "Morphe App for YouTube and Reddit - OFFICIAL SITE"
@@ -277,7 +279,8 @@
     "backers-all": "See all",
     "backers-loading": "Loading…",
     "backers-empty": "Be the first to support Morphe!",
-    "backers-thanks": "Every backer helps keep Morphe free and open. Thank you all."
+    "backers-thanks": "Every backer helps keep Morphe free and open. Thank you all.",
+    "why-label": "Why donate"
   },
   "changelog": {
     "title": "What's New",
@@ -292,7 +295,8 @@
     "view-desktop": "View Desktop Releases",
     "view-patches": "View Patches Releases",
     "no-results": "No releases found with current filters.",
-    "no-results-hint": "Try adjusting your filters or show pre-releases."
+    "no-results-hint": "Try adjusting your filters or show pre-releases.",
+    "filter-label": "Filter releases"
   },
   "add-source": {
     "subtitle": "Do you want to add this patch source to Morphe?",
@@ -331,9 +335,10 @@
     "desktop-android-hint": "Already on your Android device?"
   },
   "error": {
-    "go-home": "Go to homepage",
+    "go-home": "Go to Homepage",
     "404-title": "404 - Page Not Found",
-    "not-found": "The page you're looking for can't be found"
+    "not-found": "The page you're looking for can't be found",
+    "404-code": "404"
   },
   "faq-page": {
     "meta-title": "FAQ & Troubleshooting - Morphe",
@@ -343,6 +348,7 @@
     "search-placeholder": "Search questions...",
     "no-results": "No matches found for your search.",
     "filter-faq": "FAQ",
-    "filter-troubleshooting": "Troubleshooting"
+    "filter-troubleshooting": "Troubleshooting",
+    "clear-search": "Clear search"
   }
 }

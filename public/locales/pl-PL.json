@@ -58,7 +58,10 @@
     "theme-toggle": "Przełącz motyw",
     "menu-toggle": "Przełącz menu",
     "scroll-to-top": "Przewiń do góry",
-    "change-language": "Zmień język"
+    "change-language": "Zmień język",
+    "skip-to-content": "Skip to content",
+    "main-navigation": "Main",
+    "breadcrumb": "Breadcrumb"
   },
   "hero": {
     "title": "Odmień",
@@ -71,7 +74,6 @@
     "download-detail": "Na urządzenia z systemem Android",
     "download-desktop": "Pobierz na komputer",
     "download-desktop-detail": "Wymaga środowiska Java 21+",
-    "learn-more": "Dowiedz się więcej",
     "social-label": "Dołącz do społeczności",
     "meta-description": "Pobierz oficjalny plik APK Morphe. Stworzony przez byłych współtwórców ReVanced do modyfikowania YouTube'a, YouTube Music i Reddit, dodając blokowanie reklam i niestandardowe funkcje.",
     "meta-title": "Aplikacja Morphe dla YouTube i Reddit - OFICJALNA STRONA"
@@ -277,7 +279,8 @@
     "backers-all": "Zobacz wszystkich",
     "backers-loading": "Wczytywanie…",
     "backers-empty": "Zostań pierwszym wspierającym Morphe!",
-    "backers-thanks": "Każdy wspierający pomaga utrzymać Morphe darmowym i otwartym. Dziękujemy Wam wszystkim."
+    "backers-thanks": "Każdy wspierający pomaga utrzymać Morphe darmowym i otwartym. Dziękujemy Wam wszystkim.",
+    "why-label": "Why donate"
   },
   "changelog": {
     "title": "Co nowego",
@@ -292,7 +295,8 @@
     "view-desktop": "Zobacz wydania na komputer",
     "view-patches": "Zobacz wydania modyfikacji",
     "no-results": "Nie znaleziono wydań dla bieżących filtrów.",
-    "no-results-hint": "Spróbuj dostosować filtry lub pokaż wersje przedpremierowe."
+    "no-results-hint": "Spróbuj dostosować filtry lub pokaż wersje przedpremierowe.",
+    "filter-label": "Filter releases"
   },
   "add-source": {
     "subtitle": "Czy chcesz dodać to źródło modyfikacji do Morphe?",
@@ -333,7 +337,8 @@
   "error": {
     "go-home": "Wróć na stronę główną",
     "404-title": "404 - Nie znaleziono strony",
-    "not-found": "Nie można znaleźć strony"
+    "not-found": "Nie można znaleźć strony",
+    "404-code": "404"
   },
   "faq-page": {
     "meta-title": "FAQ i rozwiązywanie problemów - Morphe",
@@ -343,6 +348,7 @@
     "search-placeholder": "Szukaj pytań...",
     "no-results": "Nie znaleziono wyników dla Twojego wyszukiwania.",
     "filter-faq": "FAQ",
-    "filter-troubleshooting": "Rozwiązywanie problemów"
+    "filter-troubleshooting": "Rozwiązywanie problemów",
+    "clear-search": "Clear search"
   }
 }

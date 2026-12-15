@@ -4,7 +4,10 @@
     "change-language": "Сменить язык",
     "theme-toggle": "Сменить тему",
     "menu-toggle": "Открыть меню",
-    "scroll-to-top": "Наверх"
+    "scroll-to-top": "Наверх",
+    "skip-to-content": "Skip to content",
+    "main-navigation": "Main",
+    "breadcrumb": "Breadcrumb"
   },
   "hero": {
     "title": "Преобразуйте свой",
@@ -14,7 +17,6 @@
     "download-detail": "Для устройств Android",
     "download-desktop": "Скачать для ПК",
     "download-desktop-detail": "Требуется Java 21+ для запуска",
-    "learn-more": "Узнать больше",
     "social-label": "Присоединяйтесь к сообществу",
     "title-highlight-youtube": "YouTube",
     "title-highlight-ytmusic": "YT Music",
@@ -180,7 +182,8 @@
     "backers-all": "Показать всех",
     "backers-loading": "Загрузка…",
     "backers-empty": "Станьте первым, кто поддержит Morphe!",
-    "backers-thanks": "Каждый, кто поддерживает нас, помогает Morphe оставаться бесплатным и открытым. Спасибо вам всем."
+    "backers-thanks": "Каждый, кто поддерживает нас, помогает Morphe оставаться бесплатным и открытым. Спасибо вам всем.",
+    "why-label": "Why donate"
   },
   "microg": {
     "title": "Загрузить",
@@ -221,7 +224,8 @@
   "error": {
     "404-title": "404 - Страница не найдена",
     "not-found": "Страница, которую вы ищете, не найдена",
-    "go-home": "Перейти на главную"
+    "go-home": "Перейти на главную",
+    "404-code": "404"
   },
   "changelog": {
     "title": "Что нового",
@@ -236,7 +240,8 @@
     "view-desktop": "Просмотреть релизы Desktop",
     "view-patches": "Просмотреть релизы патчей",
     "no-results": "Нет релизов, подходящих под текущие фильтры.",
-    "no-results-hint": "Измените фильтры или включите показ пререлизов."
+    "no-results-hint": "Измените фильтры или включите показ пререлизов.",
+    "filter-label": "Filter releases"
   },
   "app-features": {
     "title": "Функции приложения",
@@ -343,6 +348,7 @@
     "meta-title": "FAQ и устранение неполадок — Morphe",
     "no-results": "По вашему запросу ничего не найдено.",
     "filter-faq": "Часто задаваемые вопросы",
-    "filter-troubleshooting": "Устранение неполадок"
+    "filter-troubleshooting": "Устранение неполадок",
+    "clear-search": "Clear search"
   }
 }

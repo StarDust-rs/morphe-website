@@ -58,7 +58,10 @@
     "theme-toggle": "Chuyển giao diện",
     "menu-toggle": "Mở menu",
     "scroll-to-top": "Lên đầu trang",
-    "change-language": "Đổi ngôn ngữ"
+    "change-language": "Đổi ngôn ngữ",
+    "skip-to-content": "Skip to content",
+    "main-navigation": "Main",
+    "breadcrumb": "Breadcrumb"
   },
   "hero": {
     "title": "Biến đổi",
@@ -71,7 +74,6 @@
     "download-detail": "Dành cho thiết bị Android",
     "download-desktop": "Tải Desktop",
     "download-desktop-detail": "Yêu cầu Java 21+ để chạy",
-    "learn-more": "Tìm hiểu thêm",
     "social-label": "Tham gia cộng đồng",
     "meta-description": "Tải APK Morphe chính chủ. Được phát triển bởi các cựu cộng tác viên ReVanced giúp vá YouTube, YouTube Music và Reddit với tính năng chặn quảng cáo cùng nhiều tính năng khác.",
     "meta-title": "Morphe - Bản mod YouTube & Reddit - TRANG CHÍNH CHỦ"
@@ -277,7 +279,8 @@
     "backers-all": "Xem hết",
     "backers-loading": "Đang tải…",
     "backers-empty": "Trở thành người đầu tiên ủng hộ Morphe!",
-    "backers-thanks": "Mỗi người ủng hộ đều giúp Morphe luôn miễn phí và mở. Cảm ơn tất cả các bạn."
+    "backers-thanks": "Mỗi người ủng hộ đều giúp Morphe luôn miễn phí và mở. Cảm ơn tất cả các bạn.",
+    "why-label": "Why donate"
   },
   "changelog": {
     "title": "Có gì mới",
@@ -292,7 +295,8 @@
     "view-desktop": "Xem các bản phát hành Desktop",
     "view-patches": "Xem bản phát hành bản vá",
     "no-results": "Không tìm thấy bản phát hành nào với bộ lọc hiện tại.",
-    "no-results-hint": "Hãy thử điều chỉnh bộ lọc hoặc hiện bản thử nghiệm."
+    "no-results-hint": "Hãy thử điều chỉnh bộ lọc hoặc hiện bản thử nghiệm.",
+    "filter-label": "Filter releases"
   },
   "add-source": {
     "subtitle": "Bạn có muốn thêm nguồn vá này vào Morphe không?",
@@ -333,7 +337,8 @@
   "error": {
     "go-home": "Về trang chủ",
     "404-title": "404 - Lạc trôi rồi",
-    "not-found": "Làm gì có trang này, hoặc có khi bay màu rồi cũng nên~"
+    "not-found": "Làm gì có trang này, hoặc có khi bay màu rồi cũng nên~",
+    "404-code": "404"
   },
   "faq-page": {
     "meta-title": "Hỏi đáp & Sửa lỗi - Morphe",
@@ -343,6 +348,7 @@
     "search-placeholder": "Tìm câu hỏi...",
     "no-results": "Không tìm thấy kết quả phù hợp.",
     "filter-faq": "Hỏi đáp",
-    "filter-troubleshooting": "Sửa lỗi"
+    "filter-troubleshooting": "Sửa lỗi",
+    "clear-search": "Clear search"
   }
 }

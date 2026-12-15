@@ -4,7 +4,10 @@
     "change-language": "Alterar idioma",
     "theme-toggle": "Alternar tema",
     "menu-toggle": "Abrir menu",
-    "scroll-to-top": "Voltar ao topo"
+    "scroll-to-top": "Voltar ao topo",
+    "skip-to-content": "Skip to content",
+    "main-navigation": "Main",
+    "breadcrumb": "Breadcrumb"
   },
   "hero": {
     "title": "Transforme sua",
@@ -14,7 +17,6 @@
     "download-detail": "Para dispositivos Android",
     "download-desktop": "Baixar Desktop",
     "download-desktop-detail": "Requer Java 21+ para executar",
-    "learn-more": "Saiba mais",
     "social-label": "Junte-se à comunidade",
     "title-highlight-youtube": "YouTube",
     "title-highlight-ytmusic": "YT Music",
@@ -180,7 +182,8 @@
     "backers-all": "Ver todos",
     "backers-loading": "Carregando…",
     "backers-empty": "Seja o primeiro a apoiar o Morphe!",
-    "backers-thanks": "Cada apoiador ajuda a manter o Morphe gratuito e aberto. Obrigado a todos."
+    "backers-thanks": "Cada apoiador ajuda a manter o Morphe gratuito e aberto. Obrigado a todos.",
+    "why-label": "Why donate"
   },
   "microg": {
     "title": "Baixar",
@@ -221,7 +224,8 @@
   "error": {
     "404-title": "404 - Página não encontrada",
     "not-found": "A página não foi encontrada",
-    "go-home": "Ir para a página inicial"
+    "go-home": "Ir para a página inicial",
+    "404-code": "404"
   },
   "changelog": {
     "title": "Novidades",
@@ -236,7 +240,8 @@
     "view-desktop": "Ver versões do Desktop",
     "view-patches": "Ver versões de Patches",
     "no-results": "Nenhuma versão encontrada com os filtros atuais.",
-    "no-results-hint": "Tente ajustar os filtros ou mostrar os pré-lançamentos."
+    "no-results-hint": "Tente ajustar os filtros ou mostrar os pré-lançamentos.",
+    "filter-label": "Filter releases"
   },
   "app-features": {
     "title": "Funcionalidades do App",
@@ -343,6 +348,7 @@
     "meta-title": "FAQ e Resolução de Problemas - Morphe",
     "no-results": "Nenhum resultado encontrado para sua pesquisa.",
     "filter-faq": "FAQ",
-    "filter-troubleshooting": "Resolução de problemas"
+    "filter-troubleshooting": "Resolução de problemas",
+    "clear-search": "Clear search"
   }
 }

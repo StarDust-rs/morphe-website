@@ -4,7 +4,10 @@
     "change-language": "Dili değiştir",
     "theme-toggle": "Temayı değiştir",
     "menu-toggle": "Menüyü aç",
-    "scroll-to-top": "Yukarı çık"
+    "scroll-to-top": "Yukarı çık",
+    "skip-to-content": "Skip to content",
+    "main-navigation": "Main",
+    "breadcrumb": "Breadcrumb"
   },
   "hero": {
     "title": "Dönüştür",
@@ -14,7 +17,6 @@
     "download-detail": "Android cihazlar için",
     "download-desktop": "Desktop'ı İndir",
     "download-desktop-detail": "Çalıştırmak için Java 21+ gerekir",
-    "learn-more": "Daha Fazla Bilgi",
     "social-label": "Topluluğa Katılın",
     "title-highlight-youtube": "YouTube",
     "title-highlight-ytmusic": "YT Music",
@@ -180,7 +182,8 @@
     "backers-all": "Tümünü gör",
     "backers-loading": "Yükleniyor…",
     "backers-empty": "Morphe'yi destekleyen ilk kişi olun!",
-    "backers-thanks": "Her destekçi, Morphe’nin ücretsiz ve açık kalmasına yardım ediyor. Hepinize teşekkürler."
+    "backers-thanks": "Her destekçi, Morphe’nin ücretsiz ve açık kalmasına yardım ediyor. Hepinize teşekkürler.",
+    "why-label": "Why donate"
   },
   "microg": {
     "title": "İndir",
@@ -221,7 +224,8 @@
   "error": {
     "404-title": "404 - Sayfa Bulunamadı",
     "not-found": "Aradığınız sayfa bulunamadı",
-    "go-home": "Ana sayfaya dön"
+    "go-home": "Ana sayfaya dön",
+    "404-code": "404"
   },
   "changelog": {
     "title": "Yenilikler",
@@ -236,7 +240,8 @@
     "view-desktop": "Desktop sürümlerini görüntüle",
     "view-patches": "Yamalar sürümlerini görüntüle",
     "no-results": "Mevcut filtrelerle eşleşen sürüm bulunamadı.",
-    "no-results-hint": "Filtreleri değiştirmeyi veya ön sürümleri göstermeyi deneyin."
+    "no-results-hint": "Filtreleri değiştirmeyi veya ön sürümleri göstermeyi deneyin.",
+    "filter-label": "Filter releases"
   },
   "app-features": {
     "title": "Uygulama Özellikleri",
@@ -343,6 +348,7 @@
     "meta-title": "SSS ve Sorun Giderme - Morphe",
     "no-results": "Aramanızla eşleşen sonuç bulunamadı.",
     "filter-faq": "SSS",
-    "filter-troubleshooting": "Sorun Giderme"
+    "filter-troubleshooting": "Sorun Giderme",
+    "clear-search": "Clear search"
   }
 }

@@ -4,7 +4,10 @@
     "change-language": "Cambia lingua",
     "theme-toggle": "Cambia tema",
     "menu-toggle": "Apri menu",
-    "scroll-to-top": "Torna su"
+    "scroll-to-top": "Torna su",
+    "skip-to-content": "Skip to content",
+    "main-navigation": "Main",
+    "breadcrumb": "Breadcrumb"
   },
   "hero": {
     "title": "Trasforma la tua",
@@ -14,7 +17,6 @@
     "download-detail": "Per dispositivi Android",
     "download-desktop": "Scarica Desktop",
     "download-desktop-detail": "Richiede Java 21+ per l'esecuzione",
-    "learn-more": "Scopri di più",
     "social-label": "Unisciti alla community",
     "title-highlight-youtube": "YouTube",
     "title-highlight-ytmusic": "YT Music",
@@ -180,7 +182,8 @@
     "backers-all": "Vedi tutti",
     "backers-loading": "Caricamento…",
     "backers-empty": "Sii il primo a supportare Morphe!",
-    "backers-thanks": "Ogni sostenitore aiuta a mantenere Morphe gratuito e aperto. Grazie a tutti."
+    "backers-thanks": "Ogni sostenitore aiuta a mantenere Morphe gratuito e aperto. Grazie a tutti.",
+    "why-label": "Why donate"
   },
   "microg": {
     "title": "Scarica",
@@ -221,7 +224,8 @@
   "error": {
     "404-title": "404 - Pagina non trovata",
     "not-found": "La pagina non è stata trovata",
-    "go-home": "Vai alla homepage"
+    "go-home": "Vai alla homepage",
+    "404-code": "404"
   },
   "changelog": {
     "title": "Novità",
@@ -236,7 +240,8 @@
     "view-desktop": "Visualizza versioni Desktop",
     "view-patches": "Visualizza versioni Patch",
     "no-results": "Nessuna versione trovata con i filtri attuali.",
-    "no-results-hint": "Prova a modificare i filtri o a mostrare le anteprime."
+    "no-results-hint": "Prova a modificare i filtri o a mostrare le anteprime.",
+    "filter-label": "Filter releases"
   },
   "app-features": {
     "title": "Funzionalità dell'App",
@@ -343,6 +348,7 @@
     "meta-title": "FAQ e risoluzione dei problemi - Morphe",
     "no-results": "Nessun risultato trovato per la tua ricerca.",
     "filter-faq": "FAQ",
-    "filter-troubleshooting": "Risoluzione dei problemi"
+    "filter-troubleshooting": "Risoluzione dei problemi",
+    "clear-search": "Clear search"
   }
 }

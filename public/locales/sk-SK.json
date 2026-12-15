@@ -4,7 +4,10 @@
     "change-language": "Zmeniť jazyk",
     "theme-toggle": "Prepnúť motív",
     "menu-toggle": "Otvoriť menu",
-    "scroll-to-top": "Hore"
+    "scroll-to-top": "Hore",
+    "skip-to-content": "Skip to content",
+    "main-navigation": "Main",
+    "breadcrumb": "Breadcrumb"
   },
   "hero": {
     "title": "Premeň svoj",
@@ -14,7 +17,6 @@
     "download-detail": "Pre zariadenia s Androidom",
     "download-desktop": "Stiahnuť Desktop",
     "download-desktop-detail": "Na spustenie vyžaduje Java 21+",
-    "learn-more": "Zistiť viac",
     "social-label": "Pridajte sa ku komunite",
     "title-highlight-youtube": "YouTube",
     "title-highlight-ytmusic": "YT Music",
@@ -180,7 +182,8 @@
     "backers-all": "Zobraziť všetko",
     "backers-loading": "Načítava sa…",
     "backers-empty": "Buďte prvý, kto podporí Morphe!",
-    "backers-thanks": "Každý podporovateľ pomáha udržať Morphe zadarmo a otvorený. Ďakujeme vám všetkým."
+    "backers-thanks": "Každý podporovateľ pomáha udržať Morphe zadarmo a otvorený. Ďakujeme vám všetkým.",
+    "why-label": "Why donate"
   },
   "microg": {
     "title": "Stiahnuť",
@@ -221,7 +224,8 @@
   "error": {
     "404-title": "404 - Stránka nenájdená",
     "not-found": "Požadovaná stránka nebola nájdená",
-    "go-home": "Späť na domovskú stránku"
+    "go-home": "Späť na domovskú stránku",
+    "404-code": "404"
   },
   "changelog": {
     "title": "Novinky",
@@ -236,7 +240,8 @@
     "view-desktop": "Zobraziť verzie Desktop",
     "view-patches": "Zobraziť verzie záplat",
     "no-results": "Pre aktuálne filtre sa nenašli žiadne vydania.",
-    "no-results-hint": "Skúste upraviť filtre alebo zobraziť predbežné verzie."
+    "no-results-hint": "Skúste upraviť filtre alebo zobraziť predbežné verzie.",
+    "filter-label": "Filter releases"
   },
   "app-features": {
     "title": "Funkcie Aplikácie",
@@ -343,6 +348,7 @@
     "meta-title": "Časté otázky a riešenie problémov - Morphe",
     "no-results": "Pre vaše hľadanie sa nenašli žiadne výsledky.",
     "filter-faq": "Časté otázky",
-    "filter-troubleshooting": "Riešenie problémov"
+    "filter-troubleshooting": "Riešenie problémov",
+    "clear-search": "Clear search"
   }
 }

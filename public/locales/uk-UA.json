@@ -4,7 +4,10 @@
     "change-language": "Змінити мову",
     "theme-toggle": "Змінити тему",
     "menu-toggle": "Відкрити меню",
-    "scroll-to-top": "Вгору"
+    "scroll-to-top": "Вгору",
+    "skip-to-content": "Skip to content",
+    "main-navigation": "Main",
+    "breadcrumb": "Breadcrumb"
   },
   "hero": {
     "title": "Трансформуйте свій",
@@ -17,7 +20,6 @@
     "download-detail": "Для пристроїв Android",
     "download-desktop": "Завантажити для ПК",
     "download-desktop-detail": "Потрібно Java 21+ для запуску",
-    "learn-more": "Дізнатися більше",
     "social-label": "Приєднуйтесь до спільноти",
     "meta-description": "Завантажте офіційний APK-файл Morphe. Створено колишніми учасниками ReVanced для патчингу YouTube, YouTube Music та Reddit з блокуванням реклами та додатковими функціями.",
     "meta-title": "Додаток Morphe для YouTube та Reddit — ОФІЦІЙНИЙ САЙТ"
@@ -180,7 +182,8 @@
     "backers-all": "Переглянути всіх",
     "backers-loading": "Завантаження…",
     "backers-empty": "Станьте першим, хто підтримає Morphe!",
-    "backers-thanks": "Кожен, хто нас підтримує, допомагає Morphe залишатися безкоштовним і відкритим. Дякуємо вам усім."
+    "backers-thanks": "Кожен, хто нас підтримує, допомагає Morphe залишатися безкоштовним і відкритим. Дякуємо вам усім.",
+    "why-label": "Why donate"
   },
   "microg": {
     "title": "Завантажити",
@@ -221,7 +224,8 @@
   "error": {
     "404-title": "404 - Сторінку не знайдено",
     "not-found": "Сторінку, яку ви шукаєте, не знайдено",
-    "go-home": "Перейти на головну"
+    "go-home": "Перейти на головну",
+    "404-code": "404"
   },
   "changelog": {
     "title": "Що нового",
@@ -236,7 +240,8 @@
     "view-desktop": "Переглянути релізи Desktop",
     "view-patches": "Переглянути релізи патчів",
     "no-results": "Немає релізів, що відповідають поточним фільтрам.",
-    "no-results-hint": "Змініть фільтри або увімкніть показ передрелізів."
+    "no-results-hint": "Змініть фільтри або увімкніть показ передрелізів.",
+    "filter-label": "Filter releases"
   },
   "app-features": {
     "title": "Функції застосунків",
@@ -343,6 +348,7 @@
     "meta-title": "FAQ та усунення несправностей — Morphe",
     "no-results": "За вашим запитом нічого не знайдено.",
     "filter-faq": "Часті запитання",
-    "filter-troubleshooting": "Усунення несправностей"
+    "filter-troubleshooting": "Усунення несправностей",
+    "clear-search": "Clear search"
   }
 }

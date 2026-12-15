@@ -4,7 +4,10 @@
     "change-language": "切换语言",
     "theme-toggle": "切换主题",
     "menu-toggle": "打开菜单",
-    "scroll-to-top": "返回顶部"
+    "scroll-to-top": "返回顶部",
+    "skip-to-content": "Skip to content",
+    "main-navigation": "Main",
+    "breadcrumb": "Breadcrumb"
   },
   "hero": {
     "title": "改造您的",
@@ -14,7 +17,6 @@
     "download-detail": "适用于 Android 设备",
     "download-desktop": "下载桌面版",
     "download-desktop-detail": "需要 Java 21+ 才能运行",
-    "learn-more": "了解更多",
     "social-label": "加入社区",
     "title-highlight-youtube": "YouTube",
     "title-highlight-ytmusic": "YT Music",
@@ -180,7 +182,8 @@
     "backers-all": "查看全部",
     "backers-loading": "加载中…",
     "backers-empty": "成为第一个支持 Morphe 的人！",
-    "backers-thanks": "每一位支持者都在帮助 Morphe 保持免费与开放。感谢大家。"
+    "backers-thanks": "每一位支持者都在帮助 Morphe 保持免费与开放。感谢大家。",
+    "why-label": "Why donate"
   },
   "microg": {
     "title": "下载",
@@ -221,7 +224,8 @@
   "error": {
     "404-title": "404 - 页面未找到",
     "not-found": "找不到您要查找的页面",
-    "go-home": "返回首页"
+    "go-home": "返回首页",
+    "404-code": "404"
   },
   "changelog": {
     "title": "更新内容",
@@ -236,7 +240,8 @@
     "view-desktop": "查看桌面版发布历史",
     "view-patches": "查看补丁版本",
     "no-results": "没有符合当前筛选条件的版本。",
-    "no-results-hint": "请调整筛选条件或显示预发布版本。"
+    "no-results-hint": "请调整筛选条件或显示预发布版本。",
+    "filter-label": "Filter releases"
   },
   "app-features": {
     "title": "应用功能",
@@ -343,6 +348,7 @@
     "meta-title": "常见问题与故障排除 - Morphe",
     "no-results": "未找到匹配的搜索结果。",
     "filter-faq": "常见问题",
-    "filter-troubleshooting": "故障排除"
+    "filter-troubleshooting": "故障排除",
+    "clear-search": "Clear search"
   }
 }

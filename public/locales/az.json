@@ -58,7 +58,10 @@
     "theme-toggle": "Koloriti dəyiş",
     "menu-toggle": "Menyuya keçid",
     "scroll-to-top": "Yuxarı sürüşdür",
-    "change-language": "Dili dəyiş"
+    "change-language": "Dili dəyiş",
+    "skip-to-content": "Skip to content",
+    "main-navigation": "Main",
+    "breadcrumb": "Breadcrumb"
   },
   "hero": {
     "title": "Dəyişdirin Sizin",
@@ -71,7 +74,6 @@
     "download-detail": "Android cihazları üçün",
     "download-desktop": "Masaüstü versiyanı yükləyin",
     "download-desktop-detail": "İşləmək üçün Java 21+ tələb olunur",
-    "learn-more": "Daha çox öyrən",
     "social-label": "İcmaya qoşulun",
     "meta-description": "Rəsmi Morphe APK-nı yükləyin. YouTube, YouTube Music və Reddit-i reklam bloklanması və xüsusi xüsusiyyətlərlə yamaqlamaq üçün keçmiş ReVanced töhfəçiləri tərəfindən yaradılmışdır.",
     "meta-title": "YouTube və Reddit üçün Morphe Tətbiqi - RƏSMİ SAYT"
@@ -277,7 +279,8 @@
     "backers-all": "Hamısına bax",
     "backers-loading": "Yüklənir…",
     "backers-empty": "Morphe-ni dəstəkləyən ilk siz olun!",
-    "backers-thanks": "Hər bir dəstəkçi Morphe-nin pulsuz və açıq qalmasına kömək edir. Hamınıza təşəkkür edirik."
+    "backers-thanks": "Hər bir dəstəkçi Morphe-nin pulsuz və açıq qalmasına kömək edir. Hamınıza təşəkkür edirik.",
+    "why-label": "Why donate"
   },
   "changelog": {
     "title": "Yeniliklər nələrdir",
@@ -292,7 +295,8 @@
     "view-desktop": "Masaüstü Buraxılışlarına Bax",
     "view-patches": "Yamaqlar Buraxılışlarına Bax",
     "no-results": "Cari filtrlərə uyğun buraxılış tapılmadı.",
-    "no-results-hint": "Filtrləri dəyişin və ya ilkin buraxılışları göstərin."
+    "no-results-hint": "Filtrləri dəyişin və ya ilkin buraxılışları göstərin.",
+    "filter-label": "Filter releases"
   },
   "add-source": {
     "subtitle": "Bu yamaq mənbəsini Morphe-yə əlavə etmək istəyirsiniz?",
@@ -333,7 +337,8 @@
   "error": {
     "go-home": "Əsas səhifəyə get",
     "404-title": "404 - Səhifə Tapılmadı",
-    "not-found": "Axtardığınız səhifə tapılmır"
+    "not-found": "Axtardığınız səhifə tapılmır",
+    "404-code": "404"
   },
   "faq-page": {
     "meta-title": "Tez-tez verilən suallar və nasazlıqların aradan qaldırılması - Morphe",
@@ -343,6 +348,7 @@
     "search-placeholder": "Sualları axtarın...",
     "no-results": "Axtarışınız üçün heç bir uyğunluq tapılmadı.",
     "filter-faq": "Tez-tez verilən suallar",
-    "filter-troubleshooting": "Nasazlıqların aradan qaldırılması"
+    "filter-troubleshooting": "Nasazlıqların aradan qaldırılması",
+    "clear-search": "Clear search"
   }
 }

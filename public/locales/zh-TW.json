@@ -58,7 +58,10 @@
     "theme-toggle": "切換主題",
     "menu-toggle": "切換功能表",
     "scroll-to-top": "回到頂端",
-    "change-language": "變更語言"
+    "change-language": "變更語言",
+    "skip-to-content": "Skip to content",
+    "main-navigation": "Main",
+    "breadcrumb": "Breadcrumb"
   },
   "hero": {
     "title": "改造您的",
@@ -71,7 +74,6 @@
     "download-detail": "適用於 Android 裝置",
     "download-desktop": "下載桌面版",
     "download-desktop-detail": "需要 Java 21 以上版本才能執行",
-    "learn-more": "深入了解",
     "social-label": "加入社群",
     "meta-description": "下載 Morphe 官方 APK。由前 ReVanced 貢獻者打造，可修補 YouTube、YouTube Music 和 Reddit，加入廣告封鎖與各種自訂功能。",
     "meta-title": "適用於 YouTube 和 Reddit 的 Morphe 應用程式 - 官方網站"
@@ -277,7 +279,8 @@
     "backers-all": "查看全部",
     "backers-loading": "正在載入…",
     "backers-empty": "成為第一位贊助 Morphe 的人！",
-    "backers-thanks": "每一位贊助者都在幫助 Morphe 維持免費與開源。感謝大家。"
+    "backers-thanks": "每一位贊助者都在幫助 Morphe 維持免費與開源。感謝大家。",
+    "why-label": "Why donate"
   },
   "changelog": {
     "title": "更新內容",
@@ -292,7 +295,8 @@
     "view-desktop": "檢視桌面版發行版本",
     "view-patches": "檢視修補程式發行版本",
     "no-results": "沒有符合目前篩選條件的發行版本。",
-    "no-results-hint": "請調整篩選條件，或顯示預先發行版本。"
+    "no-results-hint": "請調整篩選條件，或顯示預先發行版本。",
+    "filter-label": "Filter releases"
   },
   "add-source": {
     "subtitle": "確定要將此修補來源新增至 Morphe？",
@@ -333,7 +337,8 @@
   "error": {
     "go-home": "前往首頁",
     "404-title": "404 - 找不到頁面",
-    "not-found": "找不到此頁面"
+    "not-found": "找不到此頁面",
+    "404-code": "404"
   },
   "faq-page": {
     "meta-title": "常見問題與疑難排解 - Morphe",
@@ -343,6 +348,7 @@
     "search-placeholder": "搜尋問題…",
     "no-results": "找不到符合搜尋條件的結果。",
     "filter-faq": "常見問題",
-    "filter-troubleshooting": "疑難排解"
+    "filter-troubleshooting": "疑難排解",
+    "clear-search": "Clear search"
   }
 }

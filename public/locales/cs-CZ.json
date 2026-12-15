@@ -4,7 +4,10 @@
     "change-language": "Změnit jazyk",
     "theme-toggle": "Přepnout motiv",
     "menu-toggle": "Otevřít menu",
-    "scroll-to-top": "Nahoru"
+    "scroll-to-top": "Nahoru",
+    "skip-to-content": "Skip to content",
+    "main-navigation": "Main",
+    "breadcrumb": "Breadcrumb"
   },
   "hero": {
     "title": "Proměň svůj",
@@ -14,7 +17,6 @@
     "download-detail": "Pro zařízení Android",
     "download-desktop": "Stáhnout Desktop",
     "download-desktop-detail": "Ke spuštění vyžaduje Java 21+",
-    "learn-more": "Zjistit více",
     "social-label": "Připojte se ke komunitě",
     "title-highlight-youtube": "YouTube",
     "title-highlight-ytmusic": "YT Music",
@@ -180,7 +182,8 @@
     "backers-all": "Zobrazit vše",
     "backers-loading": "Načítání…",
     "backers-empty": "Buďte první, kdo podpoří Morphe!",
-    "backers-thanks": "Každý podporovatel pomáhá udržet Morphe zdarma a otevřený. Děkujeme vám všem."
+    "backers-thanks": "Každý podporovatel pomáhá udržet Morphe zdarma a otevřený. Děkujeme vám všem.",
+    "why-label": "Why donate"
   },
   "microg": {
     "title": "Stáhnout",
@@ -221,7 +224,8 @@
   "error": {
     "404-title": "404 - Stránka nenalezena",
     "not-found": "Požadovaná stránka nebyla nalezena",
-    "go-home": "Zpět na hlavní stránku"
+    "go-home": "Zpět na hlavní stránku",
+    "404-code": "404"
   },
   "changelog": {
     "title": "Novinky",
@@ -236,7 +240,8 @@
     "view-desktop": "Zobrazit verze Desktop",
     "view-patches": "Zobrazit verze záplat",
     "no-results": "S aktuálními filtry nebyla nalezena žádná vydání.",
-    "no-results-hint": "Zkuste upravit filtry nebo zobrazit předběžné verze."
+    "no-results-hint": "Zkuste upravit filtry nebo zobrazit předběžné verze.",
+    "filter-label": "Filter releases"
   },
   "app-features": {
     "title": "Funkce Aplikace",
@@ -343,6 +348,7 @@
     "meta-title": "Časté dotazy a řešení problémů - Morphe",
     "no-results": "Pro vaše hledání nebyly nalezeny žádné výsledky.",
     "filter-faq": "Časté dotazy",
-    "filter-troubleshooting": "Řešení problémů"
+    "filter-troubleshooting": "Řešení problémů",
+    "clear-search": "Clear search"
   }
 }

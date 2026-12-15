@@ -4,7 +4,10 @@
     "change-language": "Taal wijzigen",
     "theme-toggle": "Thema omschakelen",
     "menu-toggle": "Menu openen",
-    "scroll-to-top": "Naar boven"
+    "scroll-to-top": "Naar boven",
+    "skip-to-content": "Skip to content",
+    "main-navigation": "Main",
+    "breadcrumb": "Breadcrumb"
   },
   "hero": {
     "title": "Transformeer je",
@@ -14,7 +17,6 @@
     "download-detail": "Voor Android-apparaten",
     "download-desktop": "Download Desktop",
     "download-desktop-detail": "Vereist Java 21+ om uit te voeren",
-    "learn-more": "Meer informatie",
     "social-label": "Word lid van de community",
     "title-highlight-youtube": "YouTube",
     "title-highlight-ytmusic": "YT Music",
@@ -180,7 +182,8 @@
     "backers-all": "Alles bekijken",
     "backers-loading": "Laden…",
     "backers-empty": "Wees de eerste die Morphe ondersteunt!",
-    "backers-thanks": "Elke backer helpt Morphe gratis en open te houden. Iedereen bedankt."
+    "backers-thanks": "Elke backer helpt Morphe gratis en open te houden. Iedereen bedankt.",
+    "why-label": "Why donate"
   },
   "microg": {
     "title": "Downloaden",
@@ -221,7 +224,8 @@
   "error": {
     "404-title": "404 - Pagina niet gevonden",
     "not-found": "De pagina is niet gevonden",
-    "go-home": "Ga naar de homepage"
+    "go-home": "Ga naar de homepage",
+    "404-code": "404"
   },
   "changelog": {
     "title": "Wat is er nieuw",
@@ -236,7 +240,8 @@
     "view-desktop": "Desktop-releases bekijken",
     "view-patches": "Patches-releases bekijken",
     "no-results": "Geen releases gevonden met de huidige filters.",
-    "no-results-hint": "Pas de filters aan of toon vooruitgebrachte releases."
+    "no-results-hint": "Pas de filters aan of toon vooruitgebrachte releases.",
+    "filter-label": "Filter releases"
   },
   "app-features": {
     "title": "App-functies",
@@ -343,6 +348,7 @@
     "meta-title": "FAQ & Probleemoplossing - Morphe",
     "no-results": "Geen resultaten gevonden voor je zoekopdracht.",
     "filter-faq": "Veelgestelde vragen",
-    "filter-troubleshooting": "Probleemoplossing"
+    "filter-troubleshooting": "Probleemoplossing",
+    "clear-search": "Clear search"
   }
 }

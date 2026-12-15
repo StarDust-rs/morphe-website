@@ -4,7 +4,10 @@
     "change-language": "Changer de langue",
     "theme-toggle": "Changer le thème",
     "menu-toggle": "Ouvrir le menu",
-    "scroll-to-top": "Retour en haut"
+    "scroll-to-top": "Retour en haut",
+    "skip-to-content": "Skip to content",
+    "main-navigation": "Main",
+    "breadcrumb": "Breadcrumb"
   },
   "hero": {
     "title": "Transformez votre",
@@ -14,7 +17,6 @@
     "download-detail": "Pour appareils Android",
     "download-desktop": "Télécharger Desktop",
     "download-desktop-detail": "Nécessite Java 21+ pour fonctionner",
-    "learn-more": "En savoir plus",
     "social-label": "Rejoindre la communauté",
     "title-highlight-youtube": "YouTube",
     "title-highlight-ytmusic": "YT Music",
@@ -180,7 +182,8 @@
     "backers-all": "Voir tout",
     "backers-loading": "Chargement…",
     "backers-empty": "Soyez le premier à soutenir Morphe !",
-    "backers-thanks": "Chaque soutien aide à garder Morphe gratuit et ouvert. Merci à toutes et à tous."
+    "backers-thanks": "Chaque soutien aide à garder Morphe gratuit et ouvert. Merci à toutes et à tous.",
+    "why-label": "Why donate"
   },
   "microg": {
     "title": "Télécharger",
@@ -221,7 +224,8 @@
   "error": {
     "404-title": "404 - Page non trouvée",
     "not-found": "La page que vous recherchez est introuvable",
-    "go-home": "Aller à l’accueil"
+    "go-home": "Aller à l’accueil",
+    "404-code": "404"
   },
   "changelog": {
     "title": "Nouveautés",
@@ -236,7 +240,8 @@
     "view-desktop": "Voir les versions Desktop",
     "view-patches": "Voir les versions Correctifs",
     "no-results": "Aucune version ne correspond aux filtres actuels.",
-    "no-results-hint": "Modifiez les filtres ou affichez les pré-versions."
+    "no-results-hint": "Modifiez les filtres ou affichez les pré-versions.",
+    "filter-label": "Filter releases"
   },
   "app-features": {
     "title": "Fonctionnalités de l'App",
@@ -343,6 +348,7 @@
     "meta-title": "FAQ et dépannage - Morphe",
     "no-results": "Aucun résultat trouvé pour votre recherche.",
     "filter-faq": "FAQ",
-    "filter-troubleshooting": "Dépannage"
+    "filter-troubleshooting": "Dépannage",
+    "clear-search": "Clear search"
   }
 }

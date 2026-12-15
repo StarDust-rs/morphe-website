@@ -58,7 +58,10 @@
     "change-language": "تغيير اللغة",
     "theme-toggle": "تبديل المظهر",
     "menu-toggle": "تبديل القائمة",
-    "scroll-to-top": "العودة إلى الأعلى"
+    "scroll-to-top": "العودة إلى الأعلى",
+    "skip-to-content": "Skip to content",
+    "main-navigation": "Main",
+    "breadcrumb": "Breadcrumb"
   },
   "hero": {
     "title": "ارتقِ بتجربة",
@@ -68,7 +71,6 @@
     "download-detail": "لأجهزة أندرويد",
     "download-desktop": "تحميل للكمبيوتر",
     "download-desktop-detail": "يتطلب Java 21+ للتشغيل",
-    "learn-more": "اكتشف المزيد",
     "social-label": "انضم إلى مجتمعنا",
     "title-highlight-youtube": "YouTube",
     "title-highlight-ytmusic": "YT Music",
@@ -277,7 +279,8 @@
     "backers-all": "عرض الكل",
     "backers-loading": "جارٍ التحميل…",
     "backers-empty": "كن أول من يدعم Morphe!",
-    "backers-thanks": "كل داعم يساعد في إبقاء Morphe مجانيًا ومفتوح المصدر. شكرًا لكم جميعًا."
+    "backers-thanks": "كل داعم يساعد في إبقاء Morphe مجانيًا ومفتوح المصدر. شكرًا لكم جميعًا.",
+    "why-label": "Why donate"
   },
   "changelog": {
     "title": "ما الجديد",
@@ -292,7 +295,8 @@
     "view-desktop": "عرض إصدارات سطح المكتب",
     "view-patches": "عرض إصدارات التعديلات",
     "no-results": "لم يتم العثور على إصدارات تطابق عوامل التصفية الحالية.",
-    "no-results-hint": "جرّب تعديل عوامل التصفية أو إظهار الإصدارات التجريبية."
+    "no-results-hint": "جرّب تعديل عوامل التصفية أو إظهار الإصدارات التجريبية.",
+    "filter-label": "Filter releases"
   },
   "add-source": {
     "subtitle": "هل تودّ إضافة مصدر التعديل هذا إلى Morphe؟",
@@ -333,7 +337,8 @@
   "error": {
     "go-home": "العودة إلى الصفحة الرئيسية",
     "404-title": "404 - الصفحة غير موجودة",
-    "not-found": "عذراً، الصفحة التي تبحث عنها غير موجودة"
+    "not-found": "عذراً، الصفحة التي تبحث عنها غير موجودة",
+    "404-code": "404"
   },
   "faq-page": {
     "subtitle": "اعثر على إجابات للأسئلة الشائعة وحلول للمشاكل المعروفة",
@@ -343,6 +348,7 @@
     "meta-title": "الأسئلة الشائعة واستكشاف الأخطاء وإصلاحها - Morphe",
     "no-results": "لم يتم العثور على نتائج لبحثك.",
     "filter-faq": "الأسئلة الشائعة",
-    "filter-troubleshooting": "استكشاف الأخطاء وإصلاحها"
+    "filter-troubleshooting": "استكشاف الأخطاء وإصلاحها",
+    "clear-search": "Clear search"
   }
 }

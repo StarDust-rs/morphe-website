@@ -4,7 +4,10 @@
     "change-language": "言語を変更",
     "theme-toggle": "テーマを切り替え",
     "menu-toggle": "メニューを開く",
-    "scroll-to-top": "トップへ戻る"
+    "scroll-to-top": "トップへ戻る",
+    "skip-to-content": "Skip to content",
+    "main-navigation": "Main",
+    "breadcrumb": "Breadcrumb"
   },
   "hero": {
     "title": "生まれ変わる",
@@ -14,7 +17,6 @@
     "download-detail": "Android端末向け",
     "download-desktop": "Desktopをダウンロード",
     "download-desktop-detail": "実行にはJava 21+が必要です",
-    "learn-more": "詳細を見る",
     "social-label": "コミュニティに参加",
     "title-highlight-youtube": "YouTube",
     "title-highlight-ytmusic": "YT Music",
@@ -180,7 +182,8 @@
     "backers-all": "すべて表示",
     "backers-loading": "読み込み中…",
     "backers-empty": "最初にMorpheを支援しましょう！",
-    "backers-thanks": "皆さまのご支援が Morphe を無料でオープンなまま保っています。本当にありがとうございます。"
+    "backers-thanks": "皆さまのご支援が Morphe を無料でオープンなまま保っています。本当にありがとうございます。",
+    "why-label": "Why donate"
   },
   "microg": {
     "title": "ダウンロード:",
@@ -221,7 +224,8 @@
   "error": {
     "404-title": "404 - ページが見つかりません",
     "not-found": "お探しのページが見つかりません",
-    "go-home": "ホームページへ"
+    "go-home": "ホームページへ",
+    "404-code": "404"
   },
   "changelog": {
     "title": "新着情報",
@@ -236,7 +240,8 @@
     "view-desktop": "Desktopのバージョン一覧を見る",
     "view-patches": "パッチのバージョン一覧を見る",
     "no-results": "現在のフィルターに一致するリリースはありません。",
-    "no-results-hint": "フィルターを変更するか、プレリリース版を表示してください。"
+    "no-results-hint": "フィルターを変更するか、プレリリース版を表示してください。",
+    "filter-label": "Filter releases"
   },
   "app-features": {
     "title": "アプリの機能",
@@ -343,6 +348,7 @@
     "meta-title": "FAQとトラブルシューティング - Morphe",
     "no-results": "検索結果が見つかりませんでした。",
     "filter-faq": "よくある質問",
-    "filter-troubleshooting": "トラブルシューティング"
+    "filter-troubleshooting": "トラブルシューティング",
+    "clear-search": "Clear search"
   }
 }

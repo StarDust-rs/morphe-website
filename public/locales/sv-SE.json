@@ -58,7 +58,10 @@
     "theme-toggle": "Växla tema",
     "menu-toggle": "Öppna meny",
     "scroll-to-top": "Skrolla högst upp",
-    "change-language": "Byt språk"
+    "change-language": "Byt språk",
+    "skip-to-content": "Skip to content",
+    "main-navigation": "Main",
+    "breadcrumb": "Breadcrumb"
   },
   "hero": {
     "title": "Omvandla din",
@@ -71,7 +74,6 @@
     "download-detail": "För Android-enheter",
     "download-desktop": "Ladda ner Desktop",
     "download-desktop-detail": "Kräver Java 21+ för att köras",
-    "learn-more": "Läs mer",
     "social-label": "Gå med i communityn",
     "meta-description": "Ladda ner den officiella APK-filen för Morphe. Skapad av tidigare bidragsgivare till ReVanced för att modifiera YouTube, YouTube Music och Reddit med annonsblockering och anpassade funktioner.",
     "meta-title": "Morphe-appen för YouTube och Reddit – OFFICIELL WEBBPLATS"
@@ -277,7 +279,8 @@
     "backers-all": "Se alla",
     "backers-loading": "Läser in …",
     "backers-empty": "Bli den första som stöder Morphe!",
-    "backers-thanks": "Varje supporter hjälper till att hålla Morphe gratis och öppet. Tack till er alla."
+    "backers-thanks": "Varje supporter hjälper till att hålla Morphe gratis och öppet. Tack till er alla.",
+    "why-label": "Why donate"
   },
   "changelog": {
     "title": "Nyheter",
@@ -292,7 +295,8 @@
     "view-desktop": "Visa Desktop-versioner",
     "view-patches": "Visa tilläggsversioner",
     "no-results": "Inga versioner hittades med nuvarande filter.",
-    "no-results-hint": "Justera filtren eller visa förhandsversioner."
+    "no-results-hint": "Justera filtren eller visa förhandsversioner.",
+    "filter-label": "Filter releases"
   },
   "add-source": {
     "subtitle": "Vill du lägga till den här tilläggskällan i Morphe?",
@@ -333,7 +337,8 @@
   "error": {
     "go-home": "Gå till startsidan",
     "404-title": "404 – Sidan hittades inte",
-    "not-found": "Sidan du söker efter hittades inte"
+    "not-found": "Sidan du söker efter hittades inte",
+    "404-code": "404"
   },
   "faq-page": {
     "meta-title": "Vanliga frågor och felsökning – Morphe",
@@ -343,6 +348,7 @@
     "search-placeholder": "Sök bland frågor ...",
     "no-results": "Inga träffar hittades för din sökning.",
     "filter-faq": "Vanliga frågor",
-    "filter-troubleshooting": "Felsökning"
+    "filter-troubleshooting": "Felsökning",
+    "clear-search": "Clear search"
   }
 }
