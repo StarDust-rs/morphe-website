@@ -1,0 +1,354 @@
+{
+  "nav": {
+    "faq": "FAQ",
+    "change-language": "Taal wijzigen",
+    "theme-toggle": "Thema omschakelen",
+    "menu-toggle": "Menu openen",
+    "scroll-to-top": "Naar boven",
+    "skip-to-content": "Skip to content",
+    "main-navigation": "Main",
+    "breadcrumb": "Breadcrumb"
+  },
+  "hero": {
+    "title": "Transformeer je",
+    "title-highlight": "Android-ervaring",
+    "description": "Van de makers van de beste aangepaste YouTube-apps komt Morphe — de krachtige tool waarmee jij de controle hebt",
+    "download": "Morphe downloaden",
+    "download-detail": "Voor Android-apparaten",
+    "download-desktop": "Download Desktop",
+    "download-desktop-detail": "Vereist Java 21+ om uit te voeren",
+    "social-label": "Word lid van de community",
+    "title-highlight-youtube": "YouTube",
+    "title-highlight-ytmusic": "YT Music",
+    "title-highlight-reddit": "Reddit",
+    "meta-description": "Download de officiële Morphe APK. Gemaakt door voormalige ReVanced-bijdragers om YouTube, YouTube Music en Reddit te patchen met advertentieblokkering en aangepaste functies.",
+    "meta-title": "Morphe-app voor YouTube en Reddit - OFFICIËLE SITE"
+  },
+  "how-it-works": {
+    "title": "Hoe Morphe werkt",
+    "subtitle": "Eenvoudig, krachtig en voor iedereen",
+    "step1-title": "1. Download Morphe",
+    "step1-desc": "Download de nieuwste versie van Morphe en installeer deze op je Android-apparaat.",
+    "step2-title": "2. Kies je app",
+    "step2-desc": "Selecteer de app die je wilt aanpassen.",
+    "step3-title": "3. Patches toepassen",
+    "step3-desc": "Morphe past automatisch patches toe.",
+    "step4-title": "4. Installeren en genieten",
+    "step4-desc": "Installeer de aangepaste app en geniet."
+  },
+  "testimonials": {
+    "title": "Wat gebruikers zeggen",
+    "subtitle": "Feedback van echte gebruikers en zeker niet verzonnen",
+    "quote_1": {
+      "text": "Vroeger besteedde ik uren aan het handmatig configureren van patches. Nu klik ik gewoon op 'Patch' en ga een kop koffie zetten. Als ik terugkom, is het klaar. Revolutionair!",
+      "author": "Lisa Smith",
+      "role": "Koffieliefhebber"
+    },
+    "quote_2": {
+      "text": "Elke andere patcher voelt als een hersenoperatie met geblinddoekte ogen. Met Morphe is het een paar klikken en mijn gepatchte app is krachtiger dan ooit.",
+      "author": "Alex Chen",
+      "role": "Powergebruiker"
+    },
+    "quote_3": {
+      "text": "Het is als Vanced, maar beter en zonder die rare bedrijfsfeest-sfeer.",
+      "author": "Sarah Johnson",
+      "role": "Voormalige Vanced-gebruiker"
+    },
+    "quote_4": {
+      "text": "Mijn 87-jarige oma vroeg me waarom mijn YouTube er anders uitziet. Ik liet haar Morphe zien en nu patcht ze apps voor haar hele gepensioneerde gemeenschap.",
+      "author": "David Kin",
+      "role": "Trots kleinzoon"
+    },
+    "quote_5": {
+      "text": "Ik probeerde andere patchers en mijn telefoon vatte vlam. Met Morphe is mijn telefoon perfect aangepast. 10/10 – zou niet spontaan ontbranden.",
+      "author": "Ryan Martinez",
+      "role": "Voorstander van brandveiligheid"
+    },
+    "quote_6": {
+      "text": "Mijn kat duwde mijn telefoon van tafel terwijl Morphe aan het patchen was. De telefoon overleefde en het patchen werd succesvol voltooid. Kat-goedgekeurd.",
+      "author": "Emma Jones",
+      "role": "Kattenbezitter"
+    },
+    "quote_7": {
+      "text": "Ik liet Morphe zien aan mijn technisch onbekwame vader. Nu patcht hij apps beter dan ik. Ik twijfel aan mijn hele IT-carrière.",
+      "author": "Tom Anderson",
+      "role": "Existentiële crisis"
+    },
+    "quote_8": {
+      "text": "Mijn ex-vriendin kwam weer bij me terug nadat ik Morphe begon te gebruiken. Toeval? Ik denk het niet!",
+      "author": "Mike Thompson",
+      "role": "Relatie-expert"
+    },
+    "quote_9": {
+      "text": "Morphe is het enige dat me redt van 60 seconden niet-over-slaan-tandpasta-advertenties.",
+      "author": "Casey Morgan",
+      "role": "Geen tandarts"
+    },
+    "quote_10": {
+      "text": "Ik dacht dat Morphe een obscure Griekse god was. Blijkt dat het beter is.",
+      "author": "Oliver Grant",
+      "role": "Geschiedenisstudent"
+    },
+    "quote_11": {
+      "text": "Voordat ik Morphe ontdekte, dacht ik dat APK een nieuwe K-pop band was. Nu weet ik beter.",
+      "author": "Jeff Cooper",
+      "role": "Verwarde oom"
+    },
+    "quote_12": {
+      "text": "Toen ik zag dat Morphe gratis te downloaden is, reageerde ik zoals bij gratis voedselmonsters. Ik denk niet, ik handel.",
+      "author": "Tyler James",
+      "role": "Reflex-gebaseerde beslisser"
+    },
+    "quote_13": {
+      "text": "Morphe heeft mijn WiFi gerepareerd, mijn belastingen betaald en de honger in de wereld opgelost. Nou ja, niet echt – maar YouTube perfect gepatcht.",
+      "author": "Sarah Williams",
+      "role": "Overdrijver"
+    },
+    "quote_14": {
+      "text": "Ik liet Morphe aan mijn hond zien en nu kan hij beter met technologie omgaan dan ik.",
+      "author": "Kevin Park",
+      "role": "Voormalig tech-expert"
+    },
+    "quote_15": {
+      "text": "Morphe heeft mijn apps zo goed gepatcht dat ik me afvraag of het ook mijn levenskeuzes kan patchen.",
+      "author": "Doug Miller",
+      "role": "Zelfverbetering-enthousiast"
+    },
+    "quote_16": {
+      "text": "Ik klikte op de verkeerde knop en werd per ongeluk miljonair. Geen idee hoe, maar Morphe was betrokken.",
+      "author": "Lucky Luke",
+      "role": "Per ongeluk miljardair"
+    },
+    "quote_17": {
+      "text": "Dankzij Morphe's advertentieblokkering had ik eindelijk de mentale helderheid om mijn onderzoek af te ronden en de loop van de menselijke geschiedenis te veranderen. Morphe verdient de Nobelprijs meer dan ik.",
+      "author": "Dr. Sheldon Lee",
+      "role": "Theoretisch fysicus"
+    },
+    "quote_18": {
+      "text": "Ik liet Morphe aan mijn vrienden zien en nu denken ze dat ik een soort underground technologie-tovenaar ben. Ik corrigeer ze niet.",
+      "author": "Owen Price",
+      "role": "Tovenaar"
+    },
+    "quote_19": {
+      "text": "Morphe blokkeerde zoveel advertenties dat mijn telefoon lichter aanvoelt. Ik denk dat hij emotioneel gewicht verloor.",
+      "author": "Sienna Brooks",
+      "role": "Digitale minimalist"
+    }
+  },
+  "faq": {
+    "title": "Veelgestelde vragen"
+  },
+  "footer": {
+    "description": "Android-app patching van de volgende generatie",
+    "product": "Product",
+    "product-home": "Home",
+    "product-microg": "MicroG downloaden",
+    "product-translate": "Help vertalen",
+    "community": "Community",
+    "support-donate": "Doneren",
+    "copyright": "Open source en voor altijd gratis.",
+    "language": "Taal",
+    "product-changelog": "Wat is er nieuw",
+    "product-faq": "FAQ & Probleemoplossing"
+  },
+  "analytics": {
+    "title": "Analyse",
+    "disclaimer": "Morphe voegt geen analyses of gegevensverzameling toe aan gepatchte apps.",
+    "description": "Deze website gebruikt %s en Google Analytics 4: Geen cookies, geen reclame, geen profilering en geen gegevens worden verkocht of gedeeld."
+  },
+  "donate": {
+    "title": "Ondersteuning",
+    "description": "Je bijdrage helpt Morphe verbeteren",
+    "why-1": "Morphe gratis en open source houden",
+    "why-2": "Doorlopende ontwikkeling ondersteunen",
+    "why-3": "Infrastructuurkosten dekken",
+    "why-4": "Snellere fixes en functies",
+    "oc-title": "Steun ons op Open Collective",
+    "oc-desc": "100% transparant — zie precies hoe elke dollar wordt opgehaald en besteed. Eenmalig of terugkerend, elk bedrag helpt.",
+    "oc-btn": "Doneer nu",
+    "tiers-title": "Kies je ondersteuningsniveau",
+    "tiers-desc": "Elke bijdrage maakt verschil",
+    "tier1-name": "Eenmalig",
+    "tier1-amount": "Willekeurig bedrag",
+    "tier1-desc": "Koop ons een koffie. Een eenmalige bijdrage om je waardering te tonen — geen verplichtingen.",
+    "tier2-name": "Supporter",
+    "tier2-desc": "Word een terugkerende supporter en help ons op lange termijn plannen. Je naam verschijnt in onze lijst met supporters.",
+    "tier3-name": "Mega supporter",
+    "tier3-desc": "Maak een significante impact op de toekomst van Morphe en help ons de regelmatige updates te behouden waar gebruikers van houden. Je naam verschijnt prominent op onze lijst met donateurs.",
+    "tier-contribute": "Bijdragen",
+    "per-month": "/mnd.",
+    "tier-popular": "Populair",
+    "backers-title": "Onze supporters",
+    "backers-all": "Alles bekijken",
+    "backers-loading": "Laden…",
+    "backers-empty": "Wees de eerste die Morphe ondersteunt!",
+    "backers-thanks": "Elke backer helpt Morphe gratis en open te houden. Iedereen bedankt.",
+    "why-label": "Why donate"
+  },
+  "microg": {
+    "title": "Downloaden",
+    "description": "MicroG is vereist voor YouTube Morphe en YT Music Morphe",
+    "download": "MicroG downloaden",
+    "what-title": "Wat is MicroG?",
+    "feature1-title": "Google-diensten",
+    "feature1-desc": "Ondersteuning voor Google Play Services.",
+    "feature2-title": "Privacygericht",
+    "feature2-desc": "Open source herimplementatie van Google-diensten.",
+    "feature3-title": "Eenmalige installatie",
+    "feature3-desc": "Werkt met alle Morphe-apps."
+  },
+  "translate": {
+    "title": "Help ons vertalen",
+    "description": "Maak Morphe wereldwijd toegankelijk",
+    "cta": "Begin met vertalen op",
+    "how-title": "Hoe bijdragen",
+    "step1-title": "1. Meld je aan bij Crowdin",
+    "step1-desc": "Maak een gratis Crowdin-account aan.",
+    "step2-title": "2. Kies je taal",
+    "step2-desc": "Selecteer de taal om te vertalen.",
+    "step3-title": "3. Begin met vertalen",
+    "step3-desc": "Gebruik de eenvoudige Crowdin-interface.",
+    "step4-title": "4. Zie het effect",
+    "step4-desc": "Vertalingen worden in toekomstige versies opgenomen.",
+    "why-title": "Waarom vertalen?",
+    "why-1": "Help je community",
+    "why-2": "Maak Morphe wereldwijd",
+    "why-3": "Draag bij aan open source",
+    "why-subtitle": "Elke vertaalde string brengt Morphe dichter bij iemand die het nodig heeft",
+    "why-1-desc": "Maak Morphe beschikbaar in je moedertaal zodat iedereen om je heen het zonder belemmeringen kan gebruiken.",
+    "why-2-desc": "Bereik miljoenen gebruikers over de hele wereld door Morphe naar nieuwe talen en regio's te brengen.",
+    "why-3-desc": "Vertalen is een betekenisvolle vorm van open source bijdragen — geen programmeervaardigheden vereist.",
+    "why-4": "Zie jouw Impact",
+    "why-4-desc": "Jouw vertalingen worden beoordeeld en meegeleverd in echte Morphe-releases, waarmee gebruikers over de hele wereld worden bereikt."
+  },
+  "error": {
+    "404-title": "404 - Pagina niet gevonden",
+    "not-found": "De pagina is niet gevonden",
+    "go-home": "Ga naar de homepage",
+    "404-code": "404"
+  },
+  "changelog": {
+    "title": "Wat is er nieuw",
+    "subtitle": "Volledige geschiedenis van updates en verbeteringen",
+    "filter-all": "Alles",
+    "filter-manager": "Manager",
+    "filter-desktop": "Desktop",
+    "filter-patches": "Patches",
+    "show-dev": "Vooruitgebrachte releases tonen",
+    "older-releases": "Op zoek naar oudere releases?",
+    "view-manager": "Manager-releases bekijken",
+    "view-desktop": "Desktop-releases bekijken",
+    "view-patches": "Patches-releases bekijken",
+    "no-results": "Geen releases gevonden met de huidige filters.",
+    "no-results-hint": "Pas de filters aan of toon vooruitgebrachte releases.",
+    "filter-label": "Filter releases"
+  },
+  "app-features": {
+    "title": "App-functies",
+    "subtitle": "Krachtige patches voor je favoriete apps",
+    "tab-youtube": "YouTube Morphe",
+    "tab-ytmusic": "YT Music Morphe",
+    "tab-reddit": "Reddit Morphe",
+    "youtube-desc": "Een aangepaste YouTube-ervaring met advertentieblokkering, SponsorBlock-ondersteuning, verbeterde spelerbesturing en geavanceerde privacyverbeteringen",
+    "ad-blocking": "Advertentieblokkering",
+    "yt-ad-blocking-desc": "Verwijdert alle advertenties uit de startpagina-feed en de videospeler voor ononderbroken weergave.",
+    "sponsorblock": "SponsorBlock",
+    "sponsorblock-desc": "Slaat automatisch gesponsorde segmenten en andere niet-essentiële delen van video's over.",
+    "return-dislikes": "Dislikes Terugbrengen",
+    "return-dislikes-desc": "Toont door de community aangedreven dislike-aantallen zodat je betere kijkbeslissingen kunt nemen.",
+    "ui-customization": "UI-aanpassing",
+    "yt-ui-desc": "Verberg Shorts, pas de navigatiebalk aan en verwijder ongewenste lay-outelementen.",
+    "player-enhancements": "Spelerverbeteringen",
+    "player-desc": "Aangepaste afspeelsnelheden, standaard videokwaliteit en verbeterd seekbar-gedrag.",
+    "swipe-controls": "Veegbediening",
+    "swipe-desc": "Pas helderheid en volume aan met intuïtieve aanraakgebaren.",
+    "themes": "Thema-aanpassing",
+    "yt-themes-desc": "Puur zwart, Material You en extra themastijlen.",
+    "privacy": "Privacyverbeteringen",
+    "yt-privacy-desc": "Reinigt deellinks door trackingparameters te verwijderen.",
+    "ytmusic-desc": "Een verbeterde YouTube Music-ervaring met advertentieblokkering, aanpasbare thema's, audioverbetering en een overzichtelijkere interface",
+    "ytm-ad-desc": "Verwijdert alle advertenties tijdens het afspelen van muziek.",
+    "audio-quality": "Audiokwaliteit",
+    "audio-desc": "Dynamisch bereikcompressie uitschakelen en originele audiosporen verkiezen.",
+    "ytm-themes-desc": "Aangepaste donkere en lichte achtergronden inclusief Material You-stijlen.",
+    "interface-cleanup": "Interface opruimen",
+    "ytm-ui-desc": "Verberg onnodige knoppen en UI-componenten voor een overzichtelijkere ervaring.",
+    "repeat": "Permanente Herhaling",
+    "repeat-desc": "Verbeterd herhalingsgedrag dat tussen sessies blijft bestaan.",
+    "link-sanitization": "Link opschonen",
+    "ytm-link-desc": "Verwijdert trackingparameters uit gedeelde links.",
+    "custom-branding": "Aangepaste Branding",
+    "branding-desc": "Optionele aanpassing van app-naam en -icoon.",
+    "nav-bar": "Navigatiebalk",
+    "nav-bar-desc": "Verberg of pas de onderste navigatiebalk en de labels aan om rommel te verminderen.",
+    "reddit-desc": "Een gestroomlijnde Reddit-ervaring met advertentieblokkering, interface-aanpassing, directe linkverwerking en verbeterde privacy",
+    "reddit-ad-desc": "Verwijdert in-feed advertenties voor een overzichtelijkere browse-ervaring.",
+    "reddit-ui-desc": "Verberg navigatieknoppen, zijbalkelementen en aanbevolen planken.",
+    "auto-dismiss": "Automatisch Dialoogvenster Sluiten",
+    "dismiss-desc": "Verwijdert automatisch herhaalde community-waarschuwingspopups.",
+    "direct-links": "Directe Externe Links",
+    "direct-links-desc": "Open links zonder omleidingstracking en ga direct naar de bestemming.",
+    "reddit-link-desc": "Verwijdert trackingparameters uit gedeelde URL's voor betere privacy.",
+    "clean-nav": "Overzichtelijkere Navigatie",
+    "clean-nav-desc": "Vereenvoudige lay-out met minder afleiding voor gefocust browsen.",
+    "screenshot": "Screenshot-vrijheid",
+    "screenshot-desc": "Schakelt de popup uit die verschijnt bij het maken van screenshots in de app.",
+    "spoof-signature": "Meldingsfix",
+    "spoof-signature-desc": "Vervalst de app-handtekening om pushmeldingen te herstellen die mogelijk verbroken zijn na het patchen."
+  },
+  "community": {
+    "subtitle": "Volg ons, meld problemen en help Morphe beter te maken",
+    "github-desc": "Bladér door de broncode, meld bugs en draag bij aan Morphe-ontwikkeling.",
+    "reddit-desc": "Neem deel aan discussies, deel tips en maak contact met andere Morphe-gebruikers.",
+    "crowdin-desc": "Help Morphe in jouw taal te vertalen en maak het voor iedereen toegankelijk.",
+    "patches-title": "Meer apps",
+    "patches-desc": "Door de community onderhouden patchpakketten, gebouwd en ondersteund door eindgebruikers."
+  },
+  "add-source": {
+    "subtitle": "Wil je deze patchbron toevoegen aan Morphe?",
+    "source-label": "Bron",
+    "only-app": "Alleen deze app wordt toegevoegd. Andere apps kun je toevoegen via de lijst met apps van de bron",
+    "only-universal": "Alleen de universele patches worden toegevoegd. Je kunt apps toevoegen via de app-lijst van de bron",
+    "warning": "Voeg alleen bronnen toe van auteurs die je vertrouwt. Patchbronnen kunnen je apps wijzigen",
+    "open-btn": "Openen in Morphe",
+    "back-home": "Terug naar startpagina",
+    "go-back": "Ga terug",
+    "success-title": "Morphe openen…",
+    "success-subtitle": "De bron wordt toegevoegd. Je kunt deze pagina sluiten",
+    "development-title": "In ontwikkeling",
+    "development-subtitle": "Deze Morphe patch-bron is nog in ontwikkeling. Kom later terug.",
+    "desktop-title": "Openen op Android",
+    "desktop-subtitle": "Deze link voegt een patchbron toe aan Morphe, waarvoor een Android-apparaat nodig is",
+    "blocked-title": "Bron geblokkeerd",
+    "blocked-subtitle": "Deze patchbron is gemarkeerd als onveilig en kan niet aan Morphe worden toegevoegd",
+    "blocked-warning": "Repositories die schadelijke patches verspreiden, zich voordoen als andere ontwikkelaars of onze servicevoorwaarden schenden, worden geblokkeerd om gebruikers te beschermen",
+    "blocked-reason-label": "Categorie",
+    "blocked-reason-impersonation": "Identiteitsfraude",
+    "blocked-reason-malware": "Kwaadaardige patches",
+    "blocked-reason-tos": "Schending van servicevoorwaarden",
+    "blocked-reason-dropped": "Stopgezet",
+    "blocked-reason-test": "Testinvoer",
+    "blocklist-updated": "Bloklijst bijgewerkt op {{date}}",
+    "desktop-qr-caption": "Scan met de camera van je telefoon om door te gaan",
+    "desktop-qr-alt": "QR-code die deze link op je telefoon opent",
+    "desktop-copy-link": "Paginalink kopiëren",
+    "desktop-copy-link-done": "Paginalink gekopieerd!",
+    "desktop-expandable-title": "Gebruik je Morphe Desktop?",
+    "desktop-repo-title": "Morphe Desktop & Git-repository",
+    "desktop-repo-desc": "Kopieer de repository-URL en voeg deze toe onder Bronnen in Morphe Desktop:",
+    "desktop-copy-repo": "Repository-URL kopiëren",
+    "desktop-copy-repo-done": "Repository-URL gekopieerd!",
+    "desktop-android-hint": "Zit je al op je Android-apparaat?"
+  },
+  "faq-page": {
+    "subtitle": "Vind antwoorden op veelgestelde vragen en oplossingen voor bekende problemen",
+    "title": "FAQ & Probleemoplossing",
+    "search-placeholder": "Vragen zoeken...",
+    "meta-description": "Morphe FAQ & Probleemoplossing - Vind antwoorden op veelgestelde vragen en oplossingen voor bekende problemen",
+    "meta-title": "FAQ & Probleemoplossing - Morphe",
+    "no-results": "Geen resultaten gevonden voor je zoekopdracht.",
+    "filter-faq": "Veelgestelde vragen",
+    "filter-troubleshooting": "Probleemoplossing",
+    "clear-search": "Clear search"
+  }
+}

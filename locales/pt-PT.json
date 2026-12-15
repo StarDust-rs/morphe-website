@@ -1,0 +1,354 @@
+{
+  "nav": {
+    "faq": "常见问题",
+    "change-language": "Alterar idioma",
+    "theme-toggle": "Alternar tema",
+    "menu-toggle": "Abrir menu",
+    "scroll-to-top": "Voltar ao topo",
+    "skip-to-content": "Skip to content",
+    "main-navigation": "Main",
+    "breadcrumb": "Breadcrumb"
+  },
+  "hero": {
+    "title": "Transforma a tua",
+    "title-highlight": "experiência Android",
+    "description": "Dos criadores das melhores apps modificadas do YouTube, chega o Morphe — a poderosa ferramenta de modificação de aplicações que te dá controlo total",
+    "download": "Transferir Morphe",
+    "download-detail": "Para dispositivos Android",
+    "download-desktop": "Transferir Desktop",
+    "download-desktop-detail": "Requer Java 21+ para executar",
+    "social-label": "Junte-se à comunidade",
+    "title-highlight-youtube": "YouTube",
+    "title-highlight-ytmusic": "YT Music",
+    "title-highlight-reddit": "Reddit",
+    "meta-description": "Transfira o APK oficial do Morphe. Criado por ex-colaboradores do ReVanced para aplicar patches ao YouTube, YouTube Music e Reddit com bloqueio de anúncios e funcionalidades personalizadas.",
+    "meta-title": "App Morphe para YouTube e Reddit - SITE OFICIAL"
+  },
+  "how-it-works": {
+    "title": "Como funciona o Morphe",
+    "subtitle": "Simples, poderoso e para todos",
+    "step1-title": "1. Transferir Morphe",
+    "step1-desc": "Transfere a versão mais recente do Morphe e instala no teu dispositivo Android.",
+    "step2-title": "2. Escolhe a app",
+    "step2-desc": "Selecione a aplicação que deseja modificar.",
+    "step3-title": "3. Aplicar patches",
+    "step3-desc": "O Morphe irá modificar automaticamente a app selecionada.",
+    "step4-title": "4. Instalar e desfrutar",
+    "step4-desc": "Instala a app modificada e desfruta da experiência."
+  },
+  "testimonials": {
+    "title": "O que os utilizadores dizem",
+    "subtitle": "Feedback de utilizadores reais e definitivamente não inventado",
+    "quote_1": {
+      "text": "Antes passava horas a configurar patches manualmente. Agora basta clicar em 'Patch' e ir tomar um café. Quando volto, está tudo feito. Revolucionário!",
+      "author": "Lisa Smith",
+      "role": "Amante de café"
+    },
+    "quote_2": {
+      "text": "Todos os outros patchers parecem uma operação cerebral com os olhos vendados. Com o Morphe são apenas alguns cliques e a minha app patchada está mais potente do que nunca.",
+      "author": "Alex Chen",
+      "role": "Utilizador avançado"
+    },
+    "quote_3": {
+      "text": "É como o Vanced, mas melhor e sem aquela estranha vibe de festa corporativa.",
+      "author": "Sarah Johnson",
+      "role": "Ex-utilizadora do Vanced"
+    },
+    "quote_4": {
+      "text": "A minha avó de 87 anos perguntou-me porque é que o meu YouTube parecia diferente. Mostrei-lhe o Morphe e agora patcha apps para toda a comunidade de reformados dela.",
+      "author": "David Kin",
+      "role": "Netos orgulhoso"
+    },
+    "quote_5": {
+      "text": "Experimentei outros patchers e o meu telemóvel incendiou-se. Com o Morphe, o meu telemóvel está perfeitamente modificado. 10/10 — não explodiria novamente.",
+      "author": "Ryan Martinez",
+      "role": "Defensor da segurança contra incêndios"
+    },
+    "quote_6": {
+      "text": "O meu gato derrubou o telemóvel da mesa enquanto o Morphe estava a patchar. O telemóvel sobreviveu e o patch foi concluído com sucesso. Gato aprovado.",
+      "author": "Emma Jones",
+      "role": "Dono de gato"
+    },
+    "quote_7": {
+      "text": "Mostrei o Morphe ao meu pai, que não percebe nada de tecnologia. Agora patcha apps melhor do que eu. Estou a questionar toda a minha carreira em TI.",
+      "author": "Tom Anderson",
+      "role": "Em crise existencial"
+    },
+    "quote_8": {
+      "text": "A minha ex-namorada voltou comigo depois de eu começar a usar o Morphe. Coincidência? Acho que não!",
+      "author": "Mike Thompson",
+      "role": "Especialista em relacionamentos"
+    },
+    "quote_9": {
+      "text": "O Morphe é a única coisa que me salva de anúncios de 60 segundos de pasta de dentes que não podem ser ignorados.",
+      "author": "Casey Morgan",
+      "role": "Não é dentista"
+    },
+    "quote_10": {
+      "text": "Pensei que o Morphe fosse um obscuro deus grego. Na verdade, é melhor.",
+      "author": "Oliver Grant",
+      "role": "Estudante de história"
+    },
+    "quote_11": {
+      "text": "Antes de descobrir o Morphe, pensei que APK fosse uma nova banda de K-pop. Agora sei melhor.",
+      "author": "Jeff Cooper",
+      "role": "Tio confuso"
+    },
+    "quote_12": {
+      "text": "Quando vi que o Morphe era gratuito para download, reagi como se me oferecessem amostras gratuitas de comida. Não penso, ajo.",
+      "author": "Tyler James",
+      "role": "Tomador de decisões por reflexo"
+    },
+    "quote_13": {
+      "text": "O Morphe consertou o meu Wi-Fi, pagou os meus impostos e resolveu a fome mundial. Na verdade, não — mas patchou o YouTube perfeitamente.",
+      "author": "Sarah Williams",
+      "role": "Exageradora profissional"
+    },
+    "quote_14": {
+      "text": "Mostrei o Morphe ao meu cão e agora ele lida melhor com tecnologia do que eu.",
+      "author": "Kevin Park",
+      "role": "Ex especialista em tecnologia"
+    },
+    "quote_15": {
+      "text": "O Morphe patchou as minhas apps tão bem que agora me pergunto se ele também pode patchar as minhas escolhas de vida.",
+      "author": "Doug Miller",
+      "role": "Entusiasta da autoaperfeiçoamento"
+    },
+    "quote_16": {
+      "text": "Cliquei no botão errado e acidentalmente tornei-me milionário. Não sei como aconteceu, mas o Morphe esteve envolvido.",
+      "author": "Lucky Luke",
+      "role": "Bilionário acidental"
+    },
+    "quote_17": {
+      "text": "Graças ao bloqueio de anúncios do Morphe, finalmente tive clareza mental para terminar a minha pesquisa e mudar o curso da história humana. O Morphe merece o Prémio Nobel mais do que eu.",
+      "author": "Dr. Sheldon Lee",
+      "role": "Físico teórico"
+    },
+    "quote_18": {
+      "text": "Mostrei o Morphe aos meus amigos e agora eles pensam que sou algum tipo de mago tecnológico underground. Não os corrijo.",
+      "author": "Owen Price",
+      "role": "Mago"
+    },
+    "quote_19": {
+      "text": "O Morphe bloqueou tantos anúncios que o meu telemóvel parece mais leve. Acho que perdeu peso emocional.",
+      "author": "Sienna Brooks",
+      "role": "Minimalista digital"
+    }
+  },
+  "faq": {
+    "title": "Perguntas frequentes"
+  },
+  "footer": {
+    "description": "Patching de aplicações Android de nova geração",
+    "product": "Produto",
+    "product-home": "Início",
+    "product-microg": "Transferir MicroG",
+    "product-translate": "Ajudar a traduzir",
+    "community": "Comunidade",
+    "support-donate": "Doar",
+    "copyright": "Open source e gratuito para sempre.",
+    "language": "Idioma",
+    "product-changelog": "Novidades",
+    "product-faq": "FAQ e Resolução de Problemas"
+  },
+  "analytics": {
+    "title": "Análise",
+    "disclaimer": "A Morphe não adiciona análise nem recolha de dados a aplicações corrigidas.",
+    "description": "Este site utiliza %s e Google Analytics 4: Sem cookies, sem publicidade, sem criação de perfis e sem venda ou partilha de dados."
+  },
+  "donate": {
+    "title": "Suporte",
+    "description": "A tua contribuição ajuda a melhorar o Morphe",
+    "why-1": "Manter o Morphe gratuito e open source",
+    "why-2": "Apoiar o desenvolvimento contínuo",
+    "why-3": "Cobrir custos de infraestrutura",
+    "why-4": "Correções e funcionalidades mais rápidas",
+    "oc-title": "Apoie-nos no Open Collective",
+    "oc-desc": "100% transparente — veja exatamente como cada dólar é angariado e gasto. Único ou recorrente, qualquer valor ajuda.",
+    "oc-btn": "Doar agora",
+    "tiers-title": "Escolha o seu nível de apoio",
+    "tiers-desc": "Cada contribuição faz a diferença",
+    "tier1-name": "Único",
+    "tier1-amount": "Qualquer valor",
+    "tier1-desc": "Ofereça-nos um café. Uma contribuição única para mostrar o seu apoio — sem compromisso.",
+    "tier2-name": "Apoiante",
+    "tier2-desc": "Torne-se um apoiante recorrente e ajude-nos a planear a longo prazo. O seu nome aparecerá na lista de apoiantes.",
+    "tier3-name": "Mega apoiante",
+    "tier3-desc": "Causa um impacto significativo no futuro do Morphe e ajude-nos a manter as atualizações regulares que os utilizadores adoram. O seu nome aparece em destaque na nossa lista de apoiadores.",
+    "tier-contribute": "Contribuir",
+    "per-month": "/mês",
+    "tier-popular": "Popular",
+    "backers-title": "Os nossos apoiantes",
+    "backers-all": "Ver todos",
+    "backers-loading": "A carregar…",
+    "backers-empty": "Seja o primeiro a apoiar o Morphe!",
+    "backers-thanks": "Cada apoiante ajuda a manter o Morphe gratuito e aberto. Obrigado a todos.",
+    "why-label": "Why donate"
+  },
+  "microg": {
+    "title": "Transferir",
+    "description": "MicroG é necessário para YouTube Morphe e YT Music Morphe",
+    "download": "Transferir MicroG",
+    "what-title": "O que é o MicroG?",
+    "feature1-title": "Serviços Google",
+    "feature1-desc": "Suporte ao Google Play Services.",
+    "feature2-title": "Privacidade",
+    "feature2-desc": "Implementação open source dos serviços Google.",
+    "feature3-title": "Instalação única",
+    "feature3-desc": "Funciona com todas as apps Morphe."
+  },
+  "translate": {
+    "title": "Ajuda-nos a traduzir",
+    "description": "Ajuda a tornar o Morphe acessível globalmente",
+    "cta": "Começar a traduzir em",
+    "how-title": "Como contribuir",
+    "step1-title": "1. Regista-te no Crowdin",
+    "step1-desc": "Cria uma conta gratuita no Crowdin.",
+    "step2-title": "2. Escolhe o idioma",
+    "step2-desc": "Seleciona o idioma a traduzir.",
+    "step3-title": "3. Traduz",
+    "step3-desc": "Traduz usando a interface simples.",
+    "step4-title": "4. Vê o impacto",
+    "step4-desc": "As traduções serão incluídas futuramente.",
+    "why-title": "Porquê traduzir?",
+    "why-1": "Ajudar a comunidade",
+    "why-2": "Tornar o Morphe global",
+    "why-3": "Contribuir para open source",
+    "why-subtitle": "Cada string traduzida aproxima o Morphe de alguém que precisa dele",
+    "why-1-desc": "Torna o Morphe disponível na tua língua nativa para que todos ao teu redor possam aproveitá-lo sem barreiras.",
+    "why-2-desc": "Alcança milhões de utilizadores em todo o mundo levando o Morphe a novos idiomas e regiões.",
+    "why-3-desc": "A tradução é uma forma significativa de contribuição open source — não são necessárias competências de programação.",
+    "why-4": "Vê o teu Impacto",
+    "why-4-desc": "As tuas traduções são revistas e incluídas em versões reais do Morphe, chegando a utilizadores em todo o mundo."
+  },
+  "error": {
+    "404-title": "404 - Página não encontrada",
+    "not-found": "A página não foi encontrada",
+    "go-home": "Ir para a página inicial",
+    "404-code": "404"
+  },
+  "changelog": {
+    "title": "Novidades",
+    "subtitle": "Histórico completo de atualizações e melhorias",
+    "filter-all": "Todos",
+    "filter-manager": "Manager",
+    "filter-desktop": "Desktop",
+    "filter-patches": "Patches",
+    "show-dev": "Mostrar pré-lançamentos",
+    "older-releases": "À procura de versões antigas?",
+    "view-manager": "Ver versões do Manager",
+    "view-desktop": "Ver versões do Desktop",
+    "view-patches": "Ver versões de Patches",
+    "no-results": "Não foram encontradas versões com os filtros atuais.",
+    "no-results-hint": "Experimente ajustar os filtros ou mostrar os pré-lançamentos.",
+    "filter-label": "Filter releases"
+  },
+  "app-features": {
+    "title": "Funcionalidades da App",
+    "subtitle": "Patches poderosos para as tuas apps favoritas",
+    "tab-youtube": "YouTube Morphe",
+    "tab-ytmusic": "YT Music Morphe",
+    "tab-reddit": "Reddit Morphe",
+    "youtube-desc": "Uma experiência YouTube personalizada com bloqueio de anúncios, suporte ao SponsorBlock, controlos de leitor melhorados e melhorias avançadas de privacidade",
+    "ad-blocking": "Bloqueio de Anúncios",
+    "yt-ad-blocking-desc": "Remove todos os anúncios do feed inicial e do leitor de vídeo para uma visualização ininterrupta.",
+    "sponsorblock": "SponsorBlock",
+    "sponsorblock-desc": "Ignora automaticamente segmentos patrocinados e outras partes não essenciais dos vídeos.",
+    "return-dislikes": "Restaurar Dislikes",
+    "return-dislikes-desc": "Apresenta contagens de dislikes alimentadas pela comunidade para que possas tomar melhores decisões de visualização.",
+    "ui-customization": "Personalização de UI",
+    "yt-ui-desc": "Ocultar Shorts, ajustar a barra de navegação e remover elementos de layout indesejados.",
+    "player-enhancements": "Melhorias do Leitor",
+    "player-desc": "Velocidades de reprodução personalizadas, qualidade de vídeo padrão e comportamento melhorado da barra de procura.",
+    "swipe-controls": "Controlos de Deslize",
+    "swipe-desc": "Ajusta o brilho e o volume com gestos táteis intuitivos.",
+    "themes": "Personalização de Temas",
+    "yt-themes-desc": "Preto puro, Material You e estilos de tema adicionais.",
+    "privacy": "Melhorias de Privacidade",
+    "yt-privacy-desc": "Limpa links de partilha removendo parâmetros de rastreamento.",
+    "ytmusic-desc": "Uma experiência YouTube Music melhorada com bloqueio de anúncios, temas personalizáveis, melhorias de áudio e uma interface mais limpa",
+    "ytm-ad-desc": "Remove todos os anúncios durante a reprodução de música.",
+    "audio-quality": "Qualidade de Áudio",
+    "audio-desc": "Desativar compressão de gama dinâmica e preferir faixas de áudio originais.",
+    "ytm-themes-desc": "Fundos escuros e claros personalizados incluindo estilos Material You.",
+    "interface-cleanup": "Limpeza de Interface",
+    "ytm-ui-desc": "Oculta botões desnecessários e componentes de UI para uma experiência mais limpa.",
+    "repeat": "Repetição Permanente",
+    "repeat-desc": "Comportamento de repetição melhorado que persiste entre sessões.",
+    "link-sanitization": "Limpeza de Links",
+    "ytm-link-desc": "Remove parâmetros de rastreamento de links partilhados.",
+    "custom-branding": "Marca Personalizada",
+    "branding-desc": "Personalização opcional do nome e ícone da app.",
+    "nav-bar": "Barra de Navegação",
+    "nav-bar-desc": "Oculta ou personaliza a barra de navegação inferior e os seus rótulos para reduzir a desordem.",
+    "reddit-desc": "Uma experiência Reddit otimizada com bloqueio de anúncios, personalização de interface, tratamento direto de links e privacidade melhorada",
+    "reddit-ad-desc": "Remove anúncios no feed para uma experiência de navegação mais limpa.",
+    "reddit-ui-desc": "Oculta botões de navegação, elementos da barra lateral e prateleiras recomendadas.",
+    "auto-dismiss": "Fechar Diálogos Automaticamente",
+    "dismiss-desc": "Remove automaticamente popups repetitivos de aviso da comunidade.",
+    "direct-links": "Links Externos Diretos",
+    "direct-links-desc": "Abre links sem rastreamento de redirecionamento, indo diretamente ao destino.",
+    "reddit-link-desc": "Remove parâmetros de rastreamento de URLs partilhados para melhor privacidade.",
+    "clean-nav": "Navegação mais Limpa",
+    "clean-nav-desc": "Layout simplificado com menos distrações para navegação focada.",
+    "screenshot": "Liberdade de Capturas",
+    "screenshot-desc": "Desativa o popup que aparece ao fazer capturas de ecrã dentro da app.",
+    "spoof-signature": "Correção de Notificações",
+    "spoof-signature-desc": "Falsifica a assinatura da app para restaurar notificações push que podem estar quebradas após o patch."
+  },
+  "community": {
+    "subtitle": "Segue-nos, reporta problemas e ajuda a melhorar o Morphe",
+    "github-desc": "Navega pelo código-fonte, reporta bugs e contribui para o desenvolvimento do Morphe.",
+    "reddit-desc": "Participa em discussões, partilha dicas e liga-te a outros utilizadores do Morphe.",
+    "crowdin-desc": "Ajuda a traduzir o Morphe para a tua língua e torna-o acessível a todos.",
+    "patches-title": "Mais aplicações",
+    "patches-desc": "Pacotes de patches mantidos pela comunidade, criados e suportados por utilizadores finais."
+  },
+  "add-source": {
+    "subtitle": "Deseja adicionar esta fonte de patches ao Morphe?",
+    "source-label": "Fonte",
+    "only-app": "Só esta aplicação é adicionada. Pode adicionar outras aplicações a partir da lista de aplicações da fonte",
+    "only-universal": "Apenas os patches universais são adicionados. Pode adicionar aplicações a partir da lista de aplicações da fonte",
+    "warning": "Adicione apenas fontes de autores em quem confia. As fontes de patches podem modificar as suas aplicações",
+    "open-btn": "Abrir no Morphe",
+    "back-home": "Voltar à página inicial",
+    "go-back": "Voltar",
+    "success-title": "A abrir Morphe…",
+    "success-subtitle": "A fonte está a ser adicionada. Pode fechar esta página",
+    "development-title": "Em desenvolvimento",
+    "development-subtitle": "Esta fonte de patches do Morphe ainda está a ser desenvolvida. Por favor, verifique novamente mais tarde.",
+    "desktop-title": "Abrir no Android",
+    "desktop-subtitle": "Este link adiciona uma fonte de patches ao Morphe, o que requer um dispositivo Android",
+    "blocked-title": "Fonte bloqueada",
+    "blocked-subtitle": "Esta fonte de patches foi marcada como não segura e não pode ser adicionada ao Morphe",
+    "blocked-warning": "Os repositórios que distribuem patches maliciosos, se fazem passar por outros programadores ou violam os nossos termos de serviço são bloqueados para proteger os utilizadores",
+    "blocked-reason-label": "Categoria",
+    "blocked-reason-impersonation": "Falsificação de identidade",
+    "blocked-reason-malware": "Patches maliciosos",
+    "blocked-reason-tos": "Violação dos termos de serviço",
+    "blocked-reason-dropped": "Descontinuado",
+    "blocked-reason-test": "Entrada de teste",
+    "blocklist-updated": "Lista de bloqueio atualizada a {{date}}",
+    "desktop-qr-caption": "Digitalize com a câmara do seu telemóvel para continuar",
+    "desktop-qr-alt": "Código QR que abre esta ligação no seu telemóvel",
+    "desktop-copy-link": "Copiar link da página",
+    "desktop-copy-link-done": "Link da página copiado!",
+    "desktop-expandable-title": "Usa o Morphe Desktop?",
+    "desktop-repo-title": "Morphe Desktop e Repositório Git",
+    "desktop-repo-desc": "Copie o URL do repositório e adicione-o em Fontes no Morphe Desktop:",
+    "desktop-copy-repo": "Copiar URL do repositório",
+    "desktop-copy-repo-done": "URL do repositório copiado!",
+    "desktop-android-hint": "Já está no seu dispositivo Android?"
+  },
+  "faq-page": {
+    "subtitle": "Encontre respostas para perguntas comuns e soluções para problemas conhecidos",
+    "title": "Perguntas Frequentes e Resolução de Problemas",
+    "search-placeholder": "Pesquisar perguntas...",
+    "meta-description": "FAQ e Resolução de Problemas do Morphe - Encontre respostas para perguntas comuns e soluzioni a problemi noti",
+    "meta-title": "FAQ e Resolução de Problemas - Morphe",
+    "no-results": "Nenhum resultado encontrado para a sua pesquisa.",
+    "filter-faq": "FAQ",
+    "filter-troubleshooting": "Resolução de problemas",
+    "clear-search": "Clear search"
+  }
+}

@@ -1,0 +1,354 @@
+{
+  "footer": {
+    "product-home": "Home",
+    "product-microg": "Download MicroG",
+    "support-donate": "Donate",
+    "product-changelog": "What's New",
+    "product-faq": "FAQ & Troubleshooting",
+    "description": "Next generation Android app patching",
+    "product": "Product",
+    "product-translate": "Help translate",
+    "community": "Community",
+    "language": "Language",
+    "copyright": "Open source and free forever."
+  },
+  "translate": {
+    "title": "Help Us Translate",
+    "description": "Make Morphe accessible to millions of users worldwide by translating it into your language",
+    "cta": "Start Translating on",
+    "how-title": "How to contribute",
+    "step1-title": "1. Sign Up for Crowdin",
+    "step1-desc": "Create a free Crowdin account. It only takes a minute and gives you access to translate Morphe and other open source projects.",
+    "step2-title": "2. Choose Your Language",
+    "step2-desc": "Select the language you want to translate into. You can contribute to new translations or improve existing ones.",
+    "step3-title": "3. Start Translating",
+    "step3-desc": "Use Crowdin's intuitive interface to translate strings. Every contribution helps make Morphe accessible to more users.",
+    "step4-title": "4. See Your Impact",
+    "step4-desc": "Your translations will be reviewed and included in future Morphe releases, helping users around the world.",
+    "why-title": "Why Translate?",
+    "why-subtitle": "Every translated string brings Morphe closer to someone who needs it",
+    "why-1": "Help Your Community",
+    "why-1-desc": "Make Morphe available in your native language so everyone around you can enjoy it without barriers.",
+    "why-2": "Make Morphe Global",
+    "why-2-desc": "Reach millions of users across the world by bringing Morphe to new languages and regions.",
+    "why-3": "Contribute to Open Source",
+    "why-3-desc": "Translation is a meaningful form of open source contribution — no coding skills required.",
+    "why-4": "See Your Impact",
+    "why-4-desc": "Your translations are reviewed and shipped in real Morphe releases, reaching users around the world."
+  },
+  "analytics": {
+    "title": "Analytics",
+    "description": "This website uses %s and Google Analytics 4: No cookies, no advertising, no profiling, and no data is sold or shared.",
+    "disclaimer": "Morphe does not add analytics or data collection to any patched apps."
+  },
+  "microg": {
+    "title": "Download",
+    "description": "MicroG is required to use YouTube Morphe and YT Music Morphe",
+    "download": "Download MicroG",
+    "what-title": "What is MicroG?",
+    "feature1-title": "Google Services",
+    "feature1-desc": "MicroG provides Google Play Services support, enabling the use of your Google account with YouTube Morphe and YT Music Morphe.",
+    "feature2-title": "Privacy Focused",
+    "feature2-desc": "MicroG is an open-source reimplementation of Google services that respects your privacy while providing essential functionality.",
+    "feature3-title": "One-Time Install",
+    "feature3-desc": "Install MicroG once and it works with all your Morphe apps. No need to reinstall when updating YouTube Morphe and YT Music Morphe."
+  },
+  "nav": {
+    "faq": "FAQ",
+    "theme-toggle": "Toggle theme",
+    "menu-toggle": "Toggle menu",
+    "scroll-to-top": "Scroll to top",
+    "change-language": "Change language",
+    "skip-to-content": "Skip to content",
+    "main-navigation": "Main",
+    "breadcrumb": "Breadcrumb"
+  },
+  "hero": {
+    "title": "Transform Your",
+    "title-highlight": "Android Experience",
+    "title-highlight-youtube": "YouTube",
+    "title-highlight-ytmusic": "YT Music",
+    "title-highlight-reddit": "Reddit",
+    "description": "From the developers that brought you the greatest modded YouTube apps, comes Morphe - the powerful app modification tool that puts you in control",
+    "download": "Download Morphe",
+    "download-detail": "For Android devices",
+    "download-desktop": "Download Desktop",
+    "download-desktop-detail": "Requires Java 21+ to run",
+    "social-label": "Join the Community",
+    "meta-description": "Download the official Morphe APK. Created by former ReVanced contributors to patch YouTube, YouTube Music, and Reddit with ad-blocking and custom features.",
+    "meta-title": "Morphe App for YouTube and Reddit - OFFICIAL SITE"
+  },
+  "app-features": {
+    "title": "App Features",
+    "subtitle": "Powerful patches for your favourite apps",
+    "tab-youtube": "YouTube Morphe",
+    "tab-ytmusic": "YT Music Morphe",
+    "tab-reddit": "Reddit Morphe",
+    "youtube-desc": "A customized YouTube experience with ad blocking, SponsorBlock support, enhanced player controls, and advanced privacy improvements",
+    "ad-blocking": "Ad Blocking",
+    "yt-ad-blocking-desc": "Removes all ads from the home feed and video player for uninterrupted viewing.",
+    "sponsorblock": "SponsorBlock",
+    "sponsorblock-desc": "Automatically skips sponsored segments and other non-essential parts of videos.",
+    "return-dislikes": "Return Dislikes",
+    "return-dislikes-desc": "Displays community-powered dislike counts so you can make better viewing decisions.",
+    "ui-customization": "UI Customization",
+    "yt-ui-desc": "Hide Shorts, adjust navigation bar, and remove unwanted layout elements.",
+    "player-enhancements": "Player Enhancements",
+    "player-desc": "Custom playback speeds, default video quality, and improved seekbar behavior.",
+    "swipe-controls": "Swipe Controls",
+    "swipe-desc": "Adjust brightness and volume with intuitive touch gestures.",
+    "themes": "Theme Customization",
+    "yt-themes-desc": "Pure black, Material You, and additional theme styles.",
+    "privacy": "Privacy Improvements",
+    "yt-privacy-desc": "Cleans sharing links by removing tracking parameters.",
+    "ytmusic-desc": "An enhanced YouTube Music experience with ad blocking, customizable themes, audio improvements, and a cleaner interface",
+    "ytm-ad-desc": "Removes all ads during music playback.",
+    "audio-quality": "Audio Quality",
+    "audio-desc": "Disable dynamic range compression and prefer original audio tracks.",
+    "ytm-themes-desc": "Custom dark and light backgrounds including Material You styles.",
+    "interface-cleanup": "Interface Cleanup",
+    "ytm-ui-desc": "Hide unnecessary buttons and UI components for a cleaner experience.",
+    "repeat": "Permanent Repeat",
+    "repeat-desc": "Improved repeat behavior that persists across sessions.",
+    "link-sanitization": "Link Sanitization",
+    "ytm-link-desc": "Removes tracking parameters from shared links.",
+    "custom-branding": "Custom Branding",
+    "branding-desc": "Optional app name and icon customization.",
+    "nav-bar": "Navigation Bar",
+    "nav-bar-desc": "Hide or customize the bottom navigation bar and its labels to reduce clutter.",
+    "reddit-desc": "A streamlined Reddit experience with ad blocking, interface customization, direct link handling, and improved privacy",
+    "reddit-ad-desc": "Removes in-feed advertisements for a cleaner browsing experience.",
+    "reddit-ui-desc": "Hide navigation buttons, sidebar elements, and recommended shelves.",
+    "auto-dismiss": "Auto Dialog Dismiss",
+    "dismiss-desc": "Automatically removes repetitive community warning popups.",
+    "direct-links": "Direct External Links",
+    "direct-links-desc": "Open links without redirect tracking, going directly to the destination.",
+    "reddit-link-desc": "Removes tracking parameters from shared URLs for better privacy.",
+    "clean-nav": "Cleaner Navigation",
+    "clean-nav-desc": "Simplified layout with fewer distractions for focused browsing.",
+    "screenshot": "Screenshot Freedom",
+    "screenshot-desc": "Disables the popup that appears when taking screenshots inside the app.",
+    "spoof-signature": "Notification Fix",
+    "spoof-signature-desc": "Spoofs the app signature to restore push notifications that may be broken after patching."
+  },
+  "how-it-works": {
+    "title": "How Morphe Works",
+    "subtitle": "Simple, powerful, and built for everyone",
+    "step1-title": "1. Download Morphe",
+    "step1-desc": "Download the latest version of Morphe and install it on your Android device.",
+    "step2-title": "2. Choose Your App",
+    "step2-desc": "Select the app you want to modify.",
+    "step3-title": "3. Apply Patches",
+    "step3-desc": "Morphe will automatically patch your selected app.",
+    "step4-title": "4. Install & Enjoy",
+    "step4-desc": "Install the patched app and enjoy your customized experience."
+  },
+  "testimonials": {
+    "title": "What Users Say",
+    "subtitle": "Feedback from real users and definitely not made up",
+    "quote_1": {
+      "text": "I used to spend hours configuring patches manually. Now I just click 'Patch' and go make coffee. By the time I'm back, it's done. Revolutionary!",
+      "author": "Lisa Smith",
+      "role": "Coffee Lover"
+    },
+    "quote_2": {
+      "text": "Every other patcher feels like performing blindfolded brain surgery. But with Morphe it's a few clicks and my patched app is supercharged and greater than ever.",
+      "author": "Alex Chen",
+      "role": "Power User"
+    },
+    "quote_3": {
+      "text": "It's like Vanced, but better, and without the weird corporate party vibes.",
+      "author": "Sarah Johnson",
+      "role": "Former Vanced User"
+    },
+    "quote_4": {
+      "text": "My 87 year old grandma asked me why my YouTube looks different. I showed her Morphe and now she's patching apps for her entire retirement community.",
+      "author": "David Kin",
+      "role": "Proud Grandson"
+    },
+    "quote_5": {
+      "text": "I tried other patchers and my phone caught fire. With Morphe, my phone is just perfectly modified. 10/10 would not spontaneously combust again.",
+      "author": "Ryan Martinez",
+      "role": "Fire Safety Advocate"
+    },
+    "quote_6": {
+      "text": "My cat knocked my phone off the table while Morphe was patching. The phone survived and patching still completed successfully. Cat approved.",
+      "author": "Emma Jones",
+      "role": "Cat Owner"
+    },
+    "quote_7": {
+      "text": "I showed Morphe to my tech-illiterate dad. He now patches apps better than I do. I'm questioning my entire career in IT.",
+      "author": "Tom Anderson",
+      "role": "Existential Crisis Haver"
+    },
+    "quote_8": {
+      "text": "My ex-girlfriend got back together with me after I started using Morphe. Coincidence? I think not!",
+      "author": "Mike Thompson",
+      "role": "Relationship Expert"
+    },
+    "quote_9": {
+      "text": "Morphe is the only thing saving me from 60 second unskippable ads about toothpaste.",
+      "author": "Casey Morgan",
+      "role": "Not a Dentist"
+    },
+    "quote_10": {
+      "text": "I thought Morphe was an obscure Greek god. Turns out it's better.",
+      "author": "Oliver Grant",
+      "role": "College History Major"
+    },
+    "quote_11": {
+      "text": "Before I found Morphe I thought APK was a new K-pop band. Now I know better.",
+      "author": "Jeff Cooper",
+      "role": "Confused Uncle"
+    },
+    "quote_12": {
+      "text": "When I saw Morphe is free to download, I reacted the same way as someone offering me free food samples. I don't think, I act.",
+      "author": "Tyler James",
+      "role": "Reflex-Based Decision Maker"
+    },
+    "quote_13": {
+      "text": "Morphe fixed my WiFi, paid my taxes, and solved world hunger. Actually no, but it did patch YouTube perfectly.",
+      "author": "Sarah Williams",
+      "role": "Over-Exaggerator"
+    },
+    "quote_14": {
+      "text": "I showed Morphe to my dog and now he's better with using technology than I am.",
+      "author": "Kevin Park",
+      "role": "Former Tech Expert"
+    },
+    "quote_15": {
+      "text": "Morphe patched my apps so well that I now wonder if it can also patch my life choices.",
+      "author": "Doug Miller",
+      "role": "Self‑Upgrade Enthusiast"
+    },
+    "quote_16": {
+      "text": "I clicked the wrong button and accidentally became a millionaire. Not sure how it happened but Morphe was involved.",
+      "author": "Lucky Luke",
+      "role": "Accidental Billionaire"
+    },
+    "quote_17": {
+      "text": "Thanks to Morphe's ad-blocking feature, I finally had the mental clarity to finish my research and change the course of human history. Morphe deserves the Nobel prize more than me.",
+      "author": "Dr. Sheldon Lee",
+      "role": "Theoretical Physicist"
+    },
+    "quote_18": {
+      "text": "I showed my friends Morphe and now they think I'm some kind of underground technology wizard. I'm not correcting them.",
+      "author": "Owen Price",
+      "role": "Wizard"
+    },
+    "quote_19": {
+      "text": "Morphe blocked so many ads that my phone feels lighter. I think it lost emotional weight.",
+      "author": "Sienna Brooks",
+      "role": "Digital Minimalist"
+    }
+  },
+  "faq": {
+    "title": "Frequently Asked Questions"
+  },
+  "community": {
+    "subtitle": "Follow us, report issues, and help make Morphe better",
+    "github-desc": "Browse the source code, report bugs, and contribute to Morphe development.",
+    "reddit-desc": "Join discussions, share tips, and connect with other Morphe users.",
+    "crowdin-desc": "Help translate Morphe into your language and make it accessible to everyone.",
+    "patches-title": "More Apps",
+    "patches-desc": "Community-maintained patch bundles, created and supported by end users."
+  },
+  "donate": {
+    "title": "Support",
+    "description": "Your contribution helps us continue developing and improving Morphe",
+    "why-1": "Keep Morphe free and open source",
+    "why-2": "Support ongoing development",
+    "why-3": "Help cover infrastructure costs",
+    "why-4": "Enable faster bug fixes and features",
+    "oc-title": "Support us on Open Collective",
+    "oc-desc": "100% transparent — see exactly how every dollar is raised and spent. One-time or recurring, any amount helps.",
+    "oc-btn": "Donate now",
+    "tiers-title": "Choose your support level",
+    "tiers-desc": "Every contribution makes a difference",
+    "tier1-name": "One-time",
+    "tier1-amount": "Any amount",
+    "tier1-desc": "Buy us a coffee. A single contribution to show your appreciation — no commitment required.",
+    "tier2-name": "Backer",
+    "tier2-desc": "Become a recurring supporter and help us plan for the long term. Your name appears on our backers list.",
+    "tier3-name": "Mega Supporter",
+    "tier3-desc": "Make a significant impact on Morphe's future and help us maintain the regular updates users love. Your name appears prominently on our backers list.",
+    "tier-contribute": "Contribute",
+    "per-month": "/mo",
+    "tier-popular": "Popular",
+    "backers-title": "Our backers",
+    "backers-all": "See all",
+    "backers-loading": "Loading…",
+    "backers-empty": "Be the first to support Morphe!",
+    "backers-thanks": "Every backer helps keep Morphe free and open. Thank you all.",
+    "why-label": "Why donate"
+  },
+  "changelog": {
+    "title": "What's New",
+    "subtitle": "Complete history of updates and improvements",
+    "filter-all": "All",
+    "filter-manager": "Manager",
+    "filter-desktop": "Desktop",
+    "filter-patches": "Patches",
+    "show-dev": "Show pre-releases",
+    "older-releases": "Looking for older releases?",
+    "view-manager": "View Manager Releases",
+    "view-desktop": "View Desktop Releases",
+    "view-patches": "View Patches Releases",
+    "no-results": "No releases found with current filters.",
+    "no-results-hint": "Try adjusting your filters or show pre-releases.",
+    "filter-label": "Filter releases"
+  },
+  "add-source": {
+    "subtitle": "Do you want to add this patch source to Morphe?",
+    "source-label": "Source",
+    "only-app": "Only this app is added. You can add other apps from the source's app list",
+    "only-universal": "Only the universal patches are added. You can add apps from the source's app list",
+    "warning": "Only add sources from authors you trust. Patch sources can modify your apps",
+    "open-btn": "Open in Morphe",
+    "back-home": "Back to Homepage",
+    "go-back": "Go back",
+    "success-title": "Opening Morphe…",
+    "success-subtitle": "The source is being added. You can close this page",
+    "development-title": "Under Development",
+    "development-subtitle": "This Morphe patch source is still being developed. Please check back later",
+    "desktop-title": "Open on Android",
+    "desktop-subtitle": "This link adds a patch source to Morphe, which requires an Android device",
+    "blocked-title": "Source blocked",
+    "blocked-subtitle": "This patch source has been flagged as unsafe and cannot be added to Morphe",
+    "blocked-warning": "Repositories that distribute malicious patches, impersonate other developers, or violate our terms of service are blocked to protect users",
+    "blocked-reason-label": "Category",
+    "blocked-reason-impersonation": "Impersonation",
+    "blocked-reason-malware": "Malicious patches",
+    "blocked-reason-tos": "Terms of service violation",
+    "blocked-reason-dropped": "Discontinued",
+    "blocked-reason-test": "Test entry",
+    "blocklist-updated": "Blocklist updated {{date}}",
+    "desktop-qr-caption": "Scan with your phone's camera to continue",
+    "desktop-qr-alt": "QR code that opens this link on your phone",
+    "desktop-expandable-title": "Using Morphe Desktop?",
+    "desktop-repo-title": "Morphe Desktop & Git Repository",
+    "desktop-repo-desc": "Copy the repository URL and add it under Sources in Morphe Desktop:",
+    "desktop-copy-repo": "Copy repository URL",
+    "desktop-copy-repo-done": "Copied repository URL!",
+    "desktop-copy-link-done": "Copied page link!",
+    "desktop-copy-link": "Copy page link",
+    "desktop-android-hint": "Already on your Android device?"
+  },
+  "error": {
+    "go-home": "Go to Homepage",
+    "404-title": "404 - Page Not Found",
+    "not-found": "The page you're looking for can't be found",
+    "404-code": "404"
+  },
+  "faq-page": {
+    "meta-title": "FAQ & Troubleshooting - Morphe",
+    "meta-description": "Morphe FAQ & Troubleshooting - Find answers to common questions and solutions to known issues",
+    "title": "FAQ & Troubleshooting",
+    "subtitle": "Find answers to common questions and solutions to known issues",
+    "search-placeholder": "Search questions...",
+    "no-results": "No matches found for your search.",
+    "filter-faq": "FAQ",
+    "filter-troubleshooting": "Troubleshooting",
+    "clear-search": "Clear search"
+  }
+}

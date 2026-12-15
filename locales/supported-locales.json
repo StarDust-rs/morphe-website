@@ -1,0 +1,115 @@
+{
+  "default": "en",
+  "supported": [
+    {
+      "code": "en",
+      "name": "English",
+      "region": null
+    },
+    {
+      "code": "cs-CZ",
+      "name": "Čeština",
+      "region": "CZ"
+    },
+    {
+      "code": "de-DE",
+      "name": "Deutsch",
+      "region": "DE"
+    },
+    {
+      "code": "es-ES",
+      "name": "Español",
+      "region": "ES"
+    },
+    {
+      "code": "fr-FR",
+      "name": "Français",
+      "region": "FR"
+    },
+    {
+      "code": "it-IT",
+      "name": "Italiano",
+      "region": "IT"
+    },
+    {
+      "code": "nl-NL",
+      "name": "Nederlands",
+      "region": "NL"
+    },
+    {
+      "code": "pl-PL",
+      "name": "Polski",
+      "region": "PL"
+    },
+    {
+      "code": "pt-BR",
+      "name": "Português (Brasil)",
+      "region": "BR"
+    },
+    {
+      "code": "pt-PT",
+      "name": "Português (Portugal)",
+      "region": "PT"
+    },
+    {
+      "code": "ru-RU",
+      "name": "Русский",
+      "region": "RU"
+    },
+    {
+      "code": "sk-SK",
+      "name": "Slovenčina",
+      "region": "SK"
+    },
+    {
+      "code": "sv-SE",
+      "name": "Svenska",
+      "region": "SE"
+    },
+    {
+      "code": "vi-VN",
+      "name": "Tiếng Việt",
+      "region": "VN"
+    },
+    {
+      "code": "tr-TR",
+      "name": "Türkçe",
+      "region": "TR"
+    },
+    {
+      "code": "uk-UA",
+      "name": "Українська",
+      "region": "UA"
+    },
+    {
+      "code": "ar",
+      "name": "العربية",
+      "region": null
+    },
+    {
+      "code": "az",
+      "name": "Azərbaycanca",
+      "region": "AZ"
+      },
+    {
+      "code": "ja-JP",
+      "name": "日本語",
+      "region": "JP"
+    },
+    {
+      "code": "ko-KR",
+      "name": "한국어",
+      "region": "KR"
+    },
+    {
+      "code": "zh-CN",
+      "name": "中文 (简体)",
+      "region": "CN"
+    },
+    {
+      "code": "zh-TW",
+      "name": "中文 (繁體)",
+      "region": "TW"
+    }
+  ]
+}

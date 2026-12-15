@@ -1,0 +1,1 @@
+window.MorpheDevice&&window.MorpheDevice.isMobile&&(document.body?document.body.classList.add("is-mobile-detected"):document.addEventListener("DOMContentLoaded",function(){document.body.classList.add("is-mobile-detected")}));

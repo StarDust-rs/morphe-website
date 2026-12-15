@@ -1,0 +1,354 @@
+{
+  "nav": {
+    "faq": "FAQ",
+    "change-language": "Změnit jazyk",
+    "theme-toggle": "Přepnout motiv",
+    "menu-toggle": "Otevřít menu",
+    "scroll-to-top": "Nahoru",
+    "skip-to-content": "Skip to content",
+    "main-navigation": "Main",
+    "breadcrumb": "Breadcrumb"
+  },
+  "hero": {
+    "title": "Proměň svůj",
+    "title-highlight": "Android zážitek",
+    "description": "Od vývojářů nejlepších upravených aplikací YouTube přichází Morphe — výkonný nástroj pro úpravu aplikací",
+    "download": "Stáhnout Morphe",
+    "download-detail": "Pro zařízení Android",
+    "download-desktop": "Stáhnout Desktop",
+    "download-desktop-detail": "Ke spuštění vyžaduje Java 21+",
+    "social-label": "Připojte se ke komunitě",
+    "title-highlight-youtube": "YouTube",
+    "title-highlight-ytmusic": "YT Music",
+    "title-highlight-reddit": "Reddit",
+    "meta-description": "Stáhněte si oficiální Morphe APK. Vytvořeno bývalými přispěvateli ReVanced pro patchování YouTube, YouTube Music a Reddit s blokováním reklam a vlastními funkcemi.",
+    "meta-title": "Aplikace Morphe pro YouTube a Reddit - OFICIÁLNÍ STRÁNKA"
+  },
+  "how-it-works": {
+    "title": "Jak Morphe funguje",
+    "subtitle": "Jednoduché, výkonné a pro každého",
+    "step1-title": "1. Stáhni Morphe",
+    "step1-desc": "Stáhni nejnovější verzi Morphe a nainstaluj ji do Android zařízení.",
+    "step2-title": "2. Vyber aplikaci",
+    "step2-desc": "Vyberte aplikaci, kterou chcete upravit.",
+    "step3-title": "3. Použij záplaty",
+    "step3-desc": "Morphe automaticky upraví aplikaci.",
+    "step4-title": "4. Nainstaluj a užívej",
+    "step4-desc": "Nainstaluj upravenou aplikaci a užívej si."
+  },
+  "testimonials": {
+    "title": "Co říkají uživatelé",
+    "subtitle": "Ohlasy od skutečných uživatelů, rozhodně nevymyšlené",
+    "quote_1": {
+      "text": "Dříve jsem hodiny ručně konfiguroval patche. Teď jen kliknu na „Patch“ a jdu si udělat kávu. Když se vrátím, je hotovo. Revoluční!",
+      "author": "Lisa Smith",
+      "role": "Milovnice kávy"
+    },
+    "quote_2": {
+      "text": "Každý jiný patcher je jako operace mozku se zavázanýma očima. Ale s Morphe to jsou jen pár kliknutí a moje patchnutá aplikace je silnější než kdy dříve.",
+      "author": "Alex Chen",
+      "role": "Pokročilý uživatel"
+    },
+    "quote_3": {
+      "text": "Je to jako Vanced, ale lepší, a bez té divné firemní párty atmosféry.",
+      "author": "Sarah Johnson",
+      "role": "Bývalá uživatelka Vanced"
+    },
+    "quote_4": {
+      "text": "Moje 87letá babička se mě zeptala, proč můj YouTube vypadá jinak. Ukázal jsem jí Morphe a teď patchuje aplikace pro celou svou komunitu seniorů.",
+      "author": "David Kin",
+      "role": "Pyšný vnuk"
+    },
+    "quote_5": {
+      "text": "Zkoušel jsem jiné patchery a můj telefon vzplál. S Morphe je telefon perfektně upraven. 10/10 — už se spontánně nezapálí.",
+      "author": "Ryan Martinez",
+      "role": "Zastánce požární bezpečnosti"
+    },
+    "quote_6": {
+      "text": "Moje kočka strčila můj telefon ze stolu, když Morphe patchoval. Telefon přežil a patch byl úspěšně dokončen. Kočka schválila.",
+      "author": "Emma Jones",
+      "role": "Majitelka kočky"
+    },
+    "quote_7": {
+      "text": "Ukázal jsem Morphe svému technicky negramotnému otci. Teď patchuje aplikace lépe než já. Zpochybňuji celou svou kariéru v IT.",
+      "author": "Tom Anderson",
+      "role": "Prožívající existenční krizi"
+    },
+    "quote_8": {
+      "text": "Moje bývalá přítelkyně se se mnou vrátila, když jsem začal používat Morphe. Náhoda? Nemyslím si!",
+      "author": "Mike Thompson",
+      "role": "Odborník na vztahy"
+    },
+    "quote_9": {
+      "text": "Morphe je jediná věc, která mě zachraňuje před 60sekundovými nepřeskočitelnými reklamami na zubní pastu.",
+      "author": "Casey Morgan",
+      "role": "Ne zubař"
+    },
+    "quote_10": {
+      "text": "Myslel jsem, že Morphe je nějaký málo známý řecký bůh. Ukázalo se, že je lepší.",
+      "author": "Oliver Grant",
+      "role": "Student historie"
+    },
+    "quote_11": {
+      "text": "Než jsem našel Morphe, myslel jsem, že APK je nová K-pop skupina. Teď vím lépe.",
+      "author": "Jeff Cooper",
+      "role": "Zmatený strýc"
+    },
+    "quote_12": {
+      "text": "Když jsem viděl, že Morphe je zdarma ke stažení, zareagoval jsem stejně, jako kdyby mi někdo nabídl zdarma ochutnávky jídla. Nemyslím, jednám.",
+      "author": "Tyler James",
+      "role": "Rozhodovatel založený na reflexu"
+    },
+    "quote_13": {
+      "text": "Morphe opravil mé WiFi, zaplatil mé daně a vyřešil hlad ve světě. Vlastně ne — ale YouTube perfektně patchnul.",
+      "author": "Sarah Williams",
+      "role": "Přeháněčka"
+    },
+    "quote_14": {
+      "text": "Ukázal jsem Morphe svému psu a teď se lépe vyzná v technologii než já.",
+      "author": "Kevin Park",
+      "role": "Bývalý technologický expert"
+    },
+    "quote_15": {
+      "text": "Morphe patchnul mé aplikace tak dobře, že teď přemýšlím, jestli by mohl patchnout i moje životní rozhodnutí.",
+      "author": "Doug Miller",
+      "role": "Nadšenec do sebezdokonalování"
+    },
+    "quote_16": {
+      "text": "Klikl jsem na špatné tlačítko a náhodou se stal milionářem. Nevím, jak se to stalo, ale Morphe byl zapojen.",
+      "author": "Lucky Luke",
+      "role": "Náhodný miliardář"
+    },
+    "quote_17": {
+      "text": "Díky blokování reklam od Morphe jsem konečně měl mentální jasnost dokončit svůj výzkum a změnit běh lidských dějin. Morphe si Nobelovu cenu zaslouží víc než já.",
+      "author": "Dr. Sheldon Lee",
+      "role": "Teoretický fyzik"
+    },
+    "quote_18": {
+      "text": "Ukázal jsem Morphe svým přátelům a teď si myslí, že jsem nějaký podzemní technologický mág. Nekorekcuji je.",
+      "author": "Owen Price",
+      "role": "Mág"
+    },
+    "quote_19": {
+      "text": "Morphe zablokoval tolik reklam, že se mi telefon zdá lehčí. Myslím, že ztratil emocionální váhu.",
+      "author": "Sienna Brooks",
+      "role": "Digitální minimalistka"
+    }
+  },
+  "faq": {
+    "title": "Často kladené otázky"
+  },
+  "footer": {
+    "description": "Patchování Android aplikací nové generace",
+    "product": "Produkt",
+    "product-home": "Domů",
+    "product-microg": "Stáhnout MicroG",
+    "product-translate": "Pomoz přeložit",
+    "community": "Komunita",
+    "support-donate": "Darovat",
+    "copyright": "Open source a navždy zdarma.",
+    "language": "Jazyk",
+    "product-changelog": "Novinky",
+    "product-faq": "Časté dotazy a řešení problémů"
+  },
+  "analytics": {
+    "title": "Analytika",
+    "disclaimer": "Morphe do žádných upravených aplikací nepřidává analytiku ani sběr dat.",
+    "description": "Tato webová stránka používá %s a Google Analytics 4: Žádné cookies, žádná reklama, žádné profilování a žádná data nejsou prodávána ani sdílena. Morphe do žádných upravených aplikací nepřidává analytiku ani sběr dat."
+  },
+  "donate": {
+    "title": "Podpora",
+    "description": "Tvůj příspěvek pomáhá zlepšovat Morphe",
+    "why-1": "Udržet Morphe zdarma a open source",
+    "why-2": "Podpořit další vývoj",
+    "why-3": "Pokrytí nákladů na infrastrukturu",
+    "why-4": "Rychlejší opravy chyb",
+    "oc-title": "Podpořte nás na Open Collective",
+    "oc-desc": "100% transparentní — přesně vidíte, jak je každý dolar získán a utracen. Jednorázově nebo pravidelně, jakákoli částka pomůže.",
+    "oc-btn": "Přispět nyní",
+    "tiers-title": "Vyberte úroveň podpory",
+    "tiers-desc": "Každý příspěvek má význam",
+    "tier1-name": "Jednorázově",
+    "tier1-amount": "Libovolná částka",
+    "tier1-desc": "Kupte nám kávu. Jednorázový příspěvek na vyjádření podpory — bez závazků.",
+    "tier2-name": "Přispěvatel",
+    "tier2-desc": "Staňte se pravidelným podporovatelem a pomozte nám plánovat dlouhodobě. Vaše jméno se objeví v seznamu přispěvatelů.",
+    "tier3-name": "Mega podporovatel",
+    "tier3-desc": "Významně ovlivněte budoucnost Morphe a pomozte nám udržovat pravidelné aktualizace, které uživatelé milují. Vaše jméno se objeví na předním místě v našem seznamu přispěvatelů.",
+    "tier-contribute": "Přispět",
+    "per-month": "/měs.",
+    "tier-popular": "Populární",
+    "backers-title": "Naši přispěvatelé",
+    "backers-all": "Zobrazit vše",
+    "backers-loading": "Načítání…",
+    "backers-empty": "Buďte první, kdo podpoří Morphe!",
+    "backers-thanks": "Každý podporovatel pomáhá udržet Morphe zdarma a otevřený. Děkujeme vám všem.",
+    "why-label": "Why donate"
+  },
+  "microg": {
+    "title": "Stáhnout",
+    "description": "MicroG je vyžadován pro YouTube Morphe a YT Music Morphe",
+    "download": "Stáhnout MicroG",
+    "what-title": "Co je MicroG?",
+    "feature1-title": "Google služby",
+    "feature1-desc": "Podpora Google Play Services.",
+    "feature2-title": "Soukromí",
+    "feature2-desc": "Open source implementace Google služeb.",
+    "feature3-title": "Jednorázová instalace",
+    "feature3-desc": "Funguje se všemi aplikacemi Morphe."
+  },
+  "translate": {
+    "title": "Pomoz přeložit",
+    "description": "Zpřístupni Morphe po celém světě",
+    "cta": "Začni překládat na",
+    "how-title": "Jak přispět",
+    "step1-title": "1. Zaregistruj se na Crowdin",
+    "step1-desc": "Vytvoř si bezplatný účet.",
+    "step2-title": "2. Vyber jazyk",
+    "step2-desc": "Zvol jazyk k překladu.",
+    "step3-title": "3. Začni překládat",
+    "step3-desc": "Použij jednoduché rozhraní Crowdin.",
+    "step4-title": "4. Sleduj dopad",
+    "step4-desc": "Překlady budou zahrnuty v dalších verzích.",
+    "why-title": "Proč překládat?",
+    "why-1": "Pomoz komunitě",
+    "why-2": "Udělej Morphe globálním",
+    "why-3": "Přispěj k open source",
+    "why-subtitle": "Každý přeložený řetězec přibližuje Morphe někomu, kdo ho potřebuje",
+    "why-1-desc": "Zpřístupni Morphe ve svém mateřském jazyce, aby ho všichni okolo tebe mohli používat bez překážek.",
+    "why-2-desc": "Oslovte miliony uživatelů po celém světě přinášením Morphe do nových jazyků a regionů.",
+    "why-3-desc": "Překlad je smysluplnou formou open source příspěvku — programátorské dovednosti nejsou potřeba.",
+    "why-4": "Vidět svůj Dopad",
+    "why-4-desc": "Vaše překlady jsou kontrolovány a zahrnuty do skutečných vydání Morphe, dosahujíce uživatelů po celém světě."
+  },
+  "error": {
+    "404-title": "404 - Stránka nenalezena",
+    "not-found": "Požadovaná stránka nebyla nalezena",
+    "go-home": "Zpět na hlavní stránku",
+    "404-code": "404"
+  },
+  "changelog": {
+    "title": "Novinky",
+    "subtitle": "Kompletní historie aktualizací a vylepšení",
+    "filter-all": "Vše",
+    "filter-manager": "Správce",
+    "filter-desktop": "Desktop",
+    "filter-patches": "Záplaty",
+    "show-dev": "Zobrazit předběžné verze",
+    "older-releases": "Hledáte starší verze?",
+    "view-manager": "Zobrazit verze Správce",
+    "view-desktop": "Zobrazit verze Desktop",
+    "view-patches": "Zobrazit verze záplat",
+    "no-results": "S aktuálními filtry nebyla nalezena žádná vydání.",
+    "no-results-hint": "Zkuste upravit filtry nebo zobrazit předběžné verze.",
+    "filter-label": "Filter releases"
+  },
+  "app-features": {
+    "title": "Funkce Aplikace",
+    "subtitle": "Výkonné záplaty pro tvoje oblíbené aplikace",
+    "tab-youtube": "YouTube Morphe",
+    "tab-ytmusic": "YT Music Morphe",
+    "tab-reddit": "Reddit Morphe",
+    "youtube-desc": "Přizpůsobený zážitek z YouTube s blokováním reklam, podporou SponsorBlock, vylepšenými ovládacími prvky přehrávače a pokročilými vylepšeními ochrany soukromí",
+    "ad-blocking": "Blokování Reklam",
+    "yt-ad-blocking-desc": "Odstraňuje všechny reklamy z domovského feedu a video přehrávače pro nepřerušené sledování.",
+    "sponsorblock": "SponsorBlock",
+    "sponsorblock-desc": "Automaticky přeskakuje sponzorované segmenty a jiné nepodstatné části videí.",
+    "return-dislikes": "Návrat Dislajků",
+    "return-dislikes-desc": "Zobrazuje počty dislajků poháněné komunitou, aby sis mohl dělat lepší rozhodnutí při sledování.",
+    "ui-customization": "Přizpůsobení UI",
+    "yt-ui-desc": "Skrýt Shorts, upravit navigační lištu a odstranit nechtěné prvky rozložení.",
+    "player-enhancements": "Vylepšení Přehrávače",
+    "player-desc": "Vlastní rychlosti přehrávání, výchozí kvalita videa a vylepšené chování vyhledávací lišty.",
+    "swipe-controls": "Ovládání Potažením",
+    "swipe-desc": "Nastavte jas a hlasitost intuitivními dotykovými gesty.",
+    "themes": "Přizpůsobení Tématu",
+    "yt-themes-desc": "Čistá černá, Material You a další styly témat.",
+    "privacy": "Vylepšení Ochrany Soukromí",
+    "yt-privacy-desc": "Čistí sdílené odkazy odstraňováním sledovacích parametrů.",
+    "ytmusic-desc": "Vylepšený zážitek z YouTube Music s blokováním reklam, přizpůsobitelnými tématy, vylepšeními zvuku a čistějším rozhraním",
+    "ytm-ad-desc": "Odstraňuje všechny reklamy během přehrávání hudby.",
+    "audio-quality": "Kvalita Zvuku",
+    "audio-desc": "Zakázat kompresi dynamického rozsahu a upřednostňovat originální audio stopy.",
+    "ytm-themes-desc": "Vlastní tmavá a světlá pozadí včetně stylů Material You.",
+    "interface-cleanup": "Čištění Rozhraní",
+    "ytm-ui-desc": "Skryje nepotřebná tlačítka a komponenty UI pro čistější zážitek.",
+    "repeat": "Trvalé Opakování",
+    "repeat-desc": "Vylepšené chování opakování, které přetrvává mezi relacemi.",
+    "link-sanitization": "Sanitace Odkazů",
+    "ytm-link-desc": "Odstraňuje sledovací parametry ze sdílených odkazů.",
+    "custom-branding": "Vlastní Branding",
+    "branding-desc": "Volitelné přizpůsobení názvu a ikony aplikace.",
+    "nav-bar": "Navigační Lišta",
+    "nav-bar-desc": "Skrýt nebo přizpůsobit dolní navigační lištu a její popisky pro snížení nepořádku.",
+    "reddit-desc": "Zefektivněný zážitek z Reddit s blokováním reklam, přizpůsobením rozhraní, přímým zpracováním odkazů a vylepšenou ochranou soukromí",
+    "reddit-ad-desc": "Odstraňuje reklamy z feedu pro čistější zážitek z prohlížení.",
+    "reddit-ui-desc": "Skryje navigační tlačítka, prvky postranního panelu a doporučené sekce.",
+    "auto-dismiss": "Automatické Zavírání Dialogů",
+    "dismiss-desc": "Automaticky odstraňuje opakující se varovná vyskakovací okna komunity.",
+    "direct-links": "Přímé Externí Odkazy",
+    "direct-links-desc": "Otevírá odkazy bez sledování přesměrování, přechází přímo na cíl.",
+    "reddit-link-desc": "Odstraňuje sledovací parametry ze sdílených URL pro lepší ochranu soukromí.",
+    "clean-nav": "Čistší Navigace",
+    "clean-nav-desc": "Zjednodušené rozložení s méně rozptyly pro soustředěné prohlížení.",
+    "screenshot": "Svoboda Snímků Obrazovky",
+    "screenshot-desc": "Deaktivuje vyskakovací okno, které se zobrazí při pořizování snímků obrazovky v aplikaci.",
+    "spoof-signature": "Oprava Upozornění",
+    "spoof-signature-desc": "Falšuje podpis aplikace pro obnovení push upozornění, která mohou být po záplatování nefunkční."
+  },
+  "community": {
+    "subtitle": "Sleduj nás, hlás problémy a pomoz zlepšovat Morphe",
+    "github-desc": "Prohlíží zdrojový kód, hlásí chyby a přispívá do vývoje Morphe.",
+    "reddit-desc": "Zapojte se do diskusí, sdílejte tipy a spojte se s dalšími uživateli Morphe.",
+    "crowdin-desc": "Pomožte přeložit Morphe do vašeho jazyka a zpřístupnit ho pro každého.",
+    "patches-title": "Další aplikace",
+    "patches-desc": "Balíčky záplat udržované komunitou, vytvořené a podporované koncovými uživateli."
+  },
+  "add-source": {
+    "subtitle": "Chcete přidat tento zdroj patchů do Morphe?",
+    "source-label": "Zdroj",
+    "only-app": "Přidá se jen tato aplikace. Další aplikace můžete přidat ze seznamu aplikací zdroje",
+    "only-universal": "Přidají se jen univerzální patche. Aplikace můžeš přidat ze seznamu aplikací zdroje",
+    "warning": "Přidávejte pouze zdroje od autorů, kterým důvěřujete. Zdroje patchů mohou upravovat vaše aplikace",
+    "open-btn": "Otevřít v Morphe",
+    "back-home": "Zpět na hlavní stránku",
+    "go-back": "Zpět",
+    "success-title": "Otevírá se Morphe…",
+    "success-subtitle": "Zdroj se přidává. Tuto stránku můžete zavřít",
+    "development-title": "Ve vývoji",
+    "development-subtitle": "Tento zdroj patchů Morphe se stále vyvíjí. Zkuste to prosím později",
+    "desktop-title": "Otevřít v Androidu",
+    "desktop-subtitle": "Tento odkaz přidá zdroj patchů do Morphe, což vyžaduje zařízení s Androidem",
+    "blocked-title": "Zdroj zablokován",
+    "blocked-subtitle": "Tento zdroj patchů byl označen jako nebezpečný a nelze jej přidat do Morphe",
+    "blocked-warning": "Repozitáře, které šíří škodlivé patche, vydávají se za jiné vývojáře nebo porušují naše smluvní podmínky, jsou blokovány pro ochranu uživatelů",
+    "blocked-reason-label": "Kategorie",
+    "blocked-reason-impersonation": "Vydávání se za jiného",
+    "blocked-reason-malware": "Škodlivé patche",
+    "blocked-reason-tos": "Porušení podmínek služby",
+    "blocked-reason-dropped": "Ukončeno",
+    "blocked-reason-test": "Testovací záznam",
+    "blocklist-updated": "Seznam blokovaných aktualizován {{date}}",
+    "desktop-qr-caption": "Pro pokračování naskenujte fotoaparátem telefonu",
+    "desktop-qr-alt": "QR kód, který otevře tento odkaz ve vašem telefonu",
+    "desktop-copy-link": "Kopírovat odkaz na stránku",
+    "desktop-copy-link-done": "Odkaz na stránku zkopírován!",
+    "desktop-expandable-title": "Používáte Morphe Desktop?",
+    "desktop-repo-title": "Morphe Desktop a Git repozitář",
+    "desktop-repo-desc": "Zkopírujte URL repozitáře a přidejte ji v Morphe Desktop pod Zdroje:",
+    "desktop-copy-repo": "Kopírovat URL repozitáře",
+    "desktop-copy-repo-done": "URL repozitáře zkopírována!",
+    "desktop-android-hint": "Už jste na zařízení s Androidem?"
+  },
+  "faq-page": {
+    "subtitle": "Najděte odpovědi na běžné dotazy a řešení známých problémů",
+    "title": "Časté dotazy a řešení problémů",
+    "search-placeholder": "Hledat dotazy...",
+    "meta-description": "Morphe Časté dotazy a řešení problémů - Najděte odpovědi na běžné dotazy a řešení známých problémů",
+    "meta-title": "Časté dotazy a řešení problémů - Morphe",
+    "no-results": "Pro vaše hledání nebyly nalezeny žádné výsledky.",
+    "filter-faq": "Časté dotazy",
+    "filter-troubleshooting": "Řešení problémů",
+    "clear-search": "Clear search"
+  }
+}
