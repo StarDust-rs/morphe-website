@@ -1,4 +1,4 @@
-// Shared kit behaviour: theme, header, drawer, pill tabs, lit cards, word swap, scroll to top
+// Shared kit behaviour: theme, header, drawer, word swap, scroll to top
 (function () {
     'use strict';
 
@@ -98,44 +98,6 @@
         document.addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
     }
 
-    // Header underline follows hover and rests on the current page
-    function setupNavIndicator() {
-        const links = document.querySelector('.nav-links');
-        if (!links) return;
-        let bar = links.querySelector('.nav-indicator');
-        if (!bar) {
-            bar = document.createElement('span');
-            bar.className = 'nav-indicator';
-            bar.setAttribute('aria-hidden', 'true');
-            links.appendChild(bar);
-        }
-        const current = () => links.querySelector('.nav-link.active, .nav-link[aria-current="page"]');
-
-        function place(link) {
-            if (!link || !links.offsetParent) {
-                bar.classList.remove('shown');
-                return;
-            }
-            const pad = parseFloat(getComputedStyle(link).paddingLeft) || 0;
-            bar.style.left = (link.offsetLeft + pad) + 'px';
-            bar.style.width = Math.max(0, link.offsetWidth - pad * 2) + 'px';
-            bar.classList.add('shown');
-        }
-
-        links.querySelectorAll('.nav-link').forEach(link => {
-            link.addEventListener('mouseenter', () => place(link));
-            link.addEventListener('focus', () => place(link));
-        });
-        links.addEventListener('mouseleave', () => place(current()));
-        window.addEventListener('resize', () => place(current()));
-        // Pages fire kit:nav after changing which link is current
-        window.addEventListener('kit:nav', () => place(current()));
-        window.addEventListener('i18nReady', () => place(current()));
-        window.addEventListener('i18nLanguageChanged', () => place(current()));
-        if (document.fonts) document.fonts.ready.then(() => place(current()));
-        place(current());
-    }
-
     // One passive scroll listener for the header shadow and the scroll to top button
     function setupScroll() {
         const navbar = document.querySelector('.navbar');
@@ -162,43 +124,10 @@
         update();
     }
 
-    // Lit card edges track the pointer
-    function setupLit() {
-        document.addEventListener('pointermove', e => {
-            const card = e.target instanceof Element ? e.target.closest('.lit') : null;
-            if (!card) return;
-            const r = card.getBoundingClientRect();
-            card.style.setProperty('--mx', (e.clientX - r.left) + 'px');
-            card.style.setProperty('--my', (e.clientY - r.top) + 'px');
-        }, { passive: true });
-    }
-
-    // Pill tabs: the gradient pill slides to the active tab
-    function placePill(group) {
-        const pill = group.querySelector(':scope > .kit-pill');
-        const active = group.querySelector(':scope > button.active, :scope > button[aria-selected="true"]');
-        if (!pill || !active || !group.offsetParent) return;
-        pill.style.left = active.offsetLeft + 'px';
-        pill.style.top = active.offsetTop + 'px';
-        pill.style.width = active.offsetWidth + 'px';
-        pill.style.height = active.offsetHeight + 'px';
-    }
-
-    function setupPillTabs(root) {
-        (root || document).querySelectorAll('.pill-tabs').forEach(group => {
-            if (!group.querySelector(':scope > .kit-pill')) {
-                const pill = document.createElement('span');
-                pill.className = 'kit-pill';
-                pill.setAttribute('aria-hidden', 'true');
-                group.prepend(pill);
-            }
-            placePill(group);
-        });
-    }
-
-    function placeAllPills() {
-        document.querySelectorAll('.pill-tabs').forEach(placePill);
-    }
+    // Tabs are plain segmented buttons now; these stay so older callers keep working
+    function setupPillTabs() {}
+    function placePill() {}
+    function placeAllPills() {}
 
     // Word swap: cycles words inside a .word-swap element with a gradient wipe
     function wordSwap(el, words, opts) {
@@ -268,14 +197,7 @@
         const toggle = document.getElementById('theme-toggle');
         if (toggle) toggle.addEventListener('click', () => theme.toggle());
         setupDrawer();
-        setupNavIndicator();
         setupScroll();
-        setupLit();
-        setupPillTabs();
-        window.addEventListener('resize', placeAllPills);
-        window.addEventListener('i18nReady', placeAllPills);
-        window.addEventListener('i18nLanguageChanged', placeAllPills);
-        if (document.fonts) document.fonts.ready.then(placeAllPills);
     }
 
     window.kit = { theme, wordSwap, setupPillTabs, placePill, placeAllPills, reduceMotion };
