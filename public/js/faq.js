@@ -67,7 +67,6 @@
     });
 
     faqItems.forEach(item => {
-        item.classList.add('lit');
         // Questions and answers come from the docs in English; keep their own direction on RTL pages
         item.querySelector('.faq-text')?.setAttribute('dir', 'auto');
         item.querySelector('.faq-answer')?.setAttribute('dir', 'auto');

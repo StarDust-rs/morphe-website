@@ -11,12 +11,13 @@
     <script src="js/lang-preload.js"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400..900&family=JetBrains+Mono:wght@400;500&display=swap">
+    <meta name="theme-color" content="#1e5aa8" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0c1b33" media="(prefers-color-scheme: dark)">
+    <link rel="preload" href="fonts/archivo/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400..900&display=swap">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..40,400..600,0..1,0&icon_names=apk_install,app_registration,apps,arrow_forward,arrow_upward,auto_awesome,block,bookmark,bug_report,build,calendar_today,check,chevron_left,chevron_right,close,code,coffee,comments_disabled,content_copy,contextual_token,dark_mode,dns,download,edit,emoji_events,expand_more,extension,favorite,group,help,home,info,install_desktop,language,light_mode,link,lock,menu,monitor,music_note,new_releases,notes,notifications,open_in_new,palette,photo_camera,privacy_tip,public,quiz,repeat,rocket_launch,schedule,search,search_off,settings_applications,shield,speed,star,swipe,table_rows,thumb_up,translate,update,volunteer_activism,warning&display=block">
     <link rel="stylesheet" href="kit/kit.css">
     <link rel="stylesheet" href="css/styles.css">
-    <link rel="stylesheet" href="css/waybill-global.css">
-    <link rel="stylesheet" href="css/waybill-revamp.css">
     <link rel="icon" type="image/png" href="favicon-96x96.png" sizes="96x96"/>
     <link rel="icon" type="image/svg+xml" href="favicon.svg"/>
     <link rel="icon" href="favicon.ico"/>
@@ -26,444 +27,376 @@
     <script src="js/analytics.js"></script>
 </head>
 <body>
+<a class="skip-link" href="#main" data-i18n="nav.skip-to-content">Skip to content</a>
+
 <!-- Navigation -->
-<nav class="navbar">
+<header class="navbar">
     <div class="nav-container">
-        <a href="#home" class="nav-logo">
-            <img src="images/morphe_wordmark_light.svg" alt="Morphe" class="nav-logo-wordmark logo-light">
-            <img src="images/morphe_wordmark_dark.svg" alt="Morphe" class="nav-logo-wordmark logo-dark">
+        <a href="/" class="nav-logo" aria-label="Morphe">
+            <img src="images/morphe_logo_with_frame.svg" alt="" width="40" height="40">
+            <span class="nav-logo-text">Morphe</span>
         </a>
-        <div class="nav-links">
-            <a href="https://morphe-patches.software/" class="nav-link" target="_blank" rel="noopener"
-               data-i18n="community.patches-title" data-umami-event="Nav Patch Bundles Click">More Apps</a>
-            <a href="faq" class="nav-link" data-i18n="nav.faq">FAQ</a>
-            <a href="donate" class="nav-link" data-i18n="footer.support-donate">Donate</a>
-            <a href="changelog" class="nav-link" data-i18n="footer.product-changelog">What's New</a>
-        </div>
+        <nav class="nav-links" aria-label="Main" data-i18n-aria="nav.main-navigation">
+            <a href="https://morphe-patches.software" class="nav-link" target="_blank" rel="noopener noreferrer"
+               data-i18n="community.patches-title"
+               data-umami-event="Nav Patch Bundles Click">More Apps</a>
+            <a href="faq" class="nav-link"
+               data-i18n="nav.faq">FAQ</a>
+            <a href="donate" class="nav-link"
+               data-i18n="footer.support-donate">Donate</a>
+            <a href="changelog" class="nav-link"
+               data-i18n="footer.product-changelog">What's New</a>
+        </nav>
         <div class="nav-actions">
             <div class="lang-dropdown" id="langDropdownBar">
                 <button class="lang-trigger-compact" id="langTriggerBar" type="button" aria-label="Change language" data-i18n-aria="nav.change-language">
-                    <span class="material-symbols-rounded">translate</span>
+                    <span class="material-symbols-rounded" aria-hidden="true">translate</span>
                 </button>
                 <div class="lang-menu kit-menu" id="langMenuBar" role="listbox"></div>
             </div>
-            <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme" data-i18n-aria="nav.theme-toggle">
-                <span class="material-symbols-rounded theme-icon" id="theme-icon-sun">light_mode</span>
-                <span class="material-symbols-rounded theme-icon hidden" id="theme-icon-moon">dark_mode</span>
+            <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle theme" data-i18n-aria="nav.theme-toggle">
+                <span class="material-symbols-rounded theme-icon" id="theme-icon-sun" aria-hidden="true">light_mode</span>
+                <span class="material-symbols-rounded theme-icon hidden" id="theme-icon-moon" aria-hidden="true">dark_mode</span>
             </button>
-            <button class="mobile-menu-toggle" aria-label="Toggle menu" data-i18n-aria="nav.menu-toggle">
-                <span class="material-symbols-rounded">menu</span>
+            <button class="mobile-menu-toggle" type="button" aria-label="Toggle menu" aria-controls="mobile-drawer" aria-expanded="false" data-i18n-aria="nav.menu-toggle">
+                <span class="material-symbols-rounded" aria-hidden="true">menu</span>
             </button>
         </div>
     </div>
-</nav>
+</header>
 
-<!-- Mobile Drawer -->
+<!-- Mobile menu -->
 <div class="mobile-drawer" id="mobile-drawer">
     <div class="drawer-scrim" id="drawer-scrim"></div>
     <div class="drawer-sheet">
-
-        <a href="https://morphe-patches.software/" class="drawer-link" target="_blank" rel="noopener" data-umami-event="Drawer Patch Bundles Click">
-            <span class="material-symbols-rounded">extension</span>
+        <a href="/" class="drawer-link">
+            <span class="material-symbols-rounded" aria-hidden="true">home</span>
+            <span data-i18n="footer.product-home">Home</span>
+        </a>
+        <a href="https://morphe-patches.software" class="drawer-link" target="_blank" rel="noopener noreferrer" data-umami-event="Drawer Patch Bundles Click">
+            <span class="material-symbols-rounded" aria-hidden="true">extension</span>
             <span data-i18n="community.patches-title">More apps</span>
         </a>
         <a href="faq" class="drawer-link">
-            <span class="material-symbols-rounded">quiz</span>
+            <span class="material-symbols-rounded" aria-hidden="true">quiz</span>
             <span data-i18n="nav.faq">FAQ</span>
         </a>
         <hr class="drawer-divider">
         <a href="donate" class="drawer-link">
-            <span class="material-symbols-rounded">volunteer_activism</span>
+            <span class="material-symbols-rounded" aria-hidden="true">volunteer_activism</span>
             <span data-i18n="footer.support-donate">Donate</span>
         </a>
         <a href="changelog" class="drawer-link">
-            <span class="material-symbols-rounded">new_releases</span>
+            <span class="material-symbols-rounded" aria-hidden="true">new_releases</span>
             <span data-i18n="footer.product-changelog">What's New</span>
         </a>
     </div>
 </div>
 
-<!-- Hero Section -->
+<main id="main">
+
+<!-- Hero: the headline on the board, the label carrying the downloads -->
 <section id="home" class="hero">
-    <div class="hero-container">
-        <div class="hero-content">
+    <div class="wrap hero-grid">
+        <div class="hero-copy">
             <h1 class="hero-title">
-                <span data-i18n="hero.title">Transform Your</span>
+                <span class="hero-title-line" data-i18n="hero.title">Transform Your</span>
                 <span class="hero-title-highlight-line">
                     <span class="gradient-text" data-i18n="hero.title-highlight">Android Experience</span>
                 </span>
             </h1>
-            <p class="hero-description" data-i18n="hero.description">
+            <p class="lede hero-description" data-i18n="hero.description">
                 From the developers that brought you the greatest modded YouTube apps,
                 comes Morphe - the powerful app modification tool that puts you in control
             </p>
-            <div class="hero-buttons">
-                <a href="MANAGER_DOWNLOAD_URL_TEMPLATE" class="btn btn-primary hero-btn-mobile" data-umami-event="Download Button Click">
-                    <span class="material-symbols-rounded">download</span>
-                    <span data-i18n="hero.download">Download Morphe</span>
-                </a>
-                <a href="MANAGER_DOWNLOAD_URL_TEMPLATE" class="btn btn-primary hero-btn hero-btn-desktop" data-umami-event="Download Button Click">
-                    <span class="material-symbols-rounded btn-icon">apk_install</span>
-                    <span class="btn-text">
-                        <span class="btn-title" data-i18n="hero.download">Download Morphe</span>
-                        <span class="btn-detail" data-i18n="hero.download-detail">For Android devices</span>
-                    </span>
-                </a>
-                <a href="DESKTOP_DOWNLOAD_URL_TEMPLATE" class="btn btn-secondary hero-btn hero-btn-desktop" data-umami-event="Download Desktop Button Click">
-                    <span class="material-symbols-rounded btn-icon">install_desktop</span>
-                    <span class="btn-text">
-                        <span class="btn-title" data-i18n="hero.download-desktop">Download Desktop</span>
-                        <span class="btn-detail" data-i18n="hero.download-desktop-detail">Requires Java 21+ to run</span>
-                    </span>
-                </a>
-<!--                <a href="#how-it-works" class="btn btn-secondary" data-umami-event="Learn More Button Click">-->
-<!--                    <span data-i18n="hero.learn-more">Learn More</span>-->
-<!--                    <span class="material-symbols-rounded">arrow_forward</span>-->
-<!--                </a>-->
+        </div>
+
+        <div class="waybill hero-label">
+            <div class="waybill-band">
+                <img src="images/morphe_logo_with_frame.svg" alt="" width="36" height="36">
+                <div>
+                    <b>Morphe</b>
+                    <span data-i18n="footer.copyright">Open source and free forever.</span>
+                </div>
+            </div>
+            <div class="waybill-body">
+                <div class="hero-action">
+                    <a href="MANAGER_DOWNLOAD_URL_TEMPLATE" class="btn btn-go btn-block" aria-describedby="hero-android-detail" data-umami-event="Download Button Click">
+                        <span class="material-symbols-rounded" aria-hidden="true">apk_install</span>
+                        <span data-i18n="hero.download">Download Morphe</span>
+                    </a>
+                    <p class="fine" id="hero-android-detail" data-i18n="hero.download-detail">For Android devices</p>
+                </div>
+                <div class="hero-action hero-action-desktop">
+                    <a href="DESKTOP_DOWNLOAD_URL_TEMPLATE" class="btn btn-line btn-block" aria-describedby="hero-desktop-detail" data-umami-event="Download Desktop Button Click">
+                        <span class="material-symbols-rounded" aria-hidden="true">install_desktop</span>
+                        <span data-i18n="hero.download-desktop">Download Desktop</span>
+                    </a>
+                    <p class="fine" id="hero-desktop-detail" data-i18n="hero.download-desktop-detail">Requires Java 21+ to run</p>
+                </div>
             </div>
         </div>
-        <aside class="waybill-manifest" aria-hidden="true">
-            <div class="waybill-manifest-head">
-                <span>MORPHE / PRODUCT RECORD</span>
-                <span class="waybill-stamp">MRPH · 001</span>
-            </div>
-            <div class="waybill-manifest-title">PATCHING SYSTEM</div>
-            <div class="waybill-manifest-fields">
-                <div><span>PRODUCT</span><strong>Morphe Manager</strong></div>
-                <div><span>PLATFORMS</span><strong>Android / Desktop</strong></div>
-                <div><span>WORKFLOW</span><strong>Select · Patch · Build</strong></div>
-                <div><span>ACCESS</span><strong class="waybill-status"><i></i> Available</strong></div>
-            </div>
-            <div class="waybill-manifest-note">
-                <span>CONTROL / 001</span>
-                <p>Your apps. Your patches. Your choice.</p>
-            </div>
-            <div class="waybill-manifest-foot">
-                <span>MORPHE / OPEN TOOLCHAIN</span>
-                <span class="waybill-barcode"></span>
-            </div>
-        </aside>
     </div>
 </section>
 
-<!-- Features Section -->
-<section class="features-section">
-    <div class="container">
-
-        <div class="section-header">
-            <h2 class="section-title" data-i18n="app-features.title">App Features</h2>
-            <p class="section-subtitle" data-i18n="app-features.subtitle">Powerful patches for your favourite apps</p>
+<!-- App features -->
+<section id="features" class="sec features-section">
+    <div class="wrap">
+        <div class="sec-intro">
+            <h2 class="sec-title" data-i18n="app-features.title">App Features</h2>
+            <p class="sec-lede" data-i18n="app-features.subtitle">Powerful patches for your favourite apps</p>
         </div>
-
-        <!-- App Tabs -->
-        <div class="app-tabs pill-tabs" role="tablist">
-            <button class="app-tab active" data-app="youtube" role="tab" aria-selected="true">
+        <div class="app-tabs seg" role="tablist" aria-label="App Features" data-i18n-aria="app-features.title">
+            <button class="app-tab active" id="app-tab-youtube" data-app="youtube" role="tab" type="button" aria-selected="true" aria-controls="app-panel-youtube" tabindex="0">
                 <span data-i18n="app-features.tab-youtube">YouTube Morphe</span>
             </button>
-            <button class="app-tab" data-app="ytmusic" role="tab" aria-selected="false">
+            <button class="app-tab" id="app-tab-ytmusic" data-app="ytmusic" role="tab" type="button" aria-selected="false" aria-controls="app-panel-ytmusic" tabindex="-1">
                 <span data-i18n="app-features.tab-ytmusic">YT Music Morphe</span>
             </button>
-            <button class="app-tab" data-app="reddit" role="tab" aria-selected="false">
+            <button class="app-tab" id="app-tab-reddit" data-app="reddit" role="tab" type="button" aria-selected="false" aria-controls="app-panel-reddit" tabindex="-1">
                 <span data-i18n="app-features.tab-reddit">Reddit Morphe</span>
             </button>
         </div>
-
-        <!-- Pages container -->
-        <div class="app-features-panel-wrapper">
+        <div class="app-features-panel-wrapper sheet sheet-labelled">
             <div class="app-features-panel">
-
-                <!-- YouTube page -->
-                <div class="app-features-page active" data-app="youtube">
+                <div class="app-features-page active" id="app-panel-youtube" data-app="youtube" role="tabpanel" aria-labelledby="app-tab-youtube">
+                    <div class="sheet-band">
+                        <b data-i18n="app-features.tab-youtube">YouTube Morphe</b>
+                    </div>
                     <p class="app-page-desc" data-i18n="app-features.youtube-desc">A customized YouTube experience with ad blocking, SponsorBlock support, enhanced player controls, and advanced privacy improvements</p>
-                    <div class="features-grid-cards">
-                        <div class="feature-slide lit">
-                            <div class="feature-slide-icon"><span class="material-symbols-rounded">block</span></div>
-                            <h4 data-i18n="app-features.ad-blocking">Ad Blocking</h4>
-                            <p data-i18n="app-features.yt-ad-blocking-desc">Removes all ads from the home feed and video player for uninterrupted viewing.</p>
-                        </div>
-                        <div class="feature-slide lit">
-                            <div class="feature-slide-icon"><span class="material-symbols-rounded">shield</span></div>
-                            <h4 data-i18n="app-features.sponsorblock">SponsorBlock</h4>
-                            <p data-i18n="app-features.sponsorblock-desc">Automatically skips sponsored segments and other non-essential parts of videos.</p>
-                        </div>
-                        <div class="feature-slide lit">
-                            <div class="feature-slide-icon"><span class="material-symbols-rounded">thumb_up</span></div>
-                            <h4 data-i18n="app-features.return-dislikes">Return Dislikes</h4>
-                            <p data-i18n="app-features.return-dislikes-desc">Displays community-powered dislike counts so you can make better viewing decisions.</p>
-                        </div>
-                        <div class="feature-slide lit">
-                            <div class="feature-slide-icon"><span class="material-symbols-rounded">monitor</span></div>
-                            <h4 data-i18n="app-features.ui-customization">UI Customization</h4>
-                            <p data-i18n="app-features.yt-ui-desc">Hide Shorts, adjust navigation bar, and remove unwanted layout elements.</p>
-                        </div>
-                        <div class="feature-slide lit">
-                            <div class="feature-slide-icon"><span class="material-symbols-rounded">contextual_token</span></div>
-                            <h4 data-i18n="app-features.player-enhancements">Player Enhancements</h4>
-                            <p data-i18n="app-features.player-desc">Custom playback speeds, default video quality, and improved seekbar behavior.</p>
-                        </div>
-                        <div class="feature-slide lit">
-                            <div class="feature-slide-icon"><span class="material-symbols-rounded">swipe</span></div>
-                            <h4 data-i18n="app-features.swipe-controls">Swipe Controls</h4>
-                            <p data-i18n="app-features.swipe-desc">Adjust brightness and volume with intuitive touch gestures.</p>
-                        </div>
-                        <div class="feature-slide lit">
-                            <div class="feature-slide-icon"><span class="material-symbols-rounded">palette</span></div>
-                            <h4 data-i18n="app-features.themes">Theme Customization</h4>
-                            <p data-i18n="app-features.yt-themes-desc">Pure black, Material You, and additional theme styles.</p>
-                        </div>
-                        <div class="feature-slide lit">
-                            <div class="feature-slide-icon"><span class="material-symbols-rounded">privacy_tip</span></div>
-                            <h4 data-i18n="app-features.privacy">Privacy Improvements</h4>
-                            <p data-i18n="app-features.yt-privacy-desc">Cleans sharing links by removing tracking parameters.</p>
-                        </div>
-                    </div>
+                    <ul class="cells features-cells">
+                            <li class="cell">
+                                <h3 data-i18n="app-features.ad-blocking">Ad Blocking</h3>
+                                <p data-i18n="app-features.yt-ad-blocking-desc">Removes all ads from the home feed and video player for uninterrupted viewing.</p>
+                            </li>
+                            <li class="cell">
+                                <h3 data-i18n="app-features.sponsorblock">SponsorBlock</h3>
+                                <p data-i18n="app-features.sponsorblock-desc">Automatically skips sponsored segments and other non-essential parts of videos.</p>
+                            </li>
+                            <li class="cell">
+                                <h3 data-i18n="app-features.return-dislikes">Return Dislikes</h3>
+                                <p data-i18n="app-features.return-dislikes-desc">Displays community-powered dislike counts so you can make better viewing decisions.</p>
+                            </li>
+                            <li class="cell">
+                                <h3 data-i18n="app-features.ui-customization">UI Customization</h3>
+                                <p data-i18n="app-features.yt-ui-desc">Hide Shorts, adjust navigation bar, and remove unwanted layout elements.</p>
+                            </li>
+                            <li class="cell">
+                                <h3 data-i18n="app-features.player-enhancements">Player Enhancements</h3>
+                                <p data-i18n="app-features.player-desc">Custom playback speeds, default video quality, and improved seekbar behavior.</p>
+                            </li>
+                            <li class="cell">
+                                <h3 data-i18n="app-features.swipe-controls">Swipe Controls</h3>
+                                <p data-i18n="app-features.swipe-desc">Adjust brightness and volume with intuitive touch gestures.</p>
+                            </li>
+                            <li class="cell">
+                                <h3 data-i18n="app-features.themes">Theme Customization</h3>
+                                <p data-i18n="app-features.yt-themes-desc">Pure black, Material You, and additional theme styles.</p>
+                            </li>
+                            <li class="cell">
+                                <h3 data-i18n="app-features.privacy">Privacy Improvements</h3>
+                                <p data-i18n="app-features.yt-privacy-desc">Cleans sharing links by removing tracking parameters.</p>
+                            </li>
+                    </ul>
                 </div>
-
-                <!-- YT Music page -->
-                <div class="app-features-page" data-app="ytmusic">
+                <div class="app-features-page" id="app-panel-ytmusic" data-app="ytmusic" role="tabpanel" aria-labelledby="app-tab-ytmusic">
+                    <div class="sheet-band">
+                        <b data-i18n="app-features.tab-ytmusic">YT Music Morphe</b>
+                    </div>
                     <p class="app-page-desc" data-i18n="app-features.ytmusic-desc">An enhanced YouTube Music experience with ad blocking, customizable themes, audio improvements, and a cleaner interface</p>
-                    <div class="features-grid-cards">
-                        <div class="feature-slide lit">
-                            <div class="feature-slide-icon"><span class="material-symbols-rounded">block</span></div>
-                            <h4 data-i18n="app-features.ad-blocking">Ad Blocking</h4>
-                            <p data-i18n="app-features.ytm-ad-desc">Removes all ads during music playback.</p>
-                        </div>
-                        <div class="feature-slide lit">
-                            <div class="feature-slide-icon"><span class="material-symbols-rounded">music_note</span></div>
-                            <h4 data-i18n="app-features.audio-quality">Audio Quality</h4>
-                            <p data-i18n="app-features.audio-desc">Disable dynamic range compression and prefer original audio tracks.</p>
-                        </div>
-                        <div class="feature-slide lit">
-                            <div class="feature-slide-icon"><span class="material-symbols-rounded">palette</span></div>
-                            <h4 data-i18n="app-features.themes">Theme Customization</h4>
-                            <p data-i18n="app-features.ytm-themes-desc">Custom dark and light backgrounds including Material You styles.</p>
-                        </div>
-                        <div class="feature-slide lit">
-                            <div class="feature-slide-icon"><span class="material-symbols-rounded">monitor</span></div>
-                            <h4 data-i18n="app-features.interface-cleanup">Interface Cleanup</h4>
-                            <p data-i18n="app-features.ytm-ui-desc">Hide unnecessary buttons and UI components for a cleaner experience.</p>
-                        </div>
-                        <div class="feature-slide lit">
-                            <div class="feature-slide-icon"><span class="material-symbols-rounded">repeat</span></div>
-                            <h4 data-i18n="app-features.repeat">Permanent Repeat</h4>
-                            <p data-i18n="app-features.repeat-desc">Improved repeat behavior that persists across sessions.</p>
-                        </div>
-                        <div class="feature-slide lit">
-                            <div class="feature-slide-icon"><span class="material-symbols-rounded">link</span></div>
-                            <h4 data-i18n="app-features.link-sanitization">Link Sanitization</h4>
-                            <p data-i18n="app-features.ytm-link-desc">Removes tracking parameters from shared links.</p>
-                        </div>
-                        <div class="feature-slide lit">
-                            <div class="feature-slide-icon"><span class="material-symbols-rounded">settings_applications</span></div>
-                            <h4 data-i18n="app-features.custom-branding">Custom Branding</h4>
-                            <p data-i18n="app-features.branding-desc">Optional app name and icon customization.</p>
-                        </div>
-                        <div class="feature-slide lit">
-                            <div class="feature-slide-icon"><span class="material-symbols-rounded">table_rows</span></div>
-                            <h4 data-i18n="app-features.nav-bar">Navigation Bar</h4>
-                            <p data-i18n="app-features.nav-bar-desc">Hide or customize the bottom navigation bar and its labels to reduce clutter.</p>
-                        </div>
-                    </div>
+                    <ul class="cells features-cells">
+                            <li class="cell">
+                                <h3 data-i18n="app-features.ad-blocking">Ad Blocking</h3>
+                                <p data-i18n="app-features.ytm-ad-desc">Removes all ads during music playback.</p>
+                            </li>
+                            <li class="cell">
+                                <h3 data-i18n="app-features.audio-quality">Audio Quality</h3>
+                                <p data-i18n="app-features.audio-desc">Disable dynamic range compression and prefer original audio tracks.</p>
+                            </li>
+                            <li class="cell">
+                                <h3 data-i18n="app-features.themes">Theme Customization</h3>
+                                <p data-i18n="app-features.ytm-themes-desc">Custom dark and light backgrounds including Material You styles.</p>
+                            </li>
+                            <li class="cell">
+                                <h3 data-i18n="app-features.interface-cleanup">Interface Cleanup</h3>
+                                <p data-i18n="app-features.ytm-ui-desc">Hide unnecessary buttons and UI components for a cleaner experience.</p>
+                            </li>
+                            <li class="cell">
+                                <h3 data-i18n="app-features.repeat">Permanent Repeat</h3>
+                                <p data-i18n="app-features.repeat-desc">Improved repeat behavior that persists across sessions.</p>
+                            </li>
+                            <li class="cell">
+                                <h3 data-i18n="app-features.link-sanitization">Link Sanitization</h3>
+                                <p data-i18n="app-features.ytm-link-desc">Removes tracking parameters from shared links.</p>
+                            </li>
+                            <li class="cell">
+                                <h3 data-i18n="app-features.custom-branding">Custom Branding</h3>
+                                <p data-i18n="app-features.branding-desc">Optional app name and icon customization.</p>
+                            </li>
+                            <li class="cell">
+                                <h3 data-i18n="app-features.nav-bar">Navigation Bar</h3>
+                                <p data-i18n="app-features.nav-bar-desc">Hide or customize the bottom navigation bar and its labels to reduce clutter.</p>
+                            </li>
+                    </ul>
                 </div>
-
-                <!-- Reddit page -->
-                <div class="app-features-page" data-app="reddit">
+                <div class="app-features-page" id="app-panel-reddit" data-app="reddit" role="tabpanel" aria-labelledby="app-tab-reddit">
+                    <div class="sheet-band">
+                        <b data-i18n="app-features.tab-reddit">Reddit Morphe</b>
+                    </div>
                     <p class="app-page-desc" data-i18n="app-features.reddit-desc">A streamlined Reddit experience with ad blocking, interface customization, direct link handling, and improved privacy</p>
-                    <div class="features-grid-cards">
-                        <div class="feature-slide lit">
-                            <div class="feature-slide-icon"><span class="material-symbols-rounded">block</span></div>
-                            <h4 data-i18n="app-features.ad-blocking">Ad Blocking</h4>
-                            <p data-i18n="app-features.reddit-ad-desc">Removes in-feed advertisements for a cleaner browsing experience.</p>
-                        </div>
-                        <div class="feature-slide lit">
-                            <div class="feature-slide-icon"><span class="material-symbols-rounded">monitor</span></div>
-                            <h4 data-i18n="app-features.interface-cleanup">Interface Customization</h4>
-                            <p data-i18n="app-features.reddit-ui-desc">Hide navigation buttons, sidebar elements, and recommended shelves.</p>
-                        </div>
-                        <div class="feature-slide lit">
-                            <div class="feature-slide-icon"><span class="material-symbols-rounded">comments_disabled</span></div>
-                            <h4 data-i18n="app-features.auto-dismiss">Auto Dialog Dismiss</h4>
-                            <p data-i18n="app-features.dismiss-desc">Automatically removes repetitive community warning popups.</p>
-                        </div>
-                        <div class="feature-slide lit">
-                            <div class="feature-slide-icon"><span class="material-symbols-rounded">open_in_new</span></div>
-                            <h4 data-i18n="app-features.direct-links">Direct External Links</h4>
-                            <p data-i18n="app-features.direct-links-desc">Open links without redirect tracking, going directly to the destination.</p>
-                        </div>
-                        <div class="feature-slide lit">
-                            <div class="feature-slide-icon"><span class="material-symbols-rounded">link</span></div>
-                            <h4 data-i18n="app-features.link-sanitization">Link Sanitization</h4>
-                            <p data-i18n="app-features.reddit-link-desc">Removes tracking parameters from shared URLs for better privacy.</p>
-                        </div>
-                        <div class="feature-slide lit">
-                            <div class="feature-slide-icon"><span class="material-symbols-rounded">home</span></div>
-                            <h4 data-i18n="app-features.clean-nav">Cleaner Navigation</h4>
-                            <p data-i18n="app-features.clean-nav-desc">Simplified layout with fewer distractions for focused browsing.</p>
-                        </div>
-                        <div class="feature-slide lit">
-                            <div class="feature-slide-icon"><span class="material-symbols-rounded">photo_camera</span></div>
-                            <h4 data-i18n="app-features.screenshot">Screenshot Freedom</h4>
-                            <p data-i18n="app-features.screenshot-desc">Disables the popup that appears when taking screenshots inside the app.</p>
-                        </div>
-                        <div class="feature-slide lit">
-                            <div class="feature-slide-icon"><span class="material-symbols-rounded">notifications</span></div>
-                            <h4 data-i18n="app-features.spoof-signature">Notification Fix</h4>
-                            <p data-i18n="app-features.spoof-signature-desc">Spoofs the app signature to restore push notifications that may be broken after patching.</p>
-                        </div>
-                    </div>
+                    <ul class="cells features-cells">
+                            <li class="cell">
+                                <h3 data-i18n="app-features.ad-blocking">Ad Blocking</h3>
+                                <p data-i18n="app-features.reddit-ad-desc">Removes in-feed advertisements for a cleaner browsing experience.</p>
+                            </li>
+                            <li class="cell">
+                                <h3 data-i18n="app-features.interface-cleanup">Interface Customization</h3>
+                                <p data-i18n="app-features.reddit-ui-desc">Hide navigation buttons, sidebar elements, and recommended shelves.</p>
+                            </li>
+                            <li class="cell">
+                                <h3 data-i18n="app-features.auto-dismiss">Auto Dialog Dismiss</h3>
+                                <p data-i18n="app-features.dismiss-desc">Automatically removes repetitive community warning popups.</p>
+                            </li>
+                            <li class="cell">
+                                <h3 data-i18n="app-features.direct-links">Direct External Links</h3>
+                                <p data-i18n="app-features.direct-links-desc">Open links without redirect tracking, going directly to the destination.</p>
+                            </li>
+                            <li class="cell">
+                                <h3 data-i18n="app-features.link-sanitization">Link Sanitization</h3>
+                                <p data-i18n="app-features.reddit-link-desc">Removes tracking parameters from shared URLs for better privacy.</p>
+                            </li>
+                            <li class="cell">
+                                <h3 data-i18n="app-features.clean-nav">Cleaner Navigation</h3>
+                                <p data-i18n="app-features.clean-nav-desc">Simplified layout with fewer distractions for focused browsing.</p>
+                            </li>
+                            <li class="cell">
+                                <h3 data-i18n="app-features.screenshot">Screenshot Freedom</h3>
+                                <p data-i18n="app-features.screenshot-desc">Disables the popup that appears when taking screenshots inside the app.</p>
+                            </li>
+                            <li class="cell">
+                                <h3 data-i18n="app-features.spoof-signature">Notification Fix</h3>
+                                <p data-i18n="app-features.spoof-signature-desc">Spoofs the app signature to restore push notifications that may be broken after patching.</p>
+                            </li>
+                    </ul>
                 </div>
             </div>
         </div>
     </div>
 </section>
 
-<!-- How It Works Section -->
-<section id="how-it-works" class="how-it-works">
-    <div class="container">
-        <div class="section-header">
-            <h2 class="section-title" data-i18n="how-it-works.title">How Morphe Works</h2>
-            <p class="section-subtitle" data-i18n="how-it-works.subtitle">Simple, powerful, and built for everyone</p>
+<!-- How it works -->
+<section id="how-it-works" class="sec how-it-works">
+    <div class="wrap">
+        <div class="sec-intro">
+            <h2 class="sec-title" data-i18n="how-it-works.title">How Morphe Works</h2>
+            <p class="sec-lede" data-i18n="how-it-works.subtitle">Simple, powerful, and built for everyone</p>
         </div>
-
-        <div class="features-grid">
-            <div class="feature-card lit">
-                <div class="feature-icon">
-                    <span class="material-symbols-rounded">download</span>
-                </div>
-                <h3 class="feature-title" data-i18n="how-it-works.step1-title">1. Download Morphe</h3>
-                <p class="feature-description" data-i18n="how-it-works.step1-desc">
-                    Download the latest version of Morphe and install it on your Android device.
-                </p>
-            </div>
-
-            <div class="feature-card lit">
-                <div class="feature-icon">
-                    <span class="material-symbols-rounded">app_registration</span>
-                </div>
-                <h3 class="feature-title" data-i18n="how-it-works.step2-title">2. Choose Your App</h3>
-                <p class="feature-description" data-i18n="how-it-works.step2-desc">
-                    Select the app you want to modify.
-                </p>
-            </div>
-
-            <div class="feature-card lit">
-                <div class="feature-icon">
-                    <span class="material-symbols-rounded">extension</span>
-                </div>
-                <h3 class="feature-title" data-i18n="how-it-works.step3-title">3. Apply Patches</h3>
-                <p class="feature-description" data-i18n="how-it-works.step3-desc">
-                    Morphe will automatically patch your selected app.
-                </p>
-            </div>
-
-            <div class="feature-card lit">
-                <div class="feature-icon">
-                    <span class="material-symbols-rounded">apk_install</span>
-                </div>
-                <h3 class="feature-title" data-i18n="how-it-works.step4-title">4. Install & Enjoy</h3>
-                <p class="feature-description" data-i18n="how-it-works.step4-desc">
-                    Install the patched app and enjoy your customized experience.
-                </p>
-            </div>
-        </div>
+        <ol class="steps">
+            <li class="step">
+                <h3 data-i18n="how-it-works.step1-title">1. Download Morphe</h3>
+                <p data-i18n="how-it-works.step1-desc">Download the latest version of Morphe and install it on your Android device.</p>
+            </li>
+            <li class="step">
+                <h3 data-i18n="how-it-works.step2-title">2. Choose Your App</h3>
+                <p data-i18n="how-it-works.step2-desc">Select the app you want to modify.</p>
+            </li>
+            <li class="step">
+                <h3 data-i18n="how-it-works.step3-title">3. Apply Patches</h3>
+                <p data-i18n="how-it-works.step3-desc">Morphe will automatically patch your selected app.</p>
+            </li>
+            <li class="step">
+                <h3 data-i18n="how-it-works.step4-title">4. Install & Enjoy</h3>
+                <p data-i18n="how-it-works.step4-desc">Install the patched app and enjoy your customized experience.</p>
+            </li>
+        </ol>
     </div>
 </section>
 
-<!-- Testimonials Section -->
-<section id="testimonials" class="testimonials">
-    <div class="container">
-        <div class="section-header">
-            <h2 class="section-title" data-i18n="testimonials.title">What Users Say</h2>
-            <p class="section-subtitle" data-i18n="testimonials.subtitle">Feedback from real users and definitely not made up</p>
+<!-- Testimonials -->
+<section id="testimonials" class="sec testimonials">
+    <div class="wrap">
+        <div class="sec-intro">
+            <h2 class="sec-title" data-i18n="testimonials.title">What Users Say</h2>
+            <p class="sec-lede" data-i18n="testimonials.subtitle">Feedback from real users and definitely not made up</p>
         </div>
-
         <div class="testimonials-carousel">
             <div class="testimonials-grid" id="testimonials-grid">
                 <!-- Dynamically generated from JS -->
             </div>
             <div class="carousel-controls">
-                <button class="carousel-button prev" aria-label="Previous testimonial">
-                    <span class="material-symbols-rounded">chevron_left</span>
+                <button class="carousel-button prev" type="button" aria-label="Previous testimonial" data-i18n-aria="testimonials.previous">
+                    <span class="material-symbols-rounded" aria-hidden="true">chevron_left</span>
                 </button>
-                <button class="carousel-button next" aria-label="Next testimonial">
-                    <span class="material-symbols-rounded">chevron_right</span>
+                <button class="carousel-button next" type="button" aria-label="Next testimonial" data-i18n-aria="testimonials.next">
+                    <span class="material-symbols-rounded" aria-hidden="true">chevron_right</span>
                 </button>
             </div>
         </div>
     </div>
 </section>
 
-<!-- FAQ Section -->
-<section id="faq" class="faq">
-    <div class="container">
-        <div class="section-header">
-            <h2 class="section-title" data-i18n="faq.title">Frequently Asked Questions</h2>
-            <p class="section-subtitle" data-i18n="faq-page.subtitle">Find answers to common questions and solutions to known issues</p>
+<!-- FAQ -->
+<section id="faq" class="sec faq">
+    <div class="wrap">
+        <div class="sec-intro">
+            <h2 class="sec-title" data-i18n="faq.title">Frequently Asked Questions</h2>
+            <p class="sec-lede" data-i18n="faq-page.subtitle">Find answers to common questions and solutions to known issues</p>
         </div>
+        <a href="faq" class="btn btn-line">
+            <span data-i18n="footer.product-faq">FAQ & Troubleshooting</span>
+            <span class="material-symbols-rounded" aria-hidden="true">arrow_forward</span>
+        </a>
+    </div>
+</section>
 
-        <div style="display: flex; justify-content: center;">
-            <a href="faq" class="btn btn-secondary">
-                <span data-i18n="footer.product-faq">FAQ & Troubleshooting</span>
-                <span class="material-symbols-rounded">arrow_forward</span>
-            </a>
+<!-- Community -->
+<section id="community" class="sec community">
+    <div class="wrap">
+        <div class="sec-intro">
+            <h2 class="sec-title" data-i18n="hero.social-label">Join the Community</h2>
+            <p class="sec-lede" data-i18n="community.subtitle">Follow us, report issues, and help make Morphe better</p>
+        </div>
+        <div class="sheet sheet-labelled">
+            <ul class="cells community-cells">
+                <li><a class="cell cell-link" href="https://github.com/MorpheApp" target="_blank" rel="noopener" data-umami-event="GitHub Link Click">
+                    <img src="images/github.svg" alt="" class="community-icon" width="28" height="28">
+                    <h3>GitHub</h3>
+                    <p data-i18n="community.github-desc">Browse the source code, report bugs, and contribute to Morphe development.</p>
+                    <span class="material-symbols-rounded cell-arrow" aria-hidden="true">arrow_forward</span>
+                </a></li>
+                <li><a class="cell cell-link" href="https://reddit.com/r/MorpheApp" target="_blank" rel="noopener" data-umami-event="Reddit Link Click">
+                    <img src="images/reddit.svg" alt="" class="community-icon" width="28" height="28">
+                    <h3>Reddit</h3>
+                    <p data-i18n="community.reddit-desc">Join discussions, share tips, and connect with other Morphe users.</p>
+                    <span class="material-symbols-rounded cell-arrow" aria-hidden="true">arrow_forward</span>
+                </a></li>
+                <li><a class="cell cell-link" href="https://crowdin.com/project/morphe" target="_blank" rel="noopener" data-umami-event="Crowdin Link Click">
+                    <img src="images/crowdin-small.svg" alt="" class="community-icon" width="28" height="28">
+                    <h3>Crowdin</h3>
+                    <p data-i18n="community.crowdin-desc">Help translate Morphe into your language and make it accessible to everyone.</p>
+                    <span class="material-symbols-rounded cell-arrow" aria-hidden="true">arrow_forward</span>
+                </a></li>
+                <li><a class="cell cell-link" href="https://morphe-patches.software/" target="_blank" rel="noopener" data-umami-event="Patch Bundles Link Click">
+                    <span class="material-symbols-rounded community-icon" aria-hidden="true">extension</span>
+                    <h3 data-i18n="community.patches-title">More apps</h3>
+                    <p data-i18n="community.patches-desc">Community-maintained patch bundles, created and supported by end users.</p>
+                    <span class="material-symbols-rounded cell-arrow" aria-hidden="true">arrow_forward</span>
+                </a></li>
+            </ul>
         </div>
     </div>
 </section>
 
-<!-- Community Section -->
-<section id="community" class="community">
-    <div class="container">
-        <div class="section-header">
-            <h2 class="section-title" data-i18n="hero.social-label">Join the Community</h2>
-            <p class="section-subtitle" data-i18n="community.subtitle">Follow us, report issues, and help make Morphe better</p>
-        </div>
-        <div class="community-grid">
-            <div class="community-card lit">
-                <a href="https://github.com/MorpheApp" target="_blank" rel="noopener" class="community-card-link" data-umami-event="GitHub Link Click" aria-label="GitHub"></a>
-                <div class="feature-icon">
-                    <img src="images/github.svg" alt="GitHub" class="community-icon-img">
-                </div>
-                <h3 class="feature-title">GitHub</h3>
-                <p class="feature-description" data-i18n="community.github-desc">Browse the source code, report bugs, and contribute to Morphe development.</p>
-            </div>
+</main>
 
-            <div class="community-card lit">
-                <a href="https://reddit.com/r/MorpheApp" target="_blank" rel="noopener" class="community-card-link" data-umami-event="Reddit Link Click" aria-label="Reddit"></a>
-                <div class="feature-icon">
-                    <img src="images/reddit.svg" alt="Reddit" class="community-icon-img">
-                </div>
-                <h3 class="feature-title">Reddit</h3>
-                <p class="feature-description" data-i18n="community.reddit-desc">Join discussions, share tips, and connect with other Morphe users.</p>
-            </div>
-            <div class="community-card lit">
-                <a href="https://crowdin.com/project/morphe" target="_blank" rel="noopener" class="community-card-link" data-umami-event="Crowdin Link Click" aria-label="Crowdin"></a>
-                <div class="feature-icon">
-                    <img src="images/crowdin-small.svg" alt="Crowdin" class="community-icon-img">
-                </div>
-                <h3 class="feature-title">Crowdin</h3>
-                <p class="feature-description" data-i18n="community.crowdin-desc">Help translate Morphe into your language and make it accessible to everyone.</p>
-            </div>
-            <div class="community-card lit">
-                <a href="https://morphe-patches.software/" target="_blank" rel="noopener" class="community-card-link" data-umami-event="Patch Bundles Link Click" aria-label="Patch Bundles"></a>
-                <div class="feature-icon">
-                    <span class="material-symbols-rounded" style="font-size:2rem;">extension</span>
-                </div>
-                <h3 class="feature-title" data-i18n="community.patches-title">More apps</h3>
-                <p class="feature-description" data-i18n="community.patches-desc">Community-maintained patch bundles, created and supported by end users.</p>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- Footer -->
 <footer class="footer">
-    <div class="footer-inner">
+    <div class="wrap">
         <div class="footer-top">
 
             <!-- Brand column -->
             <div class="footer-brand">
                 <a href="/" class="footer-logo-link">
-                    <img src="images/morphe_logo_with_frame.svg" alt="Morphe" class="footer-logo">
+                    <img src="images/morphe_logo_with_frame.svg" alt="" class="footer-logo" width="40" height="40">
                     <span class="footer-brand-name">Morphe</span>
                 </a>
                 <p class="footer-tagline" data-i18n="footer.description">Next generation Android app patching</p>
@@ -480,7 +413,7 @@
                    class="dmca-badge"
                    data-umami-event="DMCA Click">
                     <img src="https://images.dmca.com/Badges/dmca_protected_sml_120n.png?ID=58df7b1f-ce9f-4a91-9b07-c79cf576230b"
-                         alt="DMCA.com Protection Status" />
+                         alt="DMCA.com Protection Status" width="120" />
                 </a>
                 <script src="https://images.dmca.com/Badges/DMCABadgeHelper.min.js" defer></script>
             </div>
@@ -488,7 +421,7 @@
             <!-- Navigation columns -->
             <div class="footer-nav">
                 <div class="footer-column">
-                    <h4 data-i18n="footer.product">Product</h4>
+                    <h2 class="footer-title" data-i18n="footer.product">Product</h2>
                     <a href="/" data-i18n="footer.product-home">Home</a>
                     <a href="changelog" data-i18n="footer.product-changelog">What's New</a>
                     <a href="faq" data-i18n="footer.product-faq">FAQ & Troubleshooting</a>
@@ -497,27 +430,26 @@
                     <a href="donate" data-i18n="footer.support-donate">Donate</a>
                 </div>
                 <div class="footer-column">
-                    <h4 data-i18n="footer.community">Community</h4>
+                    <h2 class="footer-title" data-i18n="footer.community">Community</h2>
                     <a href="https://github.com/MorpheApp" target="_blank" rel="noopener" data-umami-event="Footer GitHub Click">GitHub</a>
                     <a href="https://reddit.com/r/MorpheApp" target="_blank" rel="noopener" data-umami-event="Footer Reddit Click">Reddit</a>
                     <a href="https://crowdin.com/project/morphe" target="_blank" rel="noopener" data-umami-event="Footer Crowdin Click">Crowdin</a>
                     <a href="https://morphe-patches.software" target="_blank" rel="noopener" data-i18n="community.patches-title" data-umami-event="Footer Patch Bundles Click">More apps</a>
                 </div>
                 <div class="footer-column language-selector-container">
-                    <h4 data-i18n="footer.language">Language</h4>
-                    <div class="lang-dropdown" id="langDropdownFooter" style="width:100%;">
-                        <button class="lang-trigger" id="langTriggerFooter" type="button" style="width:100%;">
-                            <span class="material-symbols-rounded">translate</span>
+                    <h2 class="footer-title" data-i18n="footer.language">Language</h2>
+                    <div class="lang-dropdown" id="langDropdownFooter">
+                        <button class="lang-trigger" id="langTriggerFooter" type="button">
+                            <span class="material-symbols-rounded" aria-hidden="true">translate</span>
                             <span class="lang-label">English</span>
-                            <span class="material-symbols-rounded arrow">expand_more</span>
+                            <span class="material-symbols-rounded arrow" aria-hidden="true">expand_more</span>
                         </button>
-                        <div class="lang-menu kit-menu" id="langMenuFooter" role="listbox" style="left:0;right:auto;min-width:100%;bottom:calc(100% + 6px);top:auto;"></div>
+                        <div class="lang-menu kit-menu up" id="langMenuFooter" role="listbox"></div>
                     </div>
                 </div>
             </div>
         </div>
 
-        <!-- Bottom bar — copyright centered -->
         <div class="footer-bottom">
             <p class="footer-copyright">&copy; Morphe. <span data-i18n="footer.copyright">Open source and free forever.</span></p>
         </div>

@@ -11,11 +11,13 @@
     <script src="js/lang-preload.js"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400..900&family=JetBrains+Mono:wght@400;500&display=swap">
+    <meta name="theme-color" content="#1e5aa8" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0c1b33" media="(prefers-color-scheme: dark)">
+    <link rel="preload" href="fonts/archivo/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400..900&display=swap">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..40,400..600,0..1,0&icon_names=apk_install,app_registration,apps,arrow_forward,arrow_upward,auto_awesome,block,bookmark,bug_report,build,calendar_today,check,chevron_left,chevron_right,close,code,coffee,comments_disabled,content_copy,contextual_token,dark_mode,dns,download,edit,emoji_events,expand_more,extension,favorite,group,help,home,info,install_desktop,language,light_mode,link,lock,menu,monitor,music_note,new_releases,notes,notifications,open_in_new,palette,photo_camera,privacy_tip,public,quiz,repeat,rocket_launch,schedule,search,search_off,settings_applications,shield,speed,star,swipe,table_rows,thumb_up,translate,update,volunteer_activism,warning&display=block">
     <link rel="stylesheet" href="kit/kit.css">
     <link rel="stylesheet" href="css/styles.css">
-    <link rel="stylesheet" href="css/waybill-global.css">
     <link rel="icon" type="image/png" href="favicon-96x96.png" sizes="96x96"/>
     <link rel="icon" type="image/svg+xml" href="favicon.svg"/>
     <link rel="icon" href="favicon.ico"/>
@@ -25,188 +27,156 @@
     <script src="js/analytics.js"></script>
 </head>
 <body>
+<a class="skip-link" href="#main" data-i18n="nav.skip-to-content">Skip to content</a>
+
 <!-- Navigation -->
-<nav class="navbar">
+<header class="navbar">
     <div class="nav-container">
-        <a href="/" class="nav-logo">
-            <img src="images/morphe_wordmark_light.svg" alt="Morphe" class="nav-logo-wordmark logo-light">
-            <img src="images/morphe_wordmark_dark.svg" alt="Morphe" class="nav-logo-wordmark logo-dark">
+        <a href="/" class="nav-logo" aria-label="Morphe">
+            <img src="images/morphe_logo_with_frame.svg" alt="" width="40" height="40">
+            <span class="nav-logo-text">Morphe</span>
         </a>
-        <div class="nav-links">
+        <nav class="nav-links" aria-label="Main" data-i18n-aria="nav.main-navigation">
             <a href="https://morphe-patches.software" class="nav-link" target="_blank" rel="noopener noreferrer"
-               data-i18n="community.patches-title" data-umami-event="Nav Patch Bundles Click">More Apps</a>
-            <a href="faq" class="nav-link" data-i18n="nav.faq">FAQ</a>
-            <a href="donate" class="nav-link" data-i18n="footer.support-donate">Donate</a>
-            <a href="changelog" class="nav-link" data-i18n="footer.product-changelog">What's New</a>
-        </div>
+               data-i18n="community.patches-title"
+               data-umami-event="Nav Patch Bundles Click">More Apps</a>
+            <a href="faq" class="nav-link"
+               data-i18n="nav.faq">FAQ</a>
+            <a href="donate" class="nav-link"
+               data-i18n="footer.support-donate">Donate</a>
+            <a href="changelog" class="nav-link"
+               data-i18n="footer.product-changelog">What's New</a>
+        </nav>
         <div class="nav-actions">
             <div class="lang-dropdown" id="langDropdownBar">
-                <button class="lang-trigger-compact" id="langTriggerBar" type="button" aria-label="Change language">
-                    <span class="material-symbols-rounded">translate</span>
+                <button class="lang-trigger-compact" id="langTriggerBar" type="button" aria-label="Change language" data-i18n-aria="nav.change-language">
+                    <span class="material-symbols-rounded" aria-hidden="true">translate</span>
                 </button>
                 <div class="lang-menu kit-menu" id="langMenuBar" role="listbox"></div>
             </div>
-            <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">
-                <span class="material-symbols-rounded theme-icon" id="theme-icon-sun">light_mode</span>
-                <span class="material-symbols-rounded theme-icon hidden" id="theme-icon-moon">dark_mode</span>
+            <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle theme" data-i18n-aria="nav.theme-toggle">
+                <span class="material-symbols-rounded theme-icon" id="theme-icon-sun" aria-hidden="true">light_mode</span>
+                <span class="material-symbols-rounded theme-icon hidden" id="theme-icon-moon" aria-hidden="true">dark_mode</span>
             </button>
-            <button class="mobile-menu-toggle" aria-label="Toggle menu">
-                <span class="material-symbols-rounded">menu</span>
+            <button class="mobile-menu-toggle" type="button" aria-label="Toggle menu" aria-controls="mobile-drawer" aria-expanded="false" data-i18n-aria="nav.menu-toggle">
+                <span class="material-symbols-rounded" aria-hidden="true">menu</span>
             </button>
         </div>
     </div>
-</nav>
+</header>
 
-<!-- Mobile Drawer -->
+<!-- Mobile menu -->
 <div class="mobile-drawer" id="mobile-drawer">
     <div class="drawer-scrim" id="drawer-scrim"></div>
     <div class="drawer-sheet">
         <a href="/" class="drawer-link">
-            <span class="material-symbols-rounded">home</span>
+            <span class="material-symbols-rounded" aria-hidden="true">home</span>
             <span data-i18n="footer.product-home">Home</span>
         </a>
         <a href="https://morphe-patches.software" class="drawer-link" target="_blank" rel="noopener noreferrer" data-umami-event="Drawer Patch Bundles Click">
-            <span class="material-symbols-rounded">extension</span>
+            <span class="material-symbols-rounded" aria-hidden="true">extension</span>
             <span data-i18n="community.patches-title">More apps</span>
         </a>
         <a href="faq" class="drawer-link">
-            <span class="material-symbols-rounded">quiz</span>
+            <span class="material-symbols-rounded" aria-hidden="true">quiz</span>
             <span data-i18n="nav.faq">FAQ</span>
         </a>
         <hr class="drawer-divider">
         <a href="donate" class="drawer-link">
-            <span class="material-symbols-rounded">volunteer_activism</span>
+            <span class="material-symbols-rounded" aria-hidden="true">volunteer_activism</span>
             <span data-i18n="footer.support-donate">Donate</span>
         </a>
         <a href="changelog" class="drawer-link">
-            <span class="material-symbols-rounded">new_releases</span>
+            <span class="material-symbols-rounded" aria-hidden="true">new_releases</span>
             <span data-i18n="footer.product-changelog">What's New</span>
         </a>
     </div>
 </div>
 
-<!-- Hero Section -->
-<section id="home" class="hero">
-    <div class="hero-container" style="grid-template-columns: 1fr; text-align: center;">
-        <div class="hero-content" style="align-items: center;">
-            <h1 class="hero-title"><span data-i18n="translate.title">Help Us Translate</span> <span class="gradient-text">Morphe</span></h1>
-            <p class="hero-description" data-i18n="translate.description">
-                Make Morphe accessible to millions of users worldwide by translating it into your language
-            </p>
-            <div class="hero-buttons">
-                <a href="https://crowdin.com/project/morphe" target="_blank" rel="noopener noreferrer" class="btn btn-primary" data-umami-event="Crowdin Join Click">
-                    <span data-i18n="translate.cta">Start Translating on</span> <img src="images/crowdin.svg" alt="Crowdin" height="18" style="margin-left: 0.25rem;">
-                </a>
-            </div>
+<main id="main">
+
+<header class="page-head">
+    <div class="wrap">
+            <nav aria-label="Breadcrumb" data-i18n-aria="nav.breadcrumb">
+                <ol class="crumbs">
+                    <li><a href="/" data-i18n="footer.product-home">Home</a></li>
+                    <li><span aria-current="page" data-i18n="footer.product-translate">Help translate</span></li>
+                </ol>
+            </nav>
+        <h1 class="page-title"><span data-i18n="translate.title">Help Us Translate</span> Morphe</h1>
+        <p class="lede" data-i18n="translate.description">Make Morphe accessible to millions of users worldwide by translating it into your language</p>
+        <div class="page-actions">
+            <a href="https://crowdin.com/project/morphe" target="_blank" rel="noopener noreferrer" class="btn btn-crowdin" data-umami-event="Crowdin Join Click">
+                <span data-i18n="translate.cta">Start Translating on</span>
+                <img src="images/crowdin.svg" alt="Crowdin" height="18">
+            </a>
         </div>
+    </div>
+</header>
+
+<section id="how-it-works" class="wrap sec page-section">
+    <div class="sec-intro">
+        <h2 class="sec-title" data-i18n="translate.how-title">How to contribute</h2>
+    </div>
+    <div class="sheet sheet-labelled">
+        <ol class="cells four-cells">
+            <li class="cell">
+                <h3 data-i18n="translate.step1-title">1. Sign Up for Crowdin</h3>
+                <p data-i18n="translate.step1-desc">Create a free Crowdin account. It only takes a minute and gives you access to translate Morphe and other open source projects.</p>
+            </li>
+            <li class="cell">
+                <h3 data-i18n="translate.step2-title">2. Choose Your Language</h3>
+                <p data-i18n="translate.step2-desc">Select the language you want to translate into. You can contribute to new translations or improve existing ones.</p>
+            </li>
+            <li class="cell">
+                <h3 data-i18n="translate.step3-title">3. Start Translating</h3>
+                <p data-i18n="translate.step3-desc">Use Crowdin's intuitive interface to translate strings. Every contribution helps make Morphe accessible to more users.</p>
+            </li>
+            <li class="cell">
+                <h3 data-i18n="translate.step4-title">4. See Your Impact</h3>
+                <p data-i18n="translate.step4-desc">Your translations will be reviewed and included in future Morphe releases, helping users around the world.</p>
+            </li>
+        </ol>
     </div>
 </section>
 
-<!-- How It Works Section -->
-<section id="how-it-works" class="how-it-works" style="background: var(--bg-section);">
-    <div class="container">
-        <div class="section-header">
-            <h2 class="section-title" data-i18n="translate.how-title">How to contribute</h2>
-        </div>
-
-        <div class="features-grid">
-            <a href="https://crowdin.com/project/morphe" target="_blank" rel="noopener noreferrer" class="feature-card lit" style="text-decoration: none; color: inherit; cursor: pointer;">
-                <div class="feature-icon">
-                    <span class="material-symbols-rounded">group</span>
-                </div>
-                <h3 class="feature-title" data-i18n="translate.step1-title">1. Sign Up for Crowdin</h3>
-                <p class="feature-description" data-i18n="translate.step1-desc">
-                    Create a free Crowdin account. It only takes a minute and gives you access to translate Morphe and other open source projects.
-                </p>
-            </a>
-
-            <a href="https://crowdin.com/project/morphe" target="_blank" rel="noopener noreferrer" class="feature-card lit" style="text-decoration: none; color: inherit; cursor: pointer;">
-                <div class="feature-icon">
-                    <span class="material-symbols-rounded">language</span>
-                </div>
-                <h3 class="feature-title" data-i18n="translate.step2-title">2. Choose Your Language</h3>
-                <p class="feature-description" data-i18n="translate.step2-desc">
-                    Select the language you want to translate into. You can contribute to new translations or improve existing ones.
-                </p>
-            </a>
-
-            <a href="https://crowdin.com/project/morphe" target="_blank" rel="noopener noreferrer" class="feature-card lit" style="text-decoration: none; color: inherit; cursor: pointer;">
-                <div class="feature-icon">
-                    <span class="material-symbols-rounded">edit</span>
-                </div>
-                <h3 class="feature-title" data-i18n="translate.step3-title">3. Start Translating</h3>
-                <p class="feature-description" data-i18n="translate.step3-desc">
-                    Use Crowdin's intuitive interface to translate strings. Every contribution helps make Morphe accessible to more users.
-                </p>
-            </a>
-
-            <a href="https://crowdin.com/project/morphe" target="_blank" rel="noopener noreferrer" class="feature-card lit" style="text-decoration: none; color: inherit; cursor: pointer;">
-                <div class="feature-icon">
-                    <span class="material-symbols-rounded">check</span>
-                </div>
-                <h3 class="feature-title" data-i18n="translate.step4-title">4. See Your Impact</h3>
-                <p class="feature-description" data-i18n="translate.step4-desc">
-                    Your translations will be reviewed and included in future Morphe releases, helping users around the world.
-                </p>
-            </a>
-        </div>
-
+<section class="wrap sec page-section">
+    <div class="sec-intro">
+        <h2 class="sec-title" data-i18n="translate.why-title">Why Translate?</h2>
+        <p class="sec-lede" data-i18n="translate.why-subtitle">Every translated string brings Morphe closer to someone who needs it</p>
+    </div>
+    <div class="sheet sheet-labelled">
+        <ul class="cells four-cells">
+            <li class="cell">
+                <h3 data-i18n="translate.why-1">Help Your Community</h3>
+                <p data-i18n="translate.why-1-desc">Make Morphe available in your native language so everyone around you can enjoy it without barriers.</p>
+            </li>
+            <li class="cell">
+                <h3 data-i18n="translate.why-2">Make Morphe Global</h3>
+                <p data-i18n="translate.why-2-desc">Reach millions of users across the world by bringing Morphe to new languages and regions.</p>
+            </li>
+            <li class="cell">
+                <h3 data-i18n="translate.why-3">Contribute to Open Source</h3>
+                <p data-i18n="translate.why-3-desc">Translation is a meaningful form of open source contribution — no coding skills required.</p>
+            </li>
+            <li class="cell">
+                <h3 data-i18n="translate.why-4">See Your Impact</h3>
+                <p data-i18n="translate.why-4-desc">Your translations are reviewed and shipped in real Morphe releases, reaching users around the world.</p>
+            </li>
+        </ul>
     </div>
 </section>
 
-<!-- Why Translate Section -->
-<section class="community" style="background: var(--section-a);">
-    <div class="container">
-        <div class="section-header">
-            <h2 class="section-title" data-i18n="translate.why-title">Why Translate?</h2>
-            <p class="section-subtitle" data-i18n="translate.why-subtitle">Every translated string brings Morphe closer to someone who needs it</p>
-        </div>
-        <div class="community-grid">
-            <div class="community-card">
-                <a href="https://crowdin.com/project/morphe" target="_blank" rel="noopener noreferrer" class="community-card-link" aria-label="Help Your Community"></a>
-                <div class="feature-icon">
-                    <span class="material-symbols-rounded">group</span>
-                </div>
-                <h3 class="feature-title" data-i18n="translate.why-1">Help Your Community</h3>
-                <p class="feature-description" data-i18n="translate.why-1-desc">Make Morphe available in your native language so everyone around you can enjoy it without barriers.</p>
-            </div>
-            <div class="community-card">
-                <a href="https://crowdin.com/project/morphe" target="_blank" rel="noopener noreferrer" class="community-card-link" aria-label="Make Morphe Global"></a>
-                <div class="feature-icon">
-                    <span class="material-symbols-rounded">language</span>
-                </div>
-                <h3 class="feature-title" data-i18n="translate.why-2">Make Morphe Global</h3>
-                <p class="feature-description" data-i18n="translate.why-2-desc">Reach millions of users across the world by bringing Morphe to new languages and regions.</p>
-            </div>
-            <div class="community-card">
-                <a href="https://crowdin.com/project/morphe" target="_blank" rel="noopener noreferrer" class="community-card-link" aria-label="Contribute to Open Source"></a>
-                <div class="feature-icon">
-                    <span class="material-symbols-rounded">bookmark</span>
-                </div>
-                <h3 class="feature-title" data-i18n="translate.why-3">Contribute to Open Source</h3>
-                <p class="feature-description" data-i18n="translate.why-3-desc">Translation is a meaningful form of open source contribution — no coding skills required.</p>
-            </div>
-            <div class="community-card">
-                <a href="https://crowdin.com/project/morphe" target="_blank" rel="noopener noreferrer" class="community-card-link" aria-label="See Your Impact"></a>
-                <div class="feature-icon">
-                    <span class="material-symbols-rounded">check</span>
-                </div>
-                <h3 class="feature-title" data-i18n="translate.why-4">See Your Impact</h3>
-                <p class="feature-description" data-i18n="translate.why-4-desc">Your translations are reviewed and shipped in real Morphe releases, reaching users around the world.</p>
-            </div>
-        </div>
-    </div>
-</section>
+</main>
 
-<!-- Footer -->
 <footer class="footer">
-    <div class="footer-inner">
+    <div class="wrap">
         <div class="footer-top">
 
             <!-- Brand column -->
             <div class="footer-brand">
                 <a href="/" class="footer-logo-link">
-                    <img src="images/morphe_logo_with_frame.svg" alt="Morphe" class="footer-logo">
+                    <img src="images/morphe_logo_with_frame.svg" alt="" class="footer-logo" width="40" height="40">
                     <span class="footer-brand-name">Morphe</span>
                 </a>
                 <p class="footer-tagline" data-i18n="footer.description">Next generation Android app patching</p>
@@ -215,7 +185,7 @@
                     <span data-i18n-link="analytics.description"
                           data-i18n-link-href="https://umami.is"
                           data-i18n-link-text="Umami"
-                          data-i18n-link-attrs='{"target":"_blank","rel":"noopener noreferrer","class":"inline-link","data-umami-event":"Umami Link Click"}'></span>
+                          data-i18n-link-attrs='{"target":"_blank","rel":"noopener","class":"inline-link","data-umami-event":"Umami Link Click"}'></span>
                     <span data-i18n="analytics.disclaimer">Morphe does not add analytics or data collection to any patched apps.</span>
                 </details>
                 <a href="https://www.dmca.com/Protection/Status.aspx?ID=58df7b1f-ce9f-4a91-9b07-c79cf576230b"
@@ -223,7 +193,7 @@
                    class="dmca-badge"
                    data-umami-event="DMCA Click">
                     <img src="https://images.dmca.com/Badges/dmca_protected_sml_120n.png?ID=58df7b1f-ce9f-4a91-9b07-c79cf576230b"
-                         alt="DMCA.com Protection Status" />
+                         alt="DMCA.com Protection Status" width="120" />
                 </a>
                 <script src="https://images.dmca.com/Badges/DMCABadgeHelper.min.js" defer></script>
             </div>
@@ -231,7 +201,7 @@
             <!-- Navigation columns -->
             <div class="footer-nav">
                 <div class="footer-column">
-                    <h4 data-i18n="footer.product">Product</h4>
+                    <h2 class="footer-title" data-i18n="footer.product">Product</h2>
                     <a href="/" data-i18n="footer.product-home">Home</a>
                     <a href="changelog" data-i18n="footer.product-changelog">What's New</a>
                     <a href="faq" data-i18n="footer.product-faq">FAQ & Troubleshooting</a>
@@ -240,35 +210,34 @@
                     <a href="donate" data-i18n="footer.support-donate">Donate</a>
                 </div>
                 <div class="footer-column">
-                    <h4 data-i18n="footer.community">Community</h4>
+                    <h2 class="footer-title" data-i18n="footer.community">Community</h2>
                     <a href="https://github.com/MorpheApp" target="_blank" rel="noopener" data-umami-event="Footer GitHub Click">GitHub</a>
                     <a href="https://reddit.com/r/MorpheApp" target="_blank" rel="noopener" data-umami-event="Footer Reddit Click">Reddit</a>
-                    <a href="https://crowdin.com/project/morphe" target="_blank" rel="noopener noreferrer" data-umami-event="Footer Crowdin Click">Crowdin</a>
-                    <a href="https://morphe-patches.software" target="_blank" rel="noopener noreferrer" data-i18n="community.patches-title" data-umami-event="Footer Patch Bundles Click">More apps</a>
+                    <a href="https://crowdin.com/project/morphe" target="_blank" rel="noopener" data-umami-event="Footer Crowdin Click">Crowdin</a>
+                    <a href="https://morphe-patches.software" target="_blank" rel="noopener" data-i18n="community.patches-title" data-umami-event="Footer Patch Bundles Click">More apps</a>
                 </div>
                 <div class="footer-column language-selector-container">
-                    <h4 data-i18n="footer.language">Language</h4>
-                    <div class="lang-dropdown" id="langDropdownFooter" style="width:100%;">
-                        <button class="lang-trigger" id="langTriggerFooter" type="button" style="width:100%;">
-                            <span class="material-symbols-rounded">translate</span>
+                    <h2 class="footer-title" data-i18n="footer.language">Language</h2>
+                    <div class="lang-dropdown" id="langDropdownFooter">
+                        <button class="lang-trigger" id="langTriggerFooter" type="button">
+                            <span class="material-symbols-rounded" aria-hidden="true">translate</span>
                             <span class="lang-label">English</span>
-                            <span class="material-symbols-rounded arrow">expand_more</span>
+                            <span class="material-symbols-rounded arrow" aria-hidden="true">expand_more</span>
                         </button>
-                        <div class="lang-menu kit-menu" id="langMenuFooter" role="listbox" style="left:0;right:auto;min-width:100%;bottom:calc(100% + 6px);top:auto;"></div>
+                        <div class="lang-menu kit-menu up" id="langMenuFooter" role="listbox"></div>
                     </div>
                 </div>
             </div>
         </div>
 
-        <!-- Bottom bar — copyright centered -->
         <div class="footer-bottom">
             <p class="footer-copyright">&copy; Morphe. <span data-i18n="footer.copyright">Open source and free forever.</span></p>
         </div>
     </div>
 </footer>
 
-<script src="js/i18n.js"></script>
 <script src="kit/kit.js"></script>
+<script src="js/i18n.js"></script>
 <script src="js/main.js"></script>
 </body>
 </html>

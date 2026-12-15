@@ -25,7 +25,7 @@
     function createTestimonialCard(testimonial) {
         const avatar = testimonial.author ? testimonial.author.charAt(0).toUpperCase() : '?';
         return `
-            <div class="testimonial-card lit">
+            <div class="testimonial-card">
                 <div class="testimonial-content">
                     <p class="testimonial-text">${testimonial.text}</p>
                 </div>
@@ -36,7 +36,7 @@
                         <div class="author-role">${testimonial.role}</div>
                     </div>
                 </div>
-                <div class="testimonial-rating">
+                <div class="testimonial-rating" role="img" aria-label="5/5">
                     ${'<span class="star">★</span>'.repeat(5)}
                 </div>
             </div>
@@ -158,6 +158,7 @@
         for (let i = originalCards.length - 1; i >= 0; i--) {
             const cl = originalCards[i].cloneNode(true);
             cl.classList.add('testimonial-card-clone');
+            cl.setAttribute('aria-hidden', 'true');
             track.insertBefore(cl, track.firstChild);
         }
         // Append clones of the START of the list so that scrolling right from
@@ -165,6 +166,7 @@
         originalCards.forEach(c => {
             const cl = c.cloneNode(true);
             cl.classList.add('testimonial-card-clone');
+            cl.setAttribute('aria-hidden', 'true');
             track.appendChild(cl);
         });
 

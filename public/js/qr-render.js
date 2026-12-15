@@ -39,8 +39,13 @@
         svg.setAttribute('viewBox', '0 0 ' + size + ' ' + size);
         svg.setAttribute('width', size);
         svg.setAttribute('height', size);
-        svg.setAttribute('role', 'img');
-        if (options.ariaLabel) svg.setAttribute('aria-label', options.ariaLabel);
+        // Named by whoever labels the container; an unnamed image role is not valid
+        if (options.ariaLabel) {
+            svg.setAttribute('role', 'img');
+            svg.setAttribute('aria-label', options.ariaLabel);
+        } else {
+            svg.setAttribute('aria-hidden', 'true');
+        }
 
         // Reserve a square gap in the middle for the logo so it doesn't get
         // drawn over by modules; error correction level 'H' tolerates this.

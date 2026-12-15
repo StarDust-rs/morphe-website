@@ -1,15 +1,8 @@
 // App Features Carousel — configuration constants
-// To add a new app: add an entry to APP_CONFIG
+// Slides are the .app-features-page elements in index.html
 const APP_CONFIG = {
     // Autoplay interval in milliseconds. Set to 0 to disable autoplay.
-    AUTOPLAY_MS: 0,
-
-    // Per-app accent colors (start of gradient)
-    apps: {
-        youtube:  { accent: '#FF0033' },
-        ytmusic:  { accent: '#FF8C3E' },
-        reddit:   { accent: '#FF4500' },
-    }
+    AUTOPLAY_MS: 0
 };
 
 // Carousel logic
@@ -25,15 +18,6 @@ const APP_CONFIG = {
 
     function getCount() { return pages.length; }
 
-    function applyAppTheme(appId) {
-        const cfg = APP_CONFIG.apps[appId];
-        // The section owns --accent; the tab pill and the icon tiles read it
-        const section = panel.closest('.features-section');
-        if (section && cfg) section.style.setProperty('--accent', cfg.accent);
-        const group = tabs[0] && tabs[0].parentElement;
-        if (group && window.kit) window.kit.placePill(group);
-    }
-
     function goTo(index, animate = true) {
         const count = getCount();
         currentIndex = ((index % count) + count) % count;
@@ -41,6 +25,7 @@ const APP_CONFIG = {
         tabs.forEach((tab, i) => {
             tab.classList.toggle('active', i === currentIndex);
             tab.setAttribute('aria-selected', i === currentIndex);
+            tab.tabIndex = i === currentIndex ? 0 : -1;
         });
 
         // Handle RTL direction
@@ -52,9 +37,8 @@ const APP_CONFIG = {
             : 'none';
         panel.style.transform = `translateX(${translateX}%)`;
 
-        // Apply per-app theme after transition settles
-        const appId = pages[currentIndex]?.dataset.app;
-        if (appId) applyAppTheme(appId);
+        // Only the visible slide is in the accessibility tree
+        pages.forEach((page, i) => page.toggleAttribute('inert', i !== currentIndex));
     }
 
     function next() { goTo(currentIndex + 1); }
@@ -75,25 +59,29 @@ const APP_CONFIG = {
 
         if (!tabs.length || !panel) return;
 
-        // Set panel as flex row; each page = full width
-        panel.style.display = 'flex';
-        panel.style.width = '100%';
+        // Layout (a flex row of full-width pages) is in css/styles.css; this only moves it
         panel.style.willChange = 'transform';
-
-        pages.forEach(page => {
-            page.style.flex = '0 0 100%';
-            page.style.minWidth = '0';
-            page.style.boxSizing = 'border-box';
-            page.style.padding = '4px 12px';
-            page.classList.add('active');
-            page.style.display = 'flex';
-            page.style.flexDirection = 'column';
-            page.style.gap = 'var(--spacing-lg)';
-        });
+        pages.forEach(page => page.classList.add('active'));
 
         // Tab clicks
         tabs.forEach((tab, i) => {
             tab.addEventListener('click', () => { goTo(i); resetAutoplay(); });
+            // Arrow keys, Home and End move between tabs, as a tablist should
+            tab.addEventListener('keydown', e => {
+                const rtl = document.documentElement.dir === 'rtl';
+                const forward = rtl ? 'ArrowLeft' : 'ArrowRight';
+                const back = rtl ? 'ArrowRight' : 'ArrowLeft';
+                let target = null;
+                if (e.key === forward) target = i + 1;
+                else if (e.key === back) target = i - 1;
+                else if (e.key === 'Home') target = 0;
+                else if (e.key === 'End') target = tabs.length - 1;
+                if (target === null) return;
+                e.preventDefault();
+                goTo(target);
+                resetAutoplay();
+                tabs[currentIndex].focus();
+            });
         });
 
         // Initial render

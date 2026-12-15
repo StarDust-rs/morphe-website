@@ -52,7 +52,6 @@
         }
 
         init() {
-            document.querySelectorAll('.version-card').forEach(card => card.classList.add('lit'));
             // Release notes are English; keep them left to right on RTL pages
             document.querySelectorAll('.change-list li, .change-category').forEach(el => el.setAttribute('dir', 'auto'));
             this.collapseLongLists();
@@ -113,7 +112,7 @@
             filterButtons.forEach(button => {
                 // Set active state from saved filter
                 button.classList.toggle('active', button.dataset.filter === this.currentFilter);
-                button.setAttribute('aria-selected', button.dataset.filter === this.currentFilter);
+                button.setAttribute('aria-pressed', button.dataset.filter === this.currentFilter);
 
                 button.addEventListener('click', () => {
                     this.currentFilter = button.dataset.filter;
@@ -122,7 +121,7 @@
                     // Update active states
                     filterButtons.forEach(b => {
                         b.classList.toggle('active', b === button);
-                        b.setAttribute('aria-selected', b === button);
+                        b.setAttribute('aria-pressed', b === button);
                     });
                     if (window.kit) window.kit.placePill(button.parentElement);
 
